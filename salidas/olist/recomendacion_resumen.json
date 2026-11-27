@@ -1,0 +1,72 @@
+{
+ "periodo": "2018-09 a 2018-11",
+ "nivel_servicio": 0.95,
+ "metodo": "LightGBM",
+ "factor_estacional": 1.0,
+ "p_estacionalidad": null,
+ "productos": 1875,
+ "productos_a_comprar": 721,
+ "unidades_a_comprar": 1585,
+ "unidades_pronosticadas": 552.9800000000001,
+ "backtest": [
+  {
+   "periodo": "2017-09 a 2017-11",
+   "productos": 1875,
+   "cobertura_%": 84.90666666666667,
+   "tasa_llenado_%": 29.03846153846154,
+   "unidades_recomendadas": 1098,
+   "unidades_reales": 520,
+   "sobrante_medio_unid": 0.5050666666666667
+  },
+  {
+   "periodo": "2017-12 a 2018-02",
+   "productos": 1875,
+   "cobertura_%": 76.21333333333334,
+   "tasa_llenado_%": 26.143024618991795,
+   "unidades_recomendadas": 1242,
+   "unidades_reales": 853,
+   "sobrante_medio_unid": 0.5434666666666667
+  },
+  {
+   "periodo": "2018-03 a 2018-05",
+   "productos": 1875,
+   "cobertura_%": 73.70666666666666,
+   "tasa_llenado_%": 31.714568880079284,
+   "unidades_recomendadas": 1895,
+   "unidades_reales": 1009,
+   "sobrante_medio_unid": 0.84
+  },
+  {
+   "periodo": "2018-06 a 2018-08",
+   "productos": 1875,
+   "cobertura_%": 76.69333333333334,
+   "tasa_llenado_%": 33.56299212598425,
+   "unidades_recomendadas": 2572,
+   "unidades_reales": 1016,
+   "sobrante_medio_unid": 1.1898666666666666
+  }
+ ],
+ "sensibilidad": [
+  {
+   "nivel": 0.8,
+   "cobertura_%": 76.66666666666667,
+   "tasa_llenado_%": 22.027521492953,
+   "unidades_recomendadas_prom": 988.75,
+   "unidades_reales_prom": 849.5
+  },
+  {
+   "nivel": 0.9,
+   "cobertura_%": 77.56,
+   "tasa_llenado_%": 27.29332571595262,
+   "unidades_recomendadas_prom": 1354.5,
+   "unidades_reales_prom": 849.5
+  },
+  {
+   "nivel": 0.95,
+   "cobertura_%": 77.88,
+   "tasa_llenado_%": 30.114761790879218,
+   "unidades_recomendadas_prom": 1701.75,
+   "unidades_reales_prom": 849.5
+  }
+ ]
+}

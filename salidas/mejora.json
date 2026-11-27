@@ -1,0 +1,54 @@
+{
+ "regla": "hiperpar\u00e1metros elegidos solo con validaci\u00f3n interna previa al periodo de prueba",
+ "trimestral_mejor_rf": {
+  "rmse_val": 1.5866306974683004,
+  "params": {
+   "min_samples_leaf": 20,
+   "max_features": 0.6,
+   "max_depth": null
+  }
+ },
+ "trimestral_mejor_lgb": {
+  "rmse_val": 1.5707668195791593,
+  "params": {
+   "num_leaves": 15,
+   "learning_rate": 0.03,
+   "n_estimators": 400,
+   "min_child_samples": 20,
+   "objective": "tweedie",
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.8
+  }
+ },
+ "friedman_trimestral": {
+  "chi2": 1754.093882410859,
+  "p": 0.0
+ },
+ "ceros_trimestral_pct": 51.88615103275268,
+ "adi_trimestral_mediana": 2.125,
+ "mensual_mejor_rf": {
+  "rmse_val": 0.7362796708567538,
+  "params": {
+   "min_samples_leaf": 5,
+   "max_features": 0.3,
+   "max_depth": 10
+  }
+ },
+ "mensual_mejor_lgb": {
+  "rmse_val": 0.7033754009127261,
+  "params": {
+   "num_leaves": 15,
+   "learning_rate": 0.1,
+   "n_estimators": 400,
+   "min_child_samples": 20,
+   "objective": "tweedie",
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.8
+  }
+ },
+ "mensual_Random Forest ajustado_vs_SES_p": 0.025566516114150818,
+ "mensual_LightGBM ajustado_vs_SES_p": 7.7386512706730435e-16,
+ "segundos": 406
+}

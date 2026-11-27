@@ -1,0 +1,110 @@
+sbc  Intermitente  Irregular (lumpy)
+abc                                 
+A             886                280
+B             648                 49
+C             638                  8
+xyz   Y     Z
+abc          
+A    26  1140
+B     0   697
+C     0   646
+origen 39 ok
+origen 40 ok
+origen 41 ok
+origen 42 ok
+origen 43 ok
+origen 44 ok
+origen 45 ok
+origen 46 ok
+origen 47 ok
+origen 48 ok
+origen 49 ok
+origen 50 ok
+            modelo     MAE    RMSE    MASE   sesgo  RMSE_global
+4              SES  0.5743  0.7604  1.1514  0.0349       1.1074
+8    Random Forest  0.5938  0.7688  1.2714  0.0488       1.0865
+7              TSB  0.6027  0.7730  1.1639  0.0788       1.1103
+0             Cero  0.4170  0.7934  0.8281 -0.4170       1.2037
+3  Media móvil (3)  0.5732  0.8124  1.1722  0.0161       1.2154
+2  Media histórica  0.6542  0.8324  1.1981  0.1072       1.1457
+6              SBA  0.6701  0.8642  1.2909  0.0675       1.1915
+5          Croston  0.6854  0.8761  1.3166  0.0930       1.2012
+1          Ingenuo  0.6110  0.9788  1.2452  0.0116       1.4896
+{
+ "total_unidades": 64916.0,
+ "media_mensual_total": 1272.862745098039,
+ "ventas_por_anio": {
+  "1998": 18639.0,
+  "1999": 15765.0,
+  "2000": 14451.0,
+  "2001": 13188.0,
+  "2002": 2873.0
+ },
+ "meses_por_anio": {
+  "1998": 12,
+  "1999": 12,
+  "2000": 12,
+  "2001": 12,
+  "2002": 3
+ },
+ "prom_mensual_por_anio": {
+  "1998": 1553.25,
+  "1999": 1313.75,
+  "2000": 1204.25,
+  "2001": 1099.0,
+  "2002": 957.6666666666666
+ },
+ "tendencia": {
+  "pendiente_unid_mes": -12.922081447963802,
+  "p": 2.9083764850125754e-14,
+  "r2": 0.6958987735638933,
+  "primer_12": 1553.25,
+  "ultimo_12": 1046.3333333333333,
+  "variacion_pct": -32.63587102312356,
+  "tau": -0.6386818851631529,
+  "p_tau": 3.799366586641931e-11
+ },
+ "estacionalidad_kw_p": 0.05524866931582601,
+ "acf1_total_detrend": 0.10697322123584972,
+ "abc": {
+  "A": 1166,
+  "B": 697,
+  "C": 646
+ },
+ "abc_unid_pct": {
+  "A": 79.97720130630354,
+  "B": 15.019409698687536,
+  "C": 5.003388995008935
+ },
+ "pareto_20pct_productos_unid_pct": 47.59997535276357,
+ "productos_para_50pct": 538,
+ "xyz": {
+  "X": 0,
+  "Y": 26,
+  "Z": 2483
+ },
+ "sbc": {
+  "Suave": 0,
+  "Err\u00e1tica": 0,
+  "Intermitente": 2172,
+  "Irregular (lumpy)": 337
+ },
+ "adi_mediana": 4.636363636363637,
+ "cv2_mediana": 0.2148760330578513,
+ "ceros_pct": 74.90758758664884,
+ "cv_mediana": 2.2852570971337123,
+ "chi2_abc_sbc": {
+  "chi2": 219.45808347783927,
+  "p": 2.2145356103618948e-48,
+  "gl": 2
+ },
+ "kw_unidades_por_sbc_p": 2.6242874781236395e-60,
+ "mejor_modelo_rmse": "SES",
+ "friedman": {
+  "chi2": 1786.1060513876575,
+  "p": 0.0
+ },
+ "n_series": 2509,
+ "n_pronosticos_por_modelo": 30108,
+ "escala_mase_series_validas": 2493
+}

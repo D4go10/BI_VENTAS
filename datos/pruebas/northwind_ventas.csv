@@ -1,0 +1,2156 @@
+OrderDate;OrderID;ProductID;ProductName;Category;Quantity;UnitPrice;CustomerID
+1996-07-04;10248;11;Queso Cabrales;Dairy Products;12;14.0;VINET
+1996-07-04;10248;42;Singaporean Hokkien Fried Mee;Grains/Cereals;10;9.8;VINET
+1996-07-04;10248;72;Mozzarella di Giovanni;Dairy Products;5;34.8;VINET
+1996-07-05;10249;14;Tofu;Produce;9;18.6;TOMSP
+1996-07-05;10249;51;Manjimup Dried Apples;Produce;40;42.4;TOMSP
+1996-07-08;10250;41;Jack's New England Clam Chowder;Seafood;10;7.7;HANAR
+1996-07-08;10250;51;Manjimup Dried Apples;Produce;35;42.4;HANAR
+1996-07-08;10250;65;Louisiana Fiery Hot Pepper Sauce;Condiments;15;16.8;HANAR
+1996-07-08;10251;22;Gustaf's Knäckebröd;Grains/Cereals;6;16.8;VICTE
+1996-07-08;10251;57;Ravioli Angelo;Grains/Cereals;15;15.6;VICTE
+1996-07-08;10251;65;Louisiana Fiery Hot Pepper Sauce;Condiments;20;16.8;VICTE
+1996-07-09;10252;20;Sir Rodney's Marmalade;Confections;40;64.8;SUPRD
+1996-07-09;10252;33;Geitost;Dairy Products;25;2.0;SUPRD
+1996-07-09;10252;60;Camembert Pierrot;Dairy Products;40;27.2;SUPRD
+1996-07-10;10253;31;Gorgonzola Telino;Dairy Products;20;10.0;HANAR
+1996-07-10;10253;39;Chartreuse verte;Beverages;42;14.4;HANAR
+1996-07-10;10253;49;Maxilaku;Confections;40;16.0;HANAR
+1996-07-11;10254;24;Guaraná Fantástica;Beverages;15;3.6;CHOPS
+1996-07-11;10254;55;Pâté chinois;Meat/Poultry;21;19.2;CHOPS
+1996-07-11;10254;74;Longlife Tofu;Produce;21;8.0;CHOPS
+1996-07-12;10255;2;Chang;Beverages;20;15.2;RICSU
+1996-07-12;10255;16;Pavlova;Confections;35;13.9;RICSU
+1996-07-12;10255;36;Inlagd Sill;Seafood;25;15.2;RICSU
+1996-07-12;10255;59;Raclette Courdavault;Dairy Products;30;44.0;RICSU
+1996-07-15;10256;53;Perth Pasties;Meat/Poultry;15;26.2;WELLI
+1996-07-15;10256;77;Original Frankfurter grüne Soße;Condiments;12;10.4;WELLI
+1996-07-16;10257;27;Schoggi Schokolade;Confections;25;35.1;HILAA
+1996-07-16;10257;39;Chartreuse verte;Beverages;6;14.4;HILAA
+1996-07-16;10257;77;Original Frankfurter grüne Soße;Condiments;15;10.4;HILAA
+1996-07-17;10258;2;Chang;Beverages;50;15.2;ERNSH
+1996-07-17;10258;5;Chef Anton's Gumbo Mix;Condiments;65;17.0;ERNSH
+1996-07-17;10258;32;Mascarpone Fabioli;Dairy Products;6;25.6;ERNSH
+1996-07-18;10259;21;Sir Rodney's Scones;Confections;10;8.0;CENTC
+1996-07-18;10259;37;Gravad lax;Seafood;1;20.8;CENTC
+1996-07-19;10260;41;Jack's New England Clam Chowder;Seafood;16;7.7;OTTIK
+1996-07-19;10260;57;Ravioli Angelo;Grains/Cereals;50;15.6;OTTIK
+1996-07-19;10260;62;Tarte au sucre;Confections;15;39.4;OTTIK
+1996-07-19;10260;70;Outback Lager;Beverages;21;12.0;OTTIK
+1996-07-19;10261;21;Sir Rodney's Scones;Confections;20;8.0;QUEDE
+1996-07-19;10261;35;Steeleye Stout;Beverages;20;14.4;QUEDE
+1996-07-22;10262;5;Chef Anton's Gumbo Mix;Condiments;12;17.0;RATTC
+1996-07-22;10262;7;Uncle Bob's Organic Dried Pears;Produce;15;24.0;RATTC
+1996-07-22;10262;56;Gnocchi di nonna Alice;Grains/Cereals;2;30.4;RATTC
+1996-07-23;10263;16;Pavlova;Confections;60;13.9;ERNSH
+1996-07-23;10263;24;Guaraná Fantástica;Beverages;28;3.6;ERNSH
+1996-07-23;10263;30;Nord-Ost Matjeshering;Seafood;60;20.7;ERNSH
+1996-07-23;10263;74;Longlife Tofu;Produce;36;8.0;ERNSH
+1996-07-24;10264;2;Chang;Beverages;35;15.2;FOLKO
+1996-07-24;10264;41;Jack's New England Clam Chowder;Seafood;25;7.7;FOLKO
+1996-07-25;10265;17;Alice Mutton;Meat/Poultry;30;31.2;BLONP
+1996-07-25;10265;70;Outback Lager;Beverages;20;12.0;BLONP
+1996-07-26;10266;12;Queso Manchego La Pastora;Dairy Products;12;30.4;WARTH
+1996-07-29;10267;40;Boston Crab Meat;Seafood;50;14.7;FRANK
+1996-07-29;10267;59;Raclette Courdavault;Dairy Products;70;44.0;FRANK
+1996-07-29;10267;76;Lakkalikööri;Beverages;15;14.4;FRANK
+1996-07-30;10268;29;Thüringer Rostbratwurst;Meat/Poultry;10;99.0;GROSR
+1996-07-30;10268;72;Mozzarella di Giovanni;Dairy Products;4;27.8;GROSR
+1996-07-31;10269;33;Geitost;Dairy Products;60;2.0;WHITC
+1996-07-31;10269;72;Mozzarella di Giovanni;Dairy Products;20;27.8;WHITC
+1996-08-01;10270;36;Inlagd Sill;Seafood;30;15.2;WARTH
+1996-08-01;10270;43;Ipoh Coffee;Beverages;25;36.8;WARTH
+1996-08-01;10271;33;Geitost;Dairy Products;24;2.0;SPLIR
+1996-08-02;10272;20;Sir Rodney's Marmalade;Confections;6;64.8;RATTC
+1996-08-02;10272;31;Gorgonzola Telino;Dairy Products;40;10.0;RATTC
+1996-08-02;10272;72;Mozzarella di Giovanni;Dairy Products;24;27.8;RATTC
+1996-08-05;10273;10;Ikura;Seafood;24;24.8;QUICK
+1996-08-05;10273;31;Gorgonzola Telino;Dairy Products;15;10.0;QUICK
+1996-08-05;10273;33;Geitost;Dairy Products;20;2.0;QUICK
+1996-08-05;10273;40;Boston Crab Meat;Seafood;60;14.7;QUICK
+1996-08-05;10273;76;Lakkalikööri;Beverages;33;14.4;QUICK
+1996-08-06;10274;71;Flotemysost;Dairy Products;20;17.2;VINET
+1996-08-06;10274;72;Mozzarella di Giovanni;Dairy Products;7;27.8;VINET
+1996-08-07;10275;24;Guaraná Fantástica;Beverages;12;3.6;MAGAA
+1996-08-07;10275;59;Raclette Courdavault;Dairy Products;6;44.0;MAGAA
+1996-08-08;10276;10;Ikura;Seafood;15;24.8;TORTU
+1996-08-08;10276;13;Konbu;Seafood;10;4.8;TORTU
+1996-08-09;10277;28;Rössle Sauerkraut;Produce;20;36.4;MORGK
+1996-08-09;10277;62;Tarte au sucre;Confections;12;39.4;MORGK
+1996-08-12;10278;44;Gula Malacca;Condiments;16;15.5;BERGS
+1996-08-12;10278;59;Raclette Courdavault;Dairy Products;15;44.0;BERGS
+1996-08-12;10278;63;Vegie-spread;Condiments;8;35.1;BERGS
+1996-08-12;10278;73;Röd Kaviar;Seafood;25;12.0;BERGS
+1996-08-13;10279;17;Alice Mutton;Meat/Poultry;15;31.2;LEHMS
+1996-08-14;10280;24;Guaraná Fantástica;Beverages;12;3.6;BERGS
+1996-08-14;10280;55;Pâté chinois;Meat/Poultry;20;19.2;BERGS
+1996-08-14;10280;75;Rhönbräu Klosterbier;Beverages;30;6.2;BERGS
+1996-08-14;10281;19;Teatime Chocolate Biscuits;Confections;1;7.3;ROMEY
+1996-08-14;10281;24;Guaraná Fantástica;Beverages;6;3.6;ROMEY
+1996-08-14;10281;35;Steeleye Stout;Beverages;4;14.4;ROMEY
+1996-08-15;10282;30;Nord-Ost Matjeshering;Seafood;6;20.7;ROMEY
+1996-08-15;10282;57;Ravioli Angelo;Grains/Cereals;2;15.6;ROMEY
+1996-08-16;10283;15;Genen Shouyu;Condiments;20;12.4;LILAS
+1996-08-16;10283;19;Teatime Chocolate Biscuits;Confections;18;7.3;LILAS
+1996-08-16;10283;60;Camembert Pierrot;Dairy Products;35;27.2;LILAS
+1996-08-16;10283;72;Mozzarella di Giovanni;Dairy Products;3;27.8;LILAS
+1996-08-19;10284;27;Schoggi Schokolade;Confections;15;35.1;LEHMS
+1996-08-19;10284;44;Gula Malacca;Condiments;21;15.5;LEHMS
+1996-08-19;10284;60;Camembert Pierrot;Dairy Products;20;27.2;LEHMS
+1996-08-19;10284;67;Laughing Lumberjack Lager;Beverages;5;11.2;LEHMS
+1996-08-20;10285;1;Chai;Beverages;45;14.4;QUICK
+1996-08-20;10285;40;Boston Crab Meat;Seafood;40;14.7;QUICK
+1996-08-20;10285;53;Perth Pasties;Meat/Poultry;36;26.2;QUICK
+1996-08-21;10286;35;Steeleye Stout;Beverages;100;14.4;QUICK
+1996-08-21;10286;62;Tarte au sucre;Confections;40;39.4;QUICK
+1996-08-22;10287;16;Pavlova;Confections;40;13.9;RICAR
+1996-08-22;10287;34;Sasquatch Ale;Beverages;20;11.2;RICAR
+1996-08-22;10287;46;Spegesild;Seafood;15;9.6;RICAR
+1996-08-23;10288;54;Tourtière;Meat/Poultry;10;5.9;REGGC
+1996-08-23;10288;68;Scottish Longbreads;Confections;3;10.0;REGGC
+1996-08-26;10289;3;Aniseed Syrup;Condiments;30;8.0;BSBEV
+1996-08-26;10289;64;Wimmers gute Semmelknödel;Grains/Cereals;9;26.6;BSBEV
+1996-08-27;10290;5;Chef Anton's Gumbo Mix;Condiments;20;17.0;COMMI
+1996-08-27;10290;29;Thüringer Rostbratwurst;Meat/Poultry;15;99.0;COMMI
+1996-08-27;10290;49;Maxilaku;Confections;15;16.0;COMMI
+1996-08-27;10290;77;Original Frankfurter grüne Soße;Condiments;10;10.4;COMMI
+1996-08-27;10291;13;Konbu;Seafood;20;4.8;QUEDE
+1996-08-27;10291;44;Gula Malacca;Condiments;24;15.5;QUEDE
+1996-08-27;10291;51;Manjimup Dried Apples;Produce;2;42.4;QUEDE
+1996-08-28;10292;20;Sir Rodney's Marmalade;Confections;20;64.8;TRADH
+1996-08-29;10293;18;Carnarvon Tigers;Seafood;12;50.0;TORTU
+1996-08-29;10293;24;Guaraná Fantástica;Beverages;10;3.6;TORTU
+1996-08-29;10293;63;Vegie-spread;Condiments;5;35.1;TORTU
+1996-08-29;10293;75;Rhönbräu Klosterbier;Beverages;6;6.2;TORTU
+1996-08-30;10294;1;Chai;Beverages;18;14.4;RATTC
+1996-08-30;10294;17;Alice Mutton;Meat/Poultry;15;31.2;RATTC
+1996-08-30;10294;43;Ipoh Coffee;Beverages;15;36.8;RATTC
+1996-08-30;10294;60;Camembert Pierrot;Dairy Products;21;27.2;RATTC
+1996-08-30;10294;75;Rhönbräu Klosterbier;Beverages;6;6.2;RATTC
+1996-09-02;10295;56;Gnocchi di nonna Alice;Grains/Cereals;4;30.4;VINET
+1996-09-03;10296;11;Queso Cabrales;Dairy Products;12;16.8;LILAS
+1996-09-03;10296;16;Pavlova;Confections;30;13.9;LILAS
+1996-09-03;10296;69;Gudbrandsdalsost;Dairy Products;15;28.8;LILAS
+1996-09-04;10297;39;Chartreuse verte;Beverages;60;14.4;BLONP
+1996-09-04;10297;72;Mozzarella di Giovanni;Dairy Products;20;27.8;BLONP
+1996-09-05;10298;2;Chang;Beverages;40;15.2;HUNGO
+1996-09-05;10298;36;Inlagd Sill;Seafood;40;15.2;HUNGO
+1996-09-05;10298;59;Raclette Courdavault;Dairy Products;30;44.0;HUNGO
+1996-09-05;10298;62;Tarte au sucre;Confections;15;39.4;HUNGO
+1996-09-06;10299;19;Teatime Chocolate Biscuits;Confections;15;7.3;RICAR
+1996-09-06;10299;70;Outback Lager;Beverages;20;12.0;RICAR
+1996-09-09;10300;66;Louisiana Hot Spiced Okra;Condiments;30;13.6;MAGAA
+1996-09-09;10300;68;Scottish Longbreads;Confections;20;10.0;MAGAA
+1996-09-09;10301;40;Boston Crab Meat;Seafood;10;14.7;WANDK
+1996-09-09;10301;56;Gnocchi di nonna Alice;Grains/Cereals;20;30.4;WANDK
+1996-09-10;10302;17;Alice Mutton;Meat/Poultry;40;31.2;SUPRD
+1996-09-10;10302;28;Rössle Sauerkraut;Produce;28;36.4;SUPRD
+1996-09-10;10302;43;Ipoh Coffee;Beverages;12;36.8;SUPRD
+1996-09-11;10303;40;Boston Crab Meat;Seafood;40;14.7;GODOS
+1996-09-11;10303;65;Louisiana Fiery Hot Pepper Sauce;Condiments;30;16.8;GODOS
+1996-09-11;10303;68;Scottish Longbreads;Confections;15;10.0;GODOS
+1996-09-12;10304;49;Maxilaku;Confections;30;16.0;TORTU
+1996-09-12;10304;59;Raclette Courdavault;Dairy Products;10;44.0;TORTU
+1996-09-12;10304;71;Flotemysost;Dairy Products;2;17.2;TORTU
+1996-09-13;10305;18;Carnarvon Tigers;Seafood;25;50.0;OLDWO
+1996-09-13;10305;29;Thüringer Rostbratwurst;Meat/Poultry;25;99.0;OLDWO
+1996-09-13;10305;39;Chartreuse verte;Beverages;30;14.4;OLDWO
+1996-09-16;10306;30;Nord-Ost Matjeshering;Seafood;10;20.7;ROMEY
+1996-09-16;10306;53;Perth Pasties;Meat/Poultry;10;26.2;ROMEY
+1996-09-16;10306;54;Tourtière;Meat/Poultry;5;5.9;ROMEY
+1996-09-17;10307;62;Tarte au sucre;Confections;10;39.4;LONEP
+1996-09-17;10307;68;Scottish Longbreads;Confections;3;10.0;LONEP
+1996-09-18;10308;69;Gudbrandsdalsost;Dairy Products;1;28.8;ANATR
+1996-09-18;10308;70;Outback Lager;Beverages;5;12.0;ANATR
+1996-09-19;10309;4;Chef Anton's Cajun Seasoning;Condiments;20;17.6;HUNGO
+1996-09-19;10309;6;Grandma's Boysenberry Spread;Condiments;30;20.0;HUNGO
+1996-09-19;10309;42;Singaporean Hokkien Fried Mee;Grains/Cereals;2;11.2;HUNGO
+1996-09-19;10309;43;Ipoh Coffee;Beverages;20;36.8;HUNGO
+1996-09-19;10309;71;Flotemysost;Dairy Products;3;17.2;HUNGO
+1996-09-20;10310;16;Pavlova;Confections;10;13.9;THEBI
+1996-09-20;10310;62;Tarte au sucre;Confections;5;39.4;THEBI
+1996-09-20;10311;42;Singaporean Hokkien Fried Mee;Grains/Cereals;6;11.2;DUMON
+1996-09-20;10311;69;Gudbrandsdalsost;Dairy Products;7;28.8;DUMON
+1996-09-23;10312;28;Rössle Sauerkraut;Produce;4;36.4;WANDK
+1996-09-23;10312;43;Ipoh Coffee;Beverages;24;36.8;WANDK
+1996-09-23;10312;53;Perth Pasties;Meat/Poultry;20;26.2;WANDK
+1996-09-23;10312;75;Rhönbräu Klosterbier;Beverages;10;6.2;WANDK
+1996-09-24;10313;36;Inlagd Sill;Seafood;12;15.2;QUICK
+1996-09-25;10314;32;Mascarpone Fabioli;Dairy Products;40;25.6;RATTC
+1996-09-25;10314;58;Escargots de Bourgogne;Seafood;30;10.6;RATTC
+1996-09-25;10314;62;Tarte au sucre;Confections;25;39.4;RATTC
+1996-09-26;10315;34;Sasquatch Ale;Beverages;14;11.2;ISLAT
+1996-09-26;10315;70;Outback Lager;Beverages;30;12.0;ISLAT
+1996-09-27;10316;41;Jack's New England Clam Chowder;Seafood;10;7.7;RATTC
+1996-09-27;10316;62;Tarte au sucre;Confections;70;39.4;RATTC
+1996-09-30;10317;1;Chai;Beverages;20;14.4;LONEP
+1996-10-01;10318;41;Jack's New England Clam Chowder;Seafood;20;7.7;ISLAT
+1996-10-01;10318;76;Lakkalikööri;Beverages;6;14.4;ISLAT
+1996-10-02;10319;17;Alice Mutton;Meat/Poultry;8;31.2;TORTU
+1996-10-02;10319;28;Rössle Sauerkraut;Produce;14;36.4;TORTU
+1996-10-02;10319;76;Lakkalikööri;Beverages;30;14.4;TORTU
+1996-10-03;10320;71;Flotemysost;Dairy Products;30;17.2;WARTH
+1996-10-03;10321;35;Steeleye Stout;Beverages;10;14.4;ISLAT
+1996-10-04;10322;52;Filo Mix;Grains/Cereals;20;5.6;PERIC
+1996-10-07;10323;15;Genen Shouyu;Condiments;5;12.4;KOENE
+1996-10-07;10323;25;NuNuCa Nuß-Nougat-Creme;Confections;4;11.2;KOENE
+1996-10-07;10323;39;Chartreuse verte;Beverages;4;14.4;KOENE
+1996-10-08;10324;16;Pavlova;Confections;21;13.9;SAVEA
+1996-10-08;10324;35;Steeleye Stout;Beverages;70;14.4;SAVEA
+1996-10-08;10324;46;Spegesild;Seafood;30;9.6;SAVEA
+1996-10-08;10324;59;Raclette Courdavault;Dairy Products;40;44.0;SAVEA
+1996-10-08;10324;63;Vegie-spread;Condiments;80;35.1;SAVEA
+1996-10-09;10325;6;Grandma's Boysenberry Spread;Condiments;6;20.0;KOENE
+1996-10-09;10325;13;Konbu;Seafood;12;4.8;KOENE
+1996-10-09;10325;14;Tofu;Produce;9;18.6;KOENE
+1996-10-09;10325;31;Gorgonzola Telino;Dairy Products;4;10.0;KOENE
+1996-10-09;10325;72;Mozzarella di Giovanni;Dairy Products;40;27.8;KOENE
+1996-10-10;10326;4;Chef Anton's Cajun Seasoning;Condiments;24;17.6;BOLID
+1996-10-10;10326;57;Ravioli Angelo;Grains/Cereals;16;15.6;BOLID
+1996-10-10;10326;75;Rhönbräu Klosterbier;Beverages;50;6.2;BOLID
+1996-10-11;10327;2;Chang;Beverages;25;15.2;FOLKO
+1996-10-11;10327;11;Queso Cabrales;Dairy Products;50;16.8;FOLKO
+1996-10-11;10327;30;Nord-Ost Matjeshering;Seafood;35;20.7;FOLKO
+1996-10-11;10327;58;Escargots de Bourgogne;Seafood;30;10.6;FOLKO
+1996-10-14;10328;59;Raclette Courdavault;Dairy Products;9;44.0;FURIB
+1996-10-14;10328;65;Louisiana Fiery Hot Pepper Sauce;Condiments;40;16.8;FURIB
+1996-10-14;10328;68;Scottish Longbreads;Confections;10;10.0;FURIB
+1996-10-15;10329;19;Teatime Chocolate Biscuits;Confections;10;7.3;SPLIR
+1996-10-15;10329;30;Nord-Ost Matjeshering;Seafood;8;20.7;SPLIR
+1996-10-15;10329;38;Côte de Blaye;Beverages;20;210.8;SPLIR
+1996-10-15;10329;56;Gnocchi di nonna Alice;Grains/Cereals;12;30.4;SPLIR
+1996-10-16;10330;26;Gumbär Gummibärchen;Confections;50;24.9;LILAS
+1996-10-16;10330;72;Mozzarella di Giovanni;Dairy Products;25;27.8;LILAS
+1996-10-16;10331;54;Tourtière;Meat/Poultry;15;5.9;BONAP
+1996-10-17;10332;18;Carnarvon Tigers;Seafood;40;50.0;MEREP
+1996-10-17;10332;42;Singaporean Hokkien Fried Mee;Grains/Cereals;10;11.2;MEREP
+1996-10-17;10332;47;Zaanse koeken;Confections;16;7.6;MEREP
+1996-10-18;10333;14;Tofu;Produce;10;18.6;WARTH
+1996-10-18;10333;21;Sir Rodney's Scones;Confections;10;8.0;WARTH
+1996-10-18;10333;71;Flotemysost;Dairy Products;40;17.2;WARTH
+1996-10-21;10334;52;Filo Mix;Grains/Cereals;8;5.6;VICTE
+1996-10-21;10334;68;Scottish Longbreads;Confections;10;10.0;VICTE
+1996-10-22;10335;2;Chang;Beverages;7;15.2;HUNGO
+1996-10-22;10335;31;Gorgonzola Telino;Dairy Products;25;10.0;HUNGO
+1996-10-22;10335;32;Mascarpone Fabioli;Dairy Products;6;25.6;HUNGO
+1996-10-22;10335;51;Manjimup Dried Apples;Produce;48;42.4;HUNGO
+1996-10-23;10336;4;Chef Anton's Cajun Seasoning;Condiments;18;17.6;PRINI
+1996-10-24;10337;23;Tunnbröd;Grains/Cereals;40;7.2;FRANK
+1996-10-24;10337;26;Gumbär Gummibärchen;Confections;24;24.9;FRANK
+1996-10-24;10337;36;Inlagd Sill;Seafood;20;15.2;FRANK
+1996-10-24;10337;37;Gravad lax;Seafood;28;20.8;FRANK
+1996-10-24;10337;72;Mozzarella di Giovanni;Dairy Products;25;27.8;FRANK
+1996-10-25;10338;17;Alice Mutton;Meat/Poultry;20;31.2;OLDWO
+1996-10-25;10338;30;Nord-Ost Matjeshering;Seafood;15;20.7;OLDWO
+1996-10-28;10339;4;Chef Anton's Cajun Seasoning;Condiments;10;17.6;MEREP
+1996-10-28;10339;17;Alice Mutton;Meat/Poultry;70;31.2;MEREP
+1996-10-28;10339;62;Tarte au sucre;Confections;28;39.4;MEREP
+1996-10-29;10340;18;Carnarvon Tigers;Seafood;20;50.0;BONAP
+1996-10-29;10340;41;Jack's New England Clam Chowder;Seafood;12;7.7;BONAP
+1996-10-29;10340;43;Ipoh Coffee;Beverages;40;36.8;BONAP
+1996-10-29;10341;33;Geitost;Dairy Products;8;2.0;SIMOB
+1996-10-29;10341;59;Raclette Courdavault;Dairy Products;9;44.0;SIMOB
+1996-10-30;10342;2;Chang;Beverages;24;15.2;FRANK
+1996-10-30;10342;31;Gorgonzola Telino;Dairy Products;56;10.0;FRANK
+1996-10-30;10342;36;Inlagd Sill;Seafood;40;15.2;FRANK
+1996-10-30;10342;55;Pâté chinois;Meat/Poultry;40;19.2;FRANK
+1996-10-31;10343;64;Wimmers gute Semmelknödel;Grains/Cereals;50;26.6;LEHMS
+1996-10-31;10343;68;Scottish Longbreads;Confections;4;10.0;LEHMS
+1996-10-31;10343;76;Lakkalikööri;Beverages;15;14.4;LEHMS
+1996-11-01;10344;4;Chef Anton's Cajun Seasoning;Condiments;35;17.6;WHITC
+1996-11-01;10344;8;Northwoods Cranberry Sauce;Condiments;70;32.0;WHITC
+1996-11-04;10345;8;Northwoods Cranberry Sauce;Condiments;70;32.0;QUICK
+1996-11-04;10345;19;Teatime Chocolate Biscuits;Confections;80;7.3;QUICK
+1996-11-04;10345;42;Singaporean Hokkien Fried Mee;Grains/Cereals;9;11.2;QUICK
+1996-11-05;10346;17;Alice Mutton;Meat/Poultry;36;31.2;RATTC
+1996-11-05;10346;56;Gnocchi di nonna Alice;Grains/Cereals;20;30.4;RATTC
+1996-11-06;10347;25;NuNuCa Nuß-Nougat-Creme;Confections;10;11.2;FAMIA
+1996-11-06;10347;39;Chartreuse verte;Beverages;50;14.4;FAMIA
+1996-11-06;10347;40;Boston Crab Meat;Seafood;4;14.7;FAMIA
+1996-11-06;10347;75;Rhönbräu Klosterbier;Beverages;6;6.2;FAMIA
+1996-11-07;10348;1;Chai;Beverages;15;14.4;WANDK
+1996-11-07;10348;23;Tunnbröd;Grains/Cereals;25;7.2;WANDK
+1996-11-08;10349;54;Tourtière;Meat/Poultry;24;5.9;SPLIR
+1996-11-11;10350;50;Valkoinen suklaa;Confections;15;13.0;LAMAI
+1996-11-11;10350;69;Gudbrandsdalsost;Dairy Products;18;28.8;LAMAI
+1996-11-11;10351;38;Côte de Blaye;Beverages;20;210.8;ERNSH
+1996-11-11;10351;41;Jack's New England Clam Chowder;Seafood;13;7.7;ERNSH
+1996-11-11;10351;44;Gula Malacca;Condiments;77;15.5;ERNSH
+1996-11-11;10351;65;Louisiana Fiery Hot Pepper Sauce;Condiments;10;16.8;ERNSH
+1996-11-12;10352;24;Guaraná Fantástica;Beverages;10;3.6;FURIB
+1996-11-12;10352;54;Tourtière;Meat/Poultry;20;5.9;FURIB
+1996-11-13;10353;11;Queso Cabrales;Dairy Products;12;16.8;PICCO
+1996-11-13;10353;38;Côte de Blaye;Beverages;50;210.8;PICCO
+1996-11-14;10354;1;Chai;Beverages;12;14.4;PERIC
+1996-11-14;10354;29;Thüringer Rostbratwurst;Meat/Poultry;4;99.0;PERIC
+1996-11-15;10355;24;Guaraná Fantástica;Beverages;25;3.6;AROUT
+1996-11-15;10355;57;Ravioli Angelo;Grains/Cereals;25;15.6;AROUT
+1996-11-18;10356;31;Gorgonzola Telino;Dairy Products;30;10.0;WANDK
+1996-11-18;10356;55;Pâté chinois;Meat/Poultry;12;19.2;WANDK
+1996-11-18;10356;69;Gudbrandsdalsost;Dairy Products;20;28.8;WANDK
+1996-11-19;10357;10;Ikura;Seafood;30;24.8;LILAS
+1996-11-19;10357;26;Gumbär Gummibärchen;Confections;16;24.9;LILAS
+1996-11-19;10357;60;Camembert Pierrot;Dairy Products;8;27.2;LILAS
+1996-11-20;10358;24;Guaraná Fantástica;Beverages;10;3.6;LAMAI
+1996-11-20;10358;34;Sasquatch Ale;Beverages;10;11.2;LAMAI
+1996-11-20;10358;36;Inlagd Sill;Seafood;20;15.2;LAMAI
+1996-11-21;10359;16;Pavlova;Confections;56;13.9;SEVES
+1996-11-21;10359;31;Gorgonzola Telino;Dairy Products;70;10.0;SEVES
+1996-11-21;10359;60;Camembert Pierrot;Dairy Products;80;27.2;SEVES
+1996-11-22;10360;28;Rössle Sauerkraut;Produce;30;36.4;BLONP
+1996-11-22;10360;29;Thüringer Rostbratwurst;Meat/Poultry;35;99.0;BLONP
+1996-11-22;10360;38;Côte de Blaye;Beverages;10;210.8;BLONP
+1996-11-22;10360;49;Maxilaku;Confections;35;16.0;BLONP
+1996-11-22;10360;54;Tourtière;Meat/Poultry;28;5.9;BLONP
+1996-11-22;10361;39;Chartreuse verte;Beverages;54;14.4;QUICK
+1996-11-22;10361;60;Camembert Pierrot;Dairy Products;55;27.2;QUICK
+1996-11-25;10362;25;NuNuCa Nuß-Nougat-Creme;Confections;50;11.2;BONAP
+1996-11-25;10362;51;Manjimup Dried Apples;Produce;20;42.4;BONAP
+1996-11-25;10362;54;Tourtière;Meat/Poultry;24;5.9;BONAP
+1996-11-26;10363;31;Gorgonzola Telino;Dairy Products;20;10.0;DRACD
+1996-11-26;10363;75;Rhönbräu Klosterbier;Beverages;12;6.2;DRACD
+1996-11-26;10363;76;Lakkalikööri;Beverages;12;14.4;DRACD
+1996-11-26;10364;69;Gudbrandsdalsost;Dairy Products;30;28.8;EASTC
+1996-11-26;10364;71;Flotemysost;Dairy Products;5;17.2;EASTC
+1996-11-27;10365;11;Queso Cabrales;Dairy Products;24;16.8;ANTON
+1996-11-28;10366;65;Louisiana Fiery Hot Pepper Sauce;Condiments;5;16.8;GALED
+1996-11-28;10366;77;Original Frankfurter grüne Soße;Condiments;5;10.4;GALED
+1996-11-28;10367;34;Sasquatch Ale;Beverages;36;11.2;VAFFE
+1996-11-28;10367;54;Tourtière;Meat/Poultry;18;5.9;VAFFE
+1996-11-28;10367;65;Louisiana Fiery Hot Pepper Sauce;Condiments;15;16.8;VAFFE
+1996-11-28;10367;77;Original Frankfurter grüne Soße;Condiments;7;10.4;VAFFE
+1996-11-29;10368;21;Sir Rodney's Scones;Confections;5;8.0;ERNSH
+1996-11-29;10368;28;Rössle Sauerkraut;Produce;13;36.4;ERNSH
+1996-11-29;10368;57;Ravioli Angelo;Grains/Cereals;25;15.6;ERNSH
+1996-11-29;10368;64;Wimmers gute Semmelknödel;Grains/Cereals;35;26.6;ERNSH
+1996-12-02;10369;29;Thüringer Rostbratwurst;Meat/Poultry;20;99.0;SPLIR
+1996-12-02;10369;56;Gnocchi di nonna Alice;Grains/Cereals;18;30.4;SPLIR
+1996-12-03;10370;1;Chai;Beverages;15;14.4;CHOPS
+1996-12-03;10370;64;Wimmers gute Semmelknödel;Grains/Cereals;30;26.6;CHOPS
+1996-12-03;10370;74;Longlife Tofu;Produce;20;8.0;CHOPS
+1996-12-03;10371;36;Inlagd Sill;Seafood;6;15.2;LAMAI
+1996-12-04;10372;20;Sir Rodney's Marmalade;Confections;12;64.8;QUEEN
+1996-12-04;10372;38;Côte de Blaye;Beverages;40;210.8;QUEEN
+1996-12-04;10372;60;Camembert Pierrot;Dairy Products;70;27.2;QUEEN
+1996-12-04;10372;72;Mozzarella di Giovanni;Dairy Products;42;27.8;QUEEN
+1996-12-05;10373;58;Escargots de Bourgogne;Seafood;80;10.6;HUNGO
+1996-12-05;10373;71;Flotemysost;Dairy Products;50;17.2;HUNGO
+1996-12-05;10374;31;Gorgonzola Telino;Dairy Products;30;10.0;WOLZA
+1996-12-05;10374;58;Escargots de Bourgogne;Seafood;15;10.6;WOLZA
+1996-12-06;10375;14;Tofu;Produce;15;18.6;HUNGC
+1996-12-06;10375;54;Tourtière;Meat/Poultry;10;5.9;HUNGC
+1996-12-09;10376;31;Gorgonzola Telino;Dairy Products;42;10.0;MEREP
+1996-12-09;10377;28;Rössle Sauerkraut;Produce;20;36.4;SEVES
+1996-12-09;10377;39;Chartreuse verte;Beverages;20;14.4;SEVES
+1996-12-10;10378;71;Flotemysost;Dairy Products;6;17.2;FOLKO
+1996-12-11;10379;41;Jack's New England Clam Chowder;Seafood;8;7.7;QUEDE
+1996-12-11;10379;63;Vegie-spread;Condiments;16;35.1;QUEDE
+1996-12-11;10379;65;Louisiana Fiery Hot Pepper Sauce;Condiments;20;16.8;QUEDE
+1996-12-12;10380;30;Nord-Ost Matjeshering;Seafood;18;20.7;HUNGO
+1996-12-12;10380;53;Perth Pasties;Meat/Poultry;20;26.2;HUNGO
+1996-12-12;10380;60;Camembert Pierrot;Dairy Products;6;27.2;HUNGO
+1996-12-12;10380;70;Outback Lager;Beverages;30;12.0;HUNGO
+1996-12-12;10381;74;Longlife Tofu;Produce;14;8.0;LILAS
+1996-12-13;10382;5;Chef Anton's Gumbo Mix;Condiments;32;17.0;ERNSH
+1996-12-13;10382;18;Carnarvon Tigers;Seafood;9;50.0;ERNSH
+1996-12-13;10382;29;Thüringer Rostbratwurst;Meat/Poultry;14;99.0;ERNSH
+1996-12-13;10382;33;Geitost;Dairy Products;60;2.0;ERNSH
+1996-12-13;10382;74;Longlife Tofu;Produce;50;8.0;ERNSH
+1996-12-16;10383;13;Konbu;Seafood;20;4.8;AROUT
+1996-12-16;10383;50;Valkoinen suklaa;Confections;15;13.0;AROUT
+1996-12-16;10383;56;Gnocchi di nonna Alice;Grains/Cereals;20;30.4;AROUT
+1996-12-16;10384;20;Sir Rodney's Marmalade;Confections;28;64.8;BERGS
+1996-12-16;10384;60;Camembert Pierrot;Dairy Products;15;27.2;BERGS
+1996-12-17;10385;7;Uncle Bob's Organic Dried Pears;Produce;10;24.0;SPLIR
+1996-12-17;10385;60;Camembert Pierrot;Dairy Products;20;27.2;SPLIR
+1996-12-17;10385;68;Scottish Longbreads;Confections;8;10.0;SPLIR
+1996-12-18;10386;24;Guaraná Fantástica;Beverages;15;3.6;FAMIA
+1996-12-18;10386;34;Sasquatch Ale;Beverages;10;11.2;FAMIA
+1996-12-18;10387;24;Guaraná Fantástica;Beverages;15;3.6;SANTG
+1996-12-18;10387;28;Rössle Sauerkraut;Produce;6;36.4;SANTG
+1996-12-18;10387;59;Raclette Courdavault;Dairy Products;12;44.0;SANTG
+1996-12-18;10387;71;Flotemysost;Dairy Products;15;17.2;SANTG
+1996-12-19;10388;45;Rogede sild;Seafood;15;7.6;SEVES
+1996-12-19;10388;52;Filo Mix;Grains/Cereals;20;5.6;SEVES
+1996-12-19;10388;53;Perth Pasties;Meat/Poultry;40;26.2;SEVES
+1996-12-20;10389;10;Ikura;Seafood;16;24.8;BOTTM
+1996-12-20;10389;55;Pâté chinois;Meat/Poultry;15;19.2;BOTTM
+1996-12-20;10389;62;Tarte au sucre;Confections;20;39.4;BOTTM
+1996-12-20;10389;70;Outback Lager;Beverages;30;12.0;BOTTM
+1996-12-23;10390;31;Gorgonzola Telino;Dairy Products;60;10.0;ERNSH
+1996-12-23;10390;35;Steeleye Stout;Beverages;40;14.4;ERNSH
+1996-12-23;10390;46;Spegesild;Seafood;45;9.6;ERNSH
+1996-12-23;10390;72;Mozzarella di Giovanni;Dairy Products;24;27.8;ERNSH
+1996-12-23;10391;13;Konbu;Seafood;18;4.8;DRACD
+1996-12-24;10392;69;Gudbrandsdalsost;Dairy Products;50;28.8;PICCO
+1996-12-25;10393;2;Chang;Beverages;25;15.2;SAVEA
+1996-12-25;10393;14;Tofu;Produce;42;18.6;SAVEA
+1996-12-25;10393;25;NuNuCa Nuß-Nougat-Creme;Confections;7;11.2;SAVEA
+1996-12-25;10393;26;Gumbär Gummibärchen;Confections;70;24.9;SAVEA
+1996-12-25;10393;31;Gorgonzola Telino;Dairy Products;32;10.0;SAVEA
+1996-12-25;10394;13;Konbu;Seafood;10;4.8;HUNGC
+1996-12-25;10394;62;Tarte au sucre;Confections;10;39.4;HUNGC
+1996-12-26;10395;46;Spegesild;Seafood;28;9.6;HILAA
+1996-12-26;10395;53;Perth Pasties;Meat/Poultry;70;26.2;HILAA
+1996-12-26;10395;69;Gudbrandsdalsost;Dairy Products;8;28.8;HILAA
+1996-12-27;10396;23;Tunnbröd;Grains/Cereals;40;7.2;FRANK
+1996-12-27;10396;71;Flotemysost;Dairy Products;60;17.2;FRANK
+1996-12-27;10396;72;Mozzarella di Giovanni;Dairy Products;21;27.8;FRANK
+1996-12-27;10397;21;Sir Rodney's Scones;Confections;10;8.0;PRINI
+1996-12-27;10397;51;Manjimup Dried Apples;Produce;18;42.4;PRINI
+1996-12-30;10398;35;Steeleye Stout;Beverages;30;14.4;SAVEA
+1996-12-30;10398;55;Pâté chinois;Meat/Poultry;120;19.2;SAVEA
+1996-12-31;10399;68;Scottish Longbreads;Confections;60;10.0;VAFFE
+1996-12-31;10399;71;Flotemysost;Dairy Products;30;17.2;VAFFE
+1996-12-31;10399;76;Lakkalikööri;Beverages;35;14.4;VAFFE
+1996-12-31;10399;77;Original Frankfurter grüne Soße;Condiments;14;10.4;VAFFE
+1997-01-01;10400;29;Thüringer Rostbratwurst;Meat/Poultry;21;99.0;EASTC
+1997-01-01;10400;35;Steeleye Stout;Beverages;35;14.4;EASTC
+1997-01-01;10400;49;Maxilaku;Confections;30;16.0;EASTC
+1997-01-01;10401;30;Nord-Ost Matjeshering;Seafood;18;20.7;RATTC
+1997-01-01;10401;56;Gnocchi di nonna Alice;Grains/Cereals;70;30.4;RATTC
+1997-01-01;10401;65;Louisiana Fiery Hot Pepper Sauce;Condiments;20;16.8;RATTC
+1997-01-01;10401;71;Flotemysost;Dairy Products;60;17.2;RATTC
+1997-01-02;10402;23;Tunnbröd;Grains/Cereals;60;7.2;ERNSH
+1997-01-02;10402;63;Vegie-spread;Condiments;65;35.1;ERNSH
+1997-01-03;10403;16;Pavlova;Confections;21;13.9;ERNSH
+1997-01-03;10403;48;Chocolade;Confections;70;10.2;ERNSH
+1997-01-03;10404;26;Gumbär Gummibärchen;Confections;30;24.9;MAGAA
+1997-01-03;10404;42;Singaporean Hokkien Fried Mee;Grains/Cereals;40;11.2;MAGAA
+1997-01-03;10404;49;Maxilaku;Confections;30;16.0;MAGAA
+1997-01-06;10405;3;Aniseed Syrup;Condiments;50;8.0;LINOD
+1997-01-07;10406;1;Chai;Beverages;10;14.4;QUEEN
+1997-01-07;10406;21;Sir Rodney's Scones;Confections;30;8.0;QUEEN
+1997-01-07;10406;28;Rössle Sauerkraut;Produce;42;36.4;QUEEN
+1997-01-07;10406;36;Inlagd Sill;Seafood;5;15.2;QUEEN
+1997-01-07;10406;40;Boston Crab Meat;Seafood;2;14.7;QUEEN
+1997-01-07;10407;11;Queso Cabrales;Dairy Products;30;16.8;OTTIK
+1997-01-07;10407;69;Gudbrandsdalsost;Dairy Products;15;28.8;OTTIK
+1997-01-07;10407;71;Flotemysost;Dairy Products;15;17.2;OTTIK
+1997-01-08;10408;37;Gravad lax;Seafood;10;20.8;FOLIG
+1997-01-08;10408;54;Tourtière;Meat/Poultry;6;5.9;FOLIG
+1997-01-08;10408;62;Tarte au sucre;Confections;35;39.4;FOLIG
+1997-01-09;10409;14;Tofu;Produce;12;18.6;OCEAN
+1997-01-09;10409;21;Sir Rodney's Scones;Confections;12;8.0;OCEAN
+1997-01-10;10410;33;Geitost;Dairy Products;49;2.0;BOTTM
+1997-01-10;10410;59;Raclette Courdavault;Dairy Products;16;44.0;BOTTM
+1997-01-10;10411;41;Jack's New England Clam Chowder;Seafood;25;7.7;BOTTM
+1997-01-10;10411;44;Gula Malacca;Condiments;40;15.5;BOTTM
+1997-01-10;10411;59;Raclette Courdavault;Dairy Products;9;44.0;BOTTM
+1997-01-13;10412;14;Tofu;Produce;20;18.6;WARTH
+1997-01-14;10413;1;Chai;Beverages;24;14.4;LAMAI
+1997-01-14;10413;62;Tarte au sucre;Confections;40;39.4;LAMAI
+1997-01-14;10413;76;Lakkalikööri;Beverages;14;14.4;LAMAI
+1997-01-14;10414;19;Teatime Chocolate Biscuits;Confections;18;7.3;FAMIA
+1997-01-14;10414;33;Geitost;Dairy Products;50;2.0;FAMIA
+1997-01-15;10415;17;Alice Mutton;Meat/Poultry;2;31.2;HUNGC
+1997-01-15;10415;33;Geitost;Dairy Products;20;2.0;HUNGC
+1997-01-16;10416;19;Teatime Chocolate Biscuits;Confections;20;7.3;WARTH
+1997-01-16;10416;53;Perth Pasties;Meat/Poultry;10;26.2;WARTH
+1997-01-16;10416;57;Ravioli Angelo;Grains/Cereals;20;15.6;WARTH
+1997-01-16;10417;38;Côte de Blaye;Beverages;50;210.8;SIMOB
+1997-01-16;10417;46;Spegesild;Seafood;2;9.6;SIMOB
+1997-01-16;10417;68;Scottish Longbreads;Confections;36;10.0;SIMOB
+1997-01-16;10417;77;Original Frankfurter grüne Soße;Condiments;35;10.4;SIMOB
+1997-01-17;10418;2;Chang;Beverages;60;15.2;QUICK
+1997-01-17;10418;47;Zaanse koeken;Confections;55;7.6;QUICK
+1997-01-17;10418;61;Sirop d'érable;Condiments;16;22.8;QUICK
+1997-01-17;10418;74;Longlife Tofu;Produce;15;8.0;QUICK
+1997-01-20;10419;60;Camembert Pierrot;Dairy Products;60;27.2;RICSU
+1997-01-20;10419;69;Gudbrandsdalsost;Dairy Products;20;28.8;RICSU
+1997-01-21;10420;9;Mishi Kobe Niku;Meat/Poultry;20;77.6;WELLI
+1997-01-21;10420;13;Konbu;Seafood;2;4.8;WELLI
+1997-01-21;10420;70;Outback Lager;Beverages;8;12.0;WELLI
+1997-01-21;10420;73;Röd Kaviar;Seafood;20;12.0;WELLI
+1997-01-21;10421;19;Teatime Chocolate Biscuits;Confections;4;7.3;QUEDE
+1997-01-21;10421;26;Gumbär Gummibärchen;Confections;30;24.9;QUEDE
+1997-01-21;10421;53;Perth Pasties;Meat/Poultry;15;26.2;QUEDE
+1997-01-21;10421;77;Original Frankfurter grüne Soße;Condiments;10;10.4;QUEDE
+1997-01-22;10422;26;Gumbär Gummibärchen;Confections;2;24.9;FRANS
+1997-01-23;10423;31;Gorgonzola Telino;Dairy Products;14;10.0;GOURL
+1997-01-23;10423;59;Raclette Courdavault;Dairy Products;20;44.0;GOURL
+1997-01-23;10424;35;Steeleye Stout;Beverages;60;14.4;MEREP
+1997-01-23;10424;38;Côte de Blaye;Beverages;49;210.8;MEREP
+1997-01-23;10424;68;Scottish Longbreads;Confections;30;10.0;MEREP
+1997-01-24;10425;55;Pâté chinois;Meat/Poultry;10;19.2;LAMAI
+1997-01-24;10425;76;Lakkalikööri;Beverages;20;14.4;LAMAI
+1997-01-27;10426;56;Gnocchi di nonna Alice;Grains/Cereals;5;30.4;GALED
+1997-01-27;10426;64;Wimmers gute Semmelknödel;Grains/Cereals;7;26.6;GALED
+1997-01-27;10427;14;Tofu;Produce;35;18.6;PICCO
+1997-01-28;10428;46;Spegesild;Seafood;20;9.6;REGGC
+1997-01-29;10429;50;Valkoinen suklaa;Confections;40;13.0;HUNGO
+1997-01-29;10429;63;Vegie-spread;Condiments;35;35.1;HUNGO
+1997-01-30;10430;17;Alice Mutton;Meat/Poultry;45;31.2;ERNSH
+1997-01-30;10430;21;Sir Rodney's Scones;Confections;50;8.0;ERNSH
+1997-01-30;10430;56;Gnocchi di nonna Alice;Grains/Cereals;30;30.4;ERNSH
+1997-01-30;10430;59;Raclette Courdavault;Dairy Products;70;44.0;ERNSH
+1997-01-30;10431;17;Alice Mutton;Meat/Poultry;50;31.2;BOTTM
+1997-01-30;10431;40;Boston Crab Meat;Seafood;50;14.7;BOTTM
+1997-01-30;10431;47;Zaanse koeken;Confections;30;7.6;BOTTM
+1997-01-31;10432;26;Gumbär Gummibärchen;Confections;10;24.9;SPLIR
+1997-01-31;10432;54;Tourtière;Meat/Poultry;40;5.9;SPLIR
+1997-02-03;10433;56;Gnocchi di nonna Alice;Grains/Cereals;28;30.4;PRINI
+1997-02-03;10434;11;Queso Cabrales;Dairy Products;6;16.8;FOLKO
+1997-02-03;10434;76;Lakkalikööri;Beverages;18;14.4;FOLKO
+1997-02-04;10435;2;Chang;Beverages;10;15.2;CONSH
+1997-02-04;10435;22;Gustaf's Knäckebröd;Grains/Cereals;12;16.8;CONSH
+1997-02-04;10435;72;Mozzarella di Giovanni;Dairy Products;10;27.8;CONSH
+1997-02-05;10436;46;Spegesild;Seafood;5;9.6;BLONP
+1997-02-05;10436;56;Gnocchi di nonna Alice;Grains/Cereals;40;30.4;BLONP
+1997-02-05;10436;64;Wimmers gute Semmelknödel;Grains/Cereals;30;26.6;BLONP
+1997-02-05;10436;75;Rhönbräu Klosterbier;Beverages;24;6.2;BLONP
+1997-02-05;10437;53;Perth Pasties;Meat/Poultry;15;26.2;WARTH
+1997-02-06;10438;19;Teatime Chocolate Biscuits;Confections;15;7.3;TOMSP
+1997-02-06;10438;34;Sasquatch Ale;Beverages;20;11.2;TOMSP
+1997-02-06;10438;57;Ravioli Angelo;Grains/Cereals;15;15.6;TOMSP
+1997-02-07;10439;12;Queso Manchego La Pastora;Dairy Products;15;30.4;MEREP
+1997-02-07;10439;16;Pavlova;Confections;16;13.9;MEREP
+1997-02-07;10439;64;Wimmers gute Semmelknödel;Grains/Cereals;6;26.6;MEREP
+1997-02-07;10439;74;Longlife Tofu;Produce;30;8.0;MEREP
+1997-02-10;10440;2;Chang;Beverages;45;15.2;SAVEA
+1997-02-10;10440;16;Pavlova;Confections;49;13.9;SAVEA
+1997-02-10;10440;29;Thüringer Rostbratwurst;Meat/Poultry;24;99.0;SAVEA
+1997-02-10;10440;61;Sirop d'érable;Condiments;90;22.8;SAVEA
+1997-02-10;10441;27;Schoggi Schokolade;Confections;50;35.1;OLDWO
+1997-02-11;10442;11;Queso Cabrales;Dairy Products;30;16.8;ERNSH
+1997-02-11;10442;54;Tourtière;Meat/Poultry;80;5.9;ERNSH
+1997-02-11;10442;66;Louisiana Hot Spiced Okra;Condiments;60;13.6;ERNSH
+1997-02-12;10443;11;Queso Cabrales;Dairy Products;6;16.8;REGGC
+1997-02-12;10443;28;Rössle Sauerkraut;Produce;12;36.4;REGGC
+1997-02-12;10444;17;Alice Mutton;Meat/Poultry;10;31.2;BERGS
+1997-02-12;10444;26;Gumbär Gummibärchen;Confections;15;24.9;BERGS
+1997-02-12;10444;35;Steeleye Stout;Beverages;8;14.4;BERGS
+1997-02-12;10444;41;Jack's New England Clam Chowder;Seafood;30;7.7;BERGS
+1997-02-13;10445;39;Chartreuse verte;Beverages;6;14.4;BERGS
+1997-02-13;10445;54;Tourtière;Meat/Poultry;15;5.9;BERGS
+1997-02-14;10446;19;Teatime Chocolate Biscuits;Confections;12;7.3;TOMSP
+1997-02-14;10446;24;Guaraná Fantástica;Beverages;20;3.6;TOMSP
+1997-02-14;10446;31;Gorgonzola Telino;Dairy Products;3;10.0;TOMSP
+1997-02-14;10446;52;Filo Mix;Grains/Cereals;15;5.6;TOMSP
+1997-02-14;10447;19;Teatime Chocolate Biscuits;Confections;40;7.3;RICAR
+1997-02-14;10447;65;Louisiana Fiery Hot Pepper Sauce;Condiments;35;16.8;RICAR
+1997-02-14;10447;71;Flotemysost;Dairy Products;2;17.2;RICAR
+1997-02-17;10448;26;Gumbär Gummibärchen;Confections;6;24.9;RANCH
+1997-02-17;10448;40;Boston Crab Meat;Seafood;20;14.7;RANCH
+1997-02-18;10449;10;Ikura;Seafood;14;24.8;BLONP
+1997-02-18;10449;52;Filo Mix;Grains/Cereals;20;5.6;BLONP
+1997-02-18;10449;62;Tarte au sucre;Confections;35;39.4;BLONP
+1997-02-19;10450;10;Ikura;Seafood;20;24.8;VICTE
+1997-02-19;10450;54;Tourtière;Meat/Poultry;6;5.9;VICTE
+1997-02-19;10451;55;Pâté chinois;Meat/Poultry;120;19.2;QUICK
+1997-02-19;10451;64;Wimmers gute Semmelknödel;Grains/Cereals;35;26.6;QUICK
+1997-02-19;10451;65;Louisiana Fiery Hot Pepper Sauce;Condiments;28;16.8;QUICK
+1997-02-19;10451;77;Original Frankfurter grüne Soße;Condiments;55;10.4;QUICK
+1997-02-20;10452;28;Rössle Sauerkraut;Produce;15;36.4;SAVEA
+1997-02-20;10452;44;Gula Malacca;Condiments;100;15.5;SAVEA
+1997-02-21;10453;48;Chocolade;Confections;15;10.2;AROUT
+1997-02-21;10453;70;Outback Lager;Beverages;25;12.0;AROUT
+1997-02-21;10454;16;Pavlova;Confections;20;13.9;LAMAI
+1997-02-21;10454;33;Geitost;Dairy Products;20;2.0;LAMAI
+1997-02-21;10454;46;Spegesild;Seafood;10;9.6;LAMAI
+1997-02-24;10455;39;Chartreuse verte;Beverages;20;14.4;WARTH
+1997-02-24;10455;53;Perth Pasties;Meat/Poultry;50;26.2;WARTH
+1997-02-24;10455;61;Sirop d'érable;Condiments;25;22.8;WARTH
+1997-02-24;10455;71;Flotemysost;Dairy Products;30;17.2;WARTH
+1997-02-25;10456;21;Sir Rodney's Scones;Confections;40;8.0;KOENE
+1997-02-25;10456;49;Maxilaku;Confections;21;16.0;KOENE
+1997-02-25;10457;59;Raclette Courdavault;Dairy Products;36;44.0;KOENE
+1997-02-26;10458;26;Gumbär Gummibärchen;Confections;30;24.9;SUPRD
+1997-02-26;10458;28;Rössle Sauerkraut;Produce;30;36.4;SUPRD
+1997-02-26;10458;43;Ipoh Coffee;Beverages;20;36.8;SUPRD
+1997-02-26;10458;56;Gnocchi di nonna Alice;Grains/Cereals;15;30.4;SUPRD
+1997-02-26;10458;71;Flotemysost;Dairy Products;50;17.2;SUPRD
+1997-02-27;10459;7;Uncle Bob's Organic Dried Pears;Produce;16;24.0;VICTE
+1997-02-27;10459;46;Spegesild;Seafood;20;9.6;VICTE
+1997-02-27;10459;72;Mozzarella di Giovanni;Dairy Products;40;27.8;VICTE
+1997-02-28;10460;68;Scottish Longbreads;Confections;21;10.0;FOLKO
+1997-02-28;10460;75;Rhönbräu Klosterbier;Beverages;4;6.2;FOLKO
+1997-02-28;10461;21;Sir Rodney's Scones;Confections;40;8.0;LILAS
+1997-02-28;10461;30;Nord-Ost Matjeshering;Seafood;28;20.7;LILAS
+1997-02-28;10461;55;Pâté chinois;Meat/Poultry;60;19.2;LILAS
+1997-03-03;10462;13;Konbu;Seafood;1;4.8;CONSH
+1997-03-03;10462;23;Tunnbröd;Grains/Cereals;21;7.2;CONSH
+1997-03-04;10463;19;Teatime Chocolate Biscuits;Confections;21;7.3;SUPRD
+1997-03-04;10463;42;Singaporean Hokkien Fried Mee;Grains/Cereals;50;11.2;SUPRD
+1997-03-04;10464;4;Chef Anton's Cajun Seasoning;Condiments;16;17.6;FURIB
+1997-03-04;10464;43;Ipoh Coffee;Beverages;3;36.8;FURIB
+1997-03-04;10464;56;Gnocchi di nonna Alice;Grains/Cereals;30;30.4;FURIB
+1997-03-04;10464;60;Camembert Pierrot;Dairy Products;20;27.2;FURIB
+1997-03-05;10465;24;Guaraná Fantástica;Beverages;25;3.6;VAFFE
+1997-03-05;10465;29;Thüringer Rostbratwurst;Meat/Poultry;18;99.0;VAFFE
+1997-03-05;10465;40;Boston Crab Meat;Seafood;20;14.7;VAFFE
+1997-03-05;10465;45;Rogede sild;Seafood;30;7.6;VAFFE
+1997-03-05;10465;50;Valkoinen suklaa;Confections;25;13.0;VAFFE
+1997-03-06;10466;11;Queso Cabrales;Dairy Products;10;16.8;COMMI
+1997-03-06;10466;46;Spegesild;Seafood;5;9.6;COMMI
+1997-03-06;10467;24;Guaraná Fantástica;Beverages;28;3.6;MAGAA
+1997-03-06;10467;25;NuNuCa Nuß-Nougat-Creme;Confections;12;11.2;MAGAA
+1997-03-07;10468;30;Nord-Ost Matjeshering;Seafood;8;20.7;KOENE
+1997-03-07;10468;43;Ipoh Coffee;Beverages;15;36.8;KOENE
+1997-03-10;10469;2;Chang;Beverages;40;15.2;WHITC
+1997-03-10;10469;16;Pavlova;Confections;35;13.9;WHITC
+1997-03-10;10469;44;Gula Malacca;Condiments;2;15.5;WHITC
+1997-03-11;10470;18;Carnarvon Tigers;Seafood;30;50.0;BONAP
+1997-03-11;10470;23;Tunnbröd;Grains/Cereals;15;7.2;BONAP
+1997-03-11;10470;64;Wimmers gute Semmelknödel;Grains/Cereals;8;26.6;BONAP
+1997-03-11;10471;7;Uncle Bob's Organic Dried Pears;Produce;30;24.0;BSBEV
+1997-03-11;10471;56;Gnocchi di nonna Alice;Grains/Cereals;20;30.4;BSBEV
+1997-03-12;10472;24;Guaraná Fantástica;Beverages;80;3.6;SEVES
+1997-03-12;10472;51;Manjimup Dried Apples;Produce;18;42.4;SEVES
+1997-03-13;10473;33;Geitost;Dairy Products;12;2.0;ISLAT
+1997-03-13;10473;71;Flotemysost;Dairy Products;12;17.2;ISLAT
+1997-03-13;10474;14;Tofu;Produce;12;18.6;PERIC
+1997-03-13;10474;28;Rössle Sauerkraut;Produce;18;36.4;PERIC
+1997-03-13;10474;40;Boston Crab Meat;Seafood;21;14.7;PERIC
+1997-03-13;10474;75;Rhönbräu Klosterbier;Beverages;10;6.2;PERIC
+1997-03-14;10475;31;Gorgonzola Telino;Dairy Products;35;10.0;SUPRD
+1997-03-14;10475;66;Louisiana Hot Spiced Okra;Condiments;60;13.6;SUPRD
+1997-03-14;10475;76;Lakkalikööri;Beverages;42;14.4;SUPRD
+1997-03-17;10476;55;Pâté chinois;Meat/Poultry;2;19.2;HILAA
+1997-03-17;10476;70;Outback Lager;Beverages;12;12.0;HILAA
+1997-03-17;10477;1;Chai;Beverages;15;14.4;PRINI
+1997-03-17;10477;21;Sir Rodney's Scones;Confections;21;8.0;PRINI
+1997-03-17;10477;39;Chartreuse verte;Beverages;20;14.4;PRINI
+1997-03-18;10478;10;Ikura;Seafood;20;24.8;VICTE
+1997-03-19;10479;38;Côte de Blaye;Beverages;30;210.8;RATTC
+1997-03-19;10479;53;Perth Pasties;Meat/Poultry;28;26.2;RATTC
+1997-03-19;10479;59;Raclette Courdavault;Dairy Products;60;44.0;RATTC
+1997-03-19;10479;64;Wimmers gute Semmelknödel;Grains/Cereals;30;26.6;RATTC
+1997-03-20;10480;47;Zaanse koeken;Confections;30;7.6;FOLIG
+1997-03-20;10480;59;Raclette Courdavault;Dairy Products;12;44.0;FOLIG
+1997-03-20;10481;49;Maxilaku;Confections;24;16.0;RICAR
+1997-03-20;10481;60;Camembert Pierrot;Dairy Products;40;27.2;RICAR
+1997-03-21;10482;40;Boston Crab Meat;Seafood;10;14.7;LAZYK
+1997-03-24;10483;34;Sasquatch Ale;Beverages;35;11.2;WHITC
+1997-03-24;10483;77;Original Frankfurter grüne Soße;Condiments;30;10.4;WHITC
+1997-03-24;10484;21;Sir Rodney's Scones;Confections;14;8.0;BSBEV
+1997-03-24;10484;40;Boston Crab Meat;Seafood;10;14.7;BSBEV
+1997-03-24;10484;51;Manjimup Dried Apples;Produce;3;42.4;BSBEV
+1997-03-25;10485;2;Chang;Beverages;20;15.2;LINOD
+1997-03-25;10485;3;Aniseed Syrup;Condiments;20;8.0;LINOD
+1997-03-25;10485;55;Pâté chinois;Meat/Poultry;30;19.2;LINOD
+1997-03-25;10485;70;Outback Lager;Beverages;60;12.0;LINOD
+1997-03-26;10486;11;Queso Cabrales;Dairy Products;5;16.8;HILAA
+1997-03-26;10486;51;Manjimup Dried Apples;Produce;25;42.4;HILAA
+1997-03-26;10486;74;Longlife Tofu;Produce;16;8.0;HILAA
+1997-03-26;10487;19;Teatime Chocolate Biscuits;Confections;5;7.3;QUEEN
+1997-03-26;10487;26;Gumbär Gummibärchen;Confections;30;24.9;QUEEN
+1997-03-26;10487;54;Tourtière;Meat/Poultry;24;5.9;QUEEN
+1997-03-27;10488;59;Raclette Courdavault;Dairy Products;30;44.0;FRANK
+1997-03-27;10488;73;Röd Kaviar;Seafood;20;12.0;FRANK
+1997-03-28;10489;11;Queso Cabrales;Dairy Products;15;16.8;PICCO
+1997-03-28;10489;16;Pavlova;Confections;18;13.9;PICCO
+1997-03-31;10490;59;Raclette Courdavault;Dairy Products;60;44.0;HILAA
+1997-03-31;10490;68;Scottish Longbreads;Confections;30;10.0;HILAA
+1997-03-31;10490;75;Rhönbräu Klosterbier;Beverages;36;6.2;HILAA
+1997-03-31;10491;44;Gula Malacca;Condiments;15;15.5;FURIB
+1997-03-31;10491;77;Original Frankfurter grüne Soße;Condiments;7;10.4;FURIB
+1997-04-01;10492;25;NuNuCa Nuß-Nougat-Creme;Confections;60;11.2;BOTTM
+1997-04-01;10492;42;Singaporean Hokkien Fried Mee;Grains/Cereals;20;11.2;BOTTM
+1997-04-02;10493;65;Louisiana Fiery Hot Pepper Sauce;Condiments;15;16.8;LAMAI
+1997-04-02;10493;66;Louisiana Hot Spiced Okra;Condiments;10;13.6;LAMAI
+1997-04-02;10493;69;Gudbrandsdalsost;Dairy Products;10;28.8;LAMAI
+1997-04-02;10494;56;Gnocchi di nonna Alice;Grains/Cereals;30;30.4;COMMI
+1997-04-03;10495;23;Tunnbröd;Grains/Cereals;10;7.2;LAUGB
+1997-04-03;10495;41;Jack's New England Clam Chowder;Seafood;20;7.7;LAUGB
+1997-04-03;10495;77;Original Frankfurter grüne Soße;Condiments;5;10.4;LAUGB
+1997-04-04;10496;31;Gorgonzola Telino;Dairy Products;20;10.0;TRADH
+1997-04-04;10497;56;Gnocchi di nonna Alice;Grains/Cereals;14;30.4;LEHMS
+1997-04-04;10497;72;Mozzarella di Giovanni;Dairy Products;25;27.8;LEHMS
+1997-04-04;10497;77;Original Frankfurter grüne Soße;Condiments;25;10.4;LEHMS
+1997-04-07;10498;24;Guaraná Fantástica;Beverages;14;4.5;HILAA
+1997-04-07;10498;40;Boston Crab Meat;Seafood;5;18.4;HILAA
+1997-04-07;10498;42;Singaporean Hokkien Fried Mee;Grains/Cereals;30;14.0;HILAA
+1997-04-08;10499;28;Rössle Sauerkraut;Produce;20;45.6;LILAS
+1997-04-08;10499;49;Maxilaku;Confections;25;20.0;LILAS
+1997-04-09;10500;15;Genen Shouyu;Condiments;12;15.5;LAMAI
+1997-04-09;10500;28;Rössle Sauerkraut;Produce;8;45.6;LAMAI
+1997-04-09;10501;54;Tourtière;Meat/Poultry;20;7.45;BLAUS
+1997-04-10;10502;45;Rogede sild;Seafood;21;9.5;PERIC
+1997-04-10;10502;53;Perth Pasties;Meat/Poultry;6;32.8;PERIC
+1997-04-10;10502;67;Laughing Lumberjack Lager;Beverages;30;14.0;PERIC
+1997-04-11;10503;14;Tofu;Produce;70;23.25;HUNGO
+1997-04-11;10503;65;Louisiana Fiery Hot Pepper Sauce;Condiments;20;21.05;HUNGO
+1997-04-11;10504;2;Chang;Beverages;12;19.0;WHITC
+1997-04-11;10504;21;Sir Rodney's Scones;Confections;12;10.0;WHITC
+1997-04-11;10504;53;Perth Pasties;Meat/Poultry;10;32.8;WHITC
+1997-04-11;10504;61;Sirop d'érable;Condiments;25;28.5;WHITC
+1997-04-14;10505;62;Tarte au sucre;Confections;3;49.3;MEREP
+1997-04-15;10506;25;NuNuCa Nuß-Nougat-Creme;Confections;18;14.0;KOENE
+1997-04-15;10506;70;Outback Lager;Beverages;14;15.0;KOENE
+1997-04-15;10507;43;Ipoh Coffee;Beverages;15;46.0;ANTON
+1997-04-15;10507;48;Chocolade;Confections;15;12.75;ANTON
+1997-04-16;10508;13;Konbu;Seafood;10;6.0;OTTIK
+1997-04-16;10508;39;Chartreuse verte;Beverages;10;18.0;OTTIK
+1997-04-17;10509;28;Rössle Sauerkraut;Produce;3;45.6;BLAUS
+1997-04-18;10510;29;Thüringer Rostbratwurst;Meat/Poultry;36;123.79;SAVEA
+1997-04-18;10510;75;Rhönbräu Klosterbier;Beverages;36;7.75;SAVEA
+1997-04-18;10511;4;Chef Anton's Cajun Seasoning;Condiments;50;22.0;BONAP
+1997-04-18;10511;7;Uncle Bob's Organic Dried Pears;Produce;50;30.0;BONAP
+1997-04-18;10511;8;Northwoods Cranberry Sauce;Condiments;10;40.0;BONAP
+1997-04-21;10512;24;Guaraná Fantástica;Beverages;10;4.5;FAMIA
+1997-04-21;10512;46;Spegesild;Seafood;9;12.0;FAMIA
+1997-04-21;10512;47;Zaanse koeken;Confections;6;9.5;FAMIA
+1997-04-21;10512;60;Camembert Pierrot;Dairy Products;12;34.0;FAMIA
+1997-04-22;10513;21;Sir Rodney's Scones;Confections;40;10.0;WANDK
+1997-04-22;10513;32;Mascarpone Fabioli;Dairy Products;50;32.0;WANDK
+1997-04-22;10513;61;Sirop d'érable;Condiments;15;28.5;WANDK
+1997-04-22;10514;20;Sir Rodney's Marmalade;Confections;39;81.0;ERNSH
+1997-04-22;10514;28;Rössle Sauerkraut;Produce;35;45.6;ERNSH
+1997-04-22;10514;56;Gnocchi di nonna Alice;Grains/Cereals;70;38.0;ERNSH
+1997-04-22;10514;65;Louisiana Fiery Hot Pepper Sauce;Condiments;39;21.05;ERNSH
+1997-04-22;10514;75;Rhönbräu Klosterbier;Beverages;50;7.75;ERNSH
+1997-04-23;10515;9;Mishi Kobe Niku;Meat/Poultry;16;97.0;QUICK
+1997-04-23;10515;16;Pavlova;Confections;50;17.45;QUICK
+1997-04-23;10515;27;Schoggi Schokolade;Confections;120;43.9;QUICK
+1997-04-23;10515;33;Geitost;Dairy Products;16;2.5;QUICK
+1997-04-23;10515;60;Camembert Pierrot;Dairy Products;84;34.0;QUICK
+1997-04-24;10516;18;Carnarvon Tigers;Seafood;25;62.5;HUNGO
+1997-04-24;10516;41;Jack's New England Clam Chowder;Seafood;80;9.65;HUNGO
+1997-04-24;10516;42;Singaporean Hokkien Fried Mee;Grains/Cereals;20;14.0;HUNGO
+1997-04-24;10517;52;Filo Mix;Grains/Cereals;6;7.0;NORTS
+1997-04-24;10517;59;Raclette Courdavault;Dairy Products;4;55.0;NORTS
+1997-04-24;10517;70;Outback Lager;Beverages;6;15.0;NORTS
+1997-04-25;10518;24;Guaraná Fantástica;Beverages;5;4.5;TORTU
+1997-04-25;10518;38;Côte de Blaye;Beverages;15;263.5;TORTU
+1997-04-25;10518;44;Gula Malacca;Condiments;9;19.45;TORTU
+1997-04-28;10519;10;Ikura;Seafood;16;31.0;CHOPS
+1997-04-28;10519;56;Gnocchi di nonna Alice;Grains/Cereals;40;38.0;CHOPS
+1997-04-28;10519;60;Camembert Pierrot;Dairy Products;10;34.0;CHOPS
+1997-04-29;10520;24;Guaraná Fantástica;Beverages;8;4.5;SANTG
+1997-04-29;10520;53;Perth Pasties;Meat/Poultry;5;32.8;SANTG
+1997-04-29;10521;35;Steeleye Stout;Beverages;3;18.0;CACTU
+1997-04-29;10521;41;Jack's New England Clam Chowder;Seafood;10;9.65;CACTU
+1997-04-29;10521;68;Scottish Longbreads;Confections;6;12.5;CACTU
+1997-04-30;10522;1;Chai;Beverages;40;18.0;LEHMS
+1997-04-30;10522;8;Northwoods Cranberry Sauce;Condiments;24;40.0;LEHMS
+1997-04-30;10522;30;Nord-Ost Matjeshering;Seafood;20;25.89;LEHMS
+1997-04-30;10522;40;Boston Crab Meat;Seafood;25;18.4;LEHMS
+1997-05-01;10523;17;Alice Mutton;Meat/Poultry;25;39.0;SEVES
+1997-05-01;10523;20;Sir Rodney's Marmalade;Confections;15;81.0;SEVES
+1997-05-01;10523;37;Gravad lax;Seafood;18;26.0;SEVES
+1997-05-01;10523;41;Jack's New England Clam Chowder;Seafood;6;9.65;SEVES
+1997-05-01;10524;10;Ikura;Seafood;2;31.0;BERGS
+1997-05-01;10524;30;Nord-Ost Matjeshering;Seafood;10;25.89;BERGS
+1997-05-01;10524;43;Ipoh Coffee;Beverages;60;46.0;BERGS
+1997-05-01;10524;54;Tourtière;Meat/Poultry;15;7.45;BERGS
+1997-05-02;10525;36;Inlagd Sill;Seafood;30;19.0;BONAP
+1997-05-02;10525;40;Boston Crab Meat;Seafood;15;18.4;BONAP
+1997-05-05;10526;1;Chai;Beverages;8;18.0;WARTH
+1997-05-05;10526;13;Konbu;Seafood;10;6.0;WARTH
+1997-05-05;10526;56;Gnocchi di nonna Alice;Grains/Cereals;30;38.0;WARTH
+1997-05-05;10527;4;Chef Anton's Cajun Seasoning;Condiments;50;22.0;QUICK
+1997-05-05;10527;36;Inlagd Sill;Seafood;30;19.0;QUICK
+1997-05-06;10528;11;Queso Cabrales;Dairy Products;3;21.0;GREAL
+1997-05-06;10528;33;Geitost;Dairy Products;8;2.5;GREAL
+1997-05-06;10528;72;Mozzarella di Giovanni;Dairy Products;9;34.8;GREAL
+1997-05-07;10529;55;Pâté chinois;Meat/Poultry;14;24.0;MAISD
+1997-05-07;10529;68;Scottish Longbreads;Confections;20;12.5;MAISD
+1997-05-07;10529;69;Gudbrandsdalsost;Dairy Products;10;36.0;MAISD
+1997-05-08;10530;17;Alice Mutton;Meat/Poultry;40;39.0;PICCO
+1997-05-08;10530;43;Ipoh Coffee;Beverages;25;46.0;PICCO
+1997-05-08;10530;61;Sirop d'érable;Condiments;20;28.5;PICCO
+1997-05-08;10530;76;Lakkalikööri;Beverages;50;18.0;PICCO
+1997-05-08;10531;59;Raclette Courdavault;Dairy Products;2;55.0;OCEAN
+1997-05-09;10532;30;Nord-Ost Matjeshering;Seafood;15;25.89;EASTC
+1997-05-09;10532;66;Louisiana Hot Spiced Okra;Condiments;24;17.0;EASTC
+1997-05-12;10533;4;Chef Anton's Cajun Seasoning;Condiments;50;22.0;FOLKO
+1997-05-12;10533;72;Mozzarella di Giovanni;Dairy Products;24;34.8;FOLKO
+1997-05-12;10533;73;Röd Kaviar;Seafood;24;15.0;FOLKO
+1997-05-12;10534;30;Nord-Ost Matjeshering;Seafood;10;25.89;LEHMS
+1997-05-12;10534;40;Boston Crab Meat;Seafood;10;18.4;LEHMS
+1997-05-12;10534;54;Tourtière;Meat/Poultry;10;7.45;LEHMS
+1997-05-13;10535;11;Queso Cabrales;Dairy Products;50;21.0;ANTON
+1997-05-13;10535;40;Boston Crab Meat;Seafood;10;18.4;ANTON
+1997-05-13;10535;57;Ravioli Angelo;Grains/Cereals;5;19.5;ANTON
+1997-05-13;10535;59;Raclette Courdavault;Dairy Products;15;55.0;ANTON
+1997-05-14;10536;12;Queso Manchego La Pastora;Dairy Products;15;38.0;LEHMS
+1997-05-14;10536;31;Gorgonzola Telino;Dairy Products;20;12.5;LEHMS
+1997-05-14;10536;33;Geitost;Dairy Products;30;2.5;LEHMS
+1997-05-14;10536;60;Camembert Pierrot;Dairy Products;35;34.0;LEHMS
+1997-05-14;10537;31;Gorgonzola Telino;Dairy Products;30;12.5;RICSU
+1997-05-14;10537;51;Manjimup Dried Apples;Produce;6;53.0;RICSU
+1997-05-14;10537;58;Escargots de Bourgogne;Seafood;20;13.25;RICSU
+1997-05-14;10537;72;Mozzarella di Giovanni;Dairy Products;21;34.8;RICSU
+1997-05-14;10537;73;Röd Kaviar;Seafood;9;15.0;RICSU
+1997-05-15;10538;70;Outback Lager;Beverages;7;15.0;BSBEV
+1997-05-15;10538;72;Mozzarella di Giovanni;Dairy Products;1;34.8;BSBEV
+1997-05-16;10539;13;Konbu;Seafood;8;6.0;BSBEV
+1997-05-16;10539;21;Sir Rodney's Scones;Confections;15;10.0;BSBEV
+1997-05-16;10539;33;Geitost;Dairy Products;15;2.5;BSBEV
+1997-05-16;10539;49;Maxilaku;Confections;6;20.0;BSBEV
+1997-05-19;10540;3;Aniseed Syrup;Condiments;60;10.0;QUICK
+1997-05-19;10540;26;Gumbär Gummibärchen;Confections;40;31.23;QUICK
+1997-05-19;10540;38;Côte de Blaye;Beverages;30;263.5;QUICK
+1997-05-19;10540;68;Scottish Longbreads;Confections;35;12.5;QUICK
+1997-05-19;10541;24;Guaraná Fantástica;Beverages;35;4.5;HANAR
+1997-05-19;10541;38;Côte de Blaye;Beverages;4;263.5;HANAR
+1997-05-19;10541;65;Louisiana Fiery Hot Pepper Sauce;Condiments;36;21.05;HANAR
+1997-05-19;10541;71;Flotemysost;Dairy Products;9;21.5;HANAR
+1997-05-20;10542;11;Queso Cabrales;Dairy Products;15;21.0;KOENE
+1997-05-20;10542;54;Tourtière;Meat/Poultry;24;7.45;KOENE
+1997-05-21;10543;12;Queso Manchego La Pastora;Dairy Products;30;38.0;LILAS
+1997-05-21;10543;23;Tunnbröd;Grains/Cereals;70;9.0;LILAS
+1997-05-21;10544;28;Rössle Sauerkraut;Produce;7;45.6;LONEP
+1997-05-21;10544;67;Laughing Lumberjack Lager;Beverages;7;14.0;LONEP
+1997-05-22;10545;11;Queso Cabrales;Dairy Products;10;21.0;LAZYK
+1997-05-23;10546;7;Uncle Bob's Organic Dried Pears;Produce;10;30.0;VICTE
+1997-05-23;10546;35;Steeleye Stout;Beverages;30;18.0;VICTE
+1997-05-23;10546;62;Tarte au sucre;Confections;40;49.3;VICTE
+1997-05-23;10547;32;Mascarpone Fabioli;Dairy Products;24;32.0;SEVES
+1997-05-23;10547;36;Inlagd Sill;Seafood;60;19.0;SEVES
+1997-05-26;10548;34;Sasquatch Ale;Beverages;10;14.0;TOMSP
+1997-05-26;10548;41;Jack's New England Clam Chowder;Seafood;14;9.65;TOMSP
+1997-05-27;10549;31;Gorgonzola Telino;Dairy Products;55;12.5;QUICK
+1997-05-27;10549;45;Rogede sild;Seafood;100;9.5;QUICK
+1997-05-27;10549;51;Manjimup Dried Apples;Produce;48;53.0;QUICK
+1997-05-28;10550;17;Alice Mutton;Meat/Poultry;8;39.0;GODOS
+1997-05-28;10550;19;Teatime Chocolate Biscuits;Confections;10;9.2;GODOS
+1997-05-28;10550;21;Sir Rodney's Scones;Confections;6;10.0;GODOS
+1997-05-28;10550;61;Sirop d'érable;Condiments;10;28.5;GODOS
+1997-05-28;10551;16;Pavlova;Confections;40;17.45;FURIB
+1997-05-28;10551;35;Steeleye Stout;Beverages;20;18.0;FURIB
+1997-05-28;10551;44;Gula Malacca;Condiments;40;19.45;FURIB
+1997-05-29;10552;69;Gudbrandsdalsost;Dairy Products;18;36.0;HILAA
+1997-05-29;10552;75;Rhönbräu Klosterbier;Beverages;30;7.75;HILAA
+1997-05-30;10553;11;Queso Cabrales;Dairy Products;15;21.0;WARTH
+1997-05-30;10553;16;Pavlova;Confections;14;17.45;WARTH
+1997-05-30;10553;22;Gustaf's Knäckebröd;Grains/Cereals;24;21.0;WARTH
+1997-05-30;10553;31;Gorgonzola Telino;Dairy Products;30;12.5;WARTH
+1997-05-30;10553;35;Steeleye Stout;Beverages;6;18.0;WARTH
+1997-05-30;10554;16;Pavlova;Confections;30;17.45;OTTIK
+1997-05-30;10554;23;Tunnbröd;Grains/Cereals;20;9.0;OTTIK
+1997-05-30;10554;62;Tarte au sucre;Confections;20;49.3;OTTIK
+1997-05-30;10554;77;Original Frankfurter grüne Soße;Condiments;10;13.0;OTTIK
+1997-06-02;10555;14;Tofu;Produce;30;23.25;SAVEA
+1997-06-02;10555;19;Teatime Chocolate Biscuits;Confections;35;9.2;SAVEA
+1997-06-02;10555;24;Guaraná Fantástica;Beverages;18;4.5;SAVEA
+1997-06-02;10555;51;Manjimup Dried Apples;Produce;20;53.0;SAVEA
+1997-06-02;10555;56;Gnocchi di nonna Alice;Grains/Cereals;40;38.0;SAVEA
+1997-06-03;10556;72;Mozzarella di Giovanni;Dairy Products;24;34.8;SIMOB
+1997-06-03;10557;64;Wimmers gute Semmelknödel;Grains/Cereals;30;33.25;LEHMS
+1997-06-03;10557;75;Rhönbräu Klosterbier;Beverages;20;7.75;LEHMS
+1997-06-04;10558;47;Zaanse koeken;Confections;25;9.5;AROUT
+1997-06-04;10558;51;Manjimup Dried Apples;Produce;20;53.0;AROUT
+1997-06-04;10558;52;Filo Mix;Grains/Cereals;30;7.0;AROUT
+1997-06-04;10558;53;Perth Pasties;Meat/Poultry;18;32.8;AROUT
+1997-06-04;10558;73;Röd Kaviar;Seafood;3;15.0;AROUT
+1997-06-05;10559;41;Jack's New England Clam Chowder;Seafood;12;9.65;BLONP
+1997-06-05;10559;55;Pâté chinois;Meat/Poultry;18;24.0;BLONP
+1997-06-06;10560;30;Nord-Ost Matjeshering;Seafood;20;25.89;FRANK
+1997-06-06;10560;62;Tarte au sucre;Confections;15;49.3;FRANK
+1997-06-06;10561;44;Gula Malacca;Condiments;10;19.45;FOLKO
+1997-06-06;10561;51;Manjimup Dried Apples;Produce;50;53.0;FOLKO
+1997-06-09;10562;33;Geitost;Dairy Products;20;2.5;REGGC
+1997-06-09;10562;62;Tarte au sucre;Confections;10;49.3;REGGC
+1997-06-10;10563;36;Inlagd Sill;Seafood;25;19.0;RICAR
+1997-06-10;10563;52;Filo Mix;Grains/Cereals;70;7.0;RICAR
+1997-06-10;10564;17;Alice Mutton;Meat/Poultry;16;39.0;RATTC
+1997-06-10;10564;31;Gorgonzola Telino;Dairy Products;6;12.5;RATTC
+1997-06-10;10564;55;Pâté chinois;Meat/Poultry;25;24.0;RATTC
+1997-06-11;10565;24;Guaraná Fantástica;Beverages;25;4.5;MEREP
+1997-06-11;10565;64;Wimmers gute Semmelknödel;Grains/Cereals;18;33.25;MEREP
+1997-06-12;10566;11;Queso Cabrales;Dairy Products;35;21.0;BLONP
+1997-06-12;10566;18;Carnarvon Tigers;Seafood;18;62.5;BLONP
+1997-06-12;10566;76;Lakkalikööri;Beverages;10;18.0;BLONP
+1997-06-12;10567;31;Gorgonzola Telino;Dairy Products;60;12.5;HUNGO
+1997-06-12;10567;51;Manjimup Dried Apples;Produce;3;53.0;HUNGO
+1997-06-12;10567;59;Raclette Courdavault;Dairy Products;40;55.0;HUNGO
+1997-06-13;10568;10;Ikura;Seafood;5;31.0;GALED
+1997-06-16;10569;31;Gorgonzola Telino;Dairy Products;35;12.5;RATTC
+1997-06-16;10569;76;Lakkalikööri;Beverages;30;18.0;RATTC
+1997-06-17;10570;11;Queso Cabrales;Dairy Products;15;21.0;MEREP
+1997-06-17;10570;56;Gnocchi di nonna Alice;Grains/Cereals;60;38.0;MEREP
+1997-06-17;10571;14;Tofu;Produce;11;23.25;ERNSH
+1997-06-17;10571;42;Singaporean Hokkien Fried Mee;Grains/Cereals;28;14.0;ERNSH
+1997-06-18;10572;16;Pavlova;Confections;12;17.45;BERGS
+1997-06-18;10572;32;Mascarpone Fabioli;Dairy Products;10;32.0;BERGS
+1997-06-18;10572;40;Boston Crab Meat;Seafood;50;18.4;BERGS
+1997-06-18;10572;75;Rhönbräu Klosterbier;Beverages;15;7.75;BERGS
+1997-06-19;10573;17;Alice Mutton;Meat/Poultry;18;39.0;ANTON
+1997-06-19;10573;34;Sasquatch Ale;Beverages;40;14.0;ANTON
+1997-06-19;10573;53;Perth Pasties;Meat/Poultry;25;32.8;ANTON
+1997-06-19;10574;33;Geitost;Dairy Products;14;2.5;TRAIH
+1997-06-19;10574;40;Boston Crab Meat;Seafood;2;18.4;TRAIH
+1997-06-19;10574;62;Tarte au sucre;Confections;10;49.3;TRAIH
+1997-06-19;10574;64;Wimmers gute Semmelknödel;Grains/Cereals;6;33.25;TRAIH
+1997-06-20;10575;59;Raclette Courdavault;Dairy Products;12;55.0;MORGK
+1997-06-20;10575;63;Vegie-spread;Condiments;6;43.9;MORGK
+1997-06-20;10575;72;Mozzarella di Giovanni;Dairy Products;30;34.8;MORGK
+1997-06-20;10575;76;Lakkalikööri;Beverages;10;18.0;MORGK
+1997-06-23;10576;1;Chai;Beverages;10;18.0;TORTU
+1997-06-23;10576;31;Gorgonzola Telino;Dairy Products;20;12.5;TORTU
+1997-06-23;10576;44;Gula Malacca;Condiments;21;19.45;TORTU
+1997-06-23;10577;39;Chartreuse verte;Beverages;10;18.0;TRAIH
+1997-06-23;10577;75;Rhönbräu Klosterbier;Beverages;20;7.75;TRAIH
+1997-06-23;10577;77;Original Frankfurter grüne Soße;Condiments;18;13.0;TRAIH
+1997-06-24;10578;35;Steeleye Stout;Beverages;20;18.0;BSBEV
+1997-06-24;10578;57;Ravioli Angelo;Grains/Cereals;6;19.5;BSBEV
+1997-06-25;10579;15;Genen Shouyu;Condiments;10;15.5;LETSS
+1997-06-25;10579;75;Rhönbräu Klosterbier;Beverages;21;7.75;LETSS
+1997-06-26;10580;14;Tofu;Produce;15;23.25;OTTIK
+1997-06-26;10580;41;Jack's New England Clam Chowder;Seafood;9;9.65;OTTIK
+1997-06-26;10580;65;Louisiana Fiery Hot Pepper Sauce;Condiments;30;21.05;OTTIK
+1997-06-26;10581;75;Rhönbräu Klosterbier;Beverages;50;7.75;FAMIA
+1997-06-27;10582;57;Ravioli Angelo;Grains/Cereals;4;19.5;BLAUS
+1997-06-27;10582;76;Lakkalikööri;Beverages;14;18.0;BLAUS
+1997-06-30;10583;29;Thüringer Rostbratwurst;Meat/Poultry;10;123.79;WARTH
+1997-06-30;10583;60;Camembert Pierrot;Dairy Products;24;34.0;WARTH
+1997-06-30;10583;69;Gudbrandsdalsost;Dairy Products;10;36.0;WARTH
+1997-06-30;10584;31;Gorgonzola Telino;Dairy Products;50;12.5;BLONP
+1997-07-01;10585;47;Zaanse koeken;Confections;15;9.5;WELLI
+1997-07-02;10586;52;Filo Mix;Grains/Cereals;4;7.0;REGGC
+1997-07-02;10587;26;Gumbär Gummibärchen;Confections;6;31.23;QUEDE
+1997-07-02;10587;35;Steeleye Stout;Beverages;20;18.0;QUEDE
+1997-07-02;10587;77;Original Frankfurter grüne Soße;Condiments;20;13.0;QUEDE
+1997-07-03;10588;18;Carnarvon Tigers;Seafood;40;62.5;QUICK
+1997-07-03;10588;42;Singaporean Hokkien Fried Mee;Grains/Cereals;100;14.0;QUICK
+1997-07-04;10589;35;Steeleye Stout;Beverages;4;18.0;GREAL
+1997-07-07;10590;1;Chai;Beverages;20;18.0;MEREP
+1997-07-07;10590;77;Original Frankfurter grüne Soße;Condiments;60;13.0;MEREP
+1997-07-07;10591;3;Aniseed Syrup;Condiments;14;10.0;VAFFE
+1997-07-07;10591;7;Uncle Bob's Organic Dried Pears;Produce;10;30.0;VAFFE
+1997-07-07;10591;54;Tourtière;Meat/Poultry;50;7.45;VAFFE
+1997-07-08;10592;15;Genen Shouyu;Condiments;25;15.5;LEHMS
+1997-07-08;10592;26;Gumbär Gummibärchen;Confections;5;31.23;LEHMS
+1997-07-09;10593;20;Sir Rodney's Marmalade;Confections;21;81.0;LEHMS
+1997-07-09;10593;69;Gudbrandsdalsost;Dairy Products;20;36.0;LEHMS
+1997-07-09;10593;76;Lakkalikööri;Beverages;4;18.0;LEHMS
+1997-07-09;10594;52;Filo Mix;Grains/Cereals;24;7.0;OLDWO
+1997-07-09;10594;58;Escargots de Bourgogne;Seafood;30;13.25;OLDWO
+1997-07-10;10595;35;Steeleye Stout;Beverages;30;18.0;ERNSH
+1997-07-10;10595;61;Sirop d'érable;Condiments;120;28.5;ERNSH
+1997-07-10;10595;69;Gudbrandsdalsost;Dairy Products;65;36.0;ERNSH
+1997-07-11;10596;56;Gnocchi di nonna Alice;Grains/Cereals;5;38.0;WHITC
+1997-07-11;10596;63;Vegie-spread;Condiments;24;43.9;WHITC
+1997-07-11;10596;75;Rhönbräu Klosterbier;Beverages;30;7.75;WHITC
+1997-07-11;10597;24;Guaraná Fantástica;Beverages;35;4.5;PICCO
+1997-07-11;10597;57;Ravioli Angelo;Grains/Cereals;20;19.5;PICCO
+1997-07-11;10597;65;Louisiana Fiery Hot Pepper Sauce;Condiments;12;21.05;PICCO
+1997-07-14;10598;27;Schoggi Schokolade;Confections;50;43.9;RATTC
+1997-07-14;10598;71;Flotemysost;Dairy Products;9;21.5;RATTC
+1997-07-15;10599;62;Tarte au sucre;Confections;10;49.3;BSBEV
+1997-07-16;10600;54;Tourtière;Meat/Poultry;4;7.45;HUNGC
+1997-07-16;10600;73;Röd Kaviar;Seafood;30;15.0;HUNGC
+1997-07-16;10601;13;Konbu;Seafood;60;6.0;HILAA
+1997-07-16;10601;59;Raclette Courdavault;Dairy Products;35;55.0;HILAA
+1997-07-17;10602;77;Original Frankfurter grüne Soße;Condiments;5;13.0;VAFFE
+1997-07-18;10603;22;Gustaf's Knäckebröd;Grains/Cereals;48;21.0;SAVEA
+1997-07-18;10603;49;Maxilaku;Confections;25;20.0;SAVEA
+1997-07-18;10604;48;Chocolade;Confections;6;12.75;FURIB
+1997-07-18;10604;76;Lakkalikööri;Beverages;10;18.0;FURIB
+1997-07-21;10605;16;Pavlova;Confections;30;17.45;MEREP
+1997-07-21;10605;59;Raclette Courdavault;Dairy Products;20;55.0;MEREP
+1997-07-21;10605;60;Camembert Pierrot;Dairy Products;70;34.0;MEREP
+1997-07-21;10605;71;Flotemysost;Dairy Products;15;21.5;MEREP
+1997-07-22;10606;4;Chef Anton's Cajun Seasoning;Condiments;20;22.0;TRADH
+1997-07-22;10606;55;Pâté chinois;Meat/Poultry;20;24.0;TRADH
+1997-07-22;10606;62;Tarte au sucre;Confections;10;49.3;TRADH
+1997-07-22;10607;7;Uncle Bob's Organic Dried Pears;Produce;45;30.0;SAVEA
+1997-07-22;10607;17;Alice Mutton;Meat/Poultry;100;39.0;SAVEA
+1997-07-22;10607;33;Geitost;Dairy Products;14;2.5;SAVEA
+1997-07-22;10607;40;Boston Crab Meat;Seafood;42;18.4;SAVEA
+1997-07-22;10607;72;Mozzarella di Giovanni;Dairy Products;12;34.8;SAVEA
+1997-07-23;10608;56;Gnocchi di nonna Alice;Grains/Cereals;28;38.0;TOMSP
+1997-07-24;10609;1;Chai;Beverages;3;18.0;DUMON
+1997-07-24;10609;10;Ikura;Seafood;10;31.0;DUMON
+1997-07-24;10609;21;Sir Rodney's Scones;Confections;6;10.0;DUMON
+1997-07-25;10610;36;Inlagd Sill;Seafood;21;19.0;LAMAI
+1997-07-25;10611;1;Chai;Beverages;6;18.0;WOLZA
+1997-07-25;10611;2;Chang;Beverages;10;19.0;WOLZA
+1997-07-25;10611;60;Camembert Pierrot;Dairy Products;15;34.0;WOLZA
+1997-07-28;10612;10;Ikura;Seafood;70;31.0;SAVEA
+1997-07-28;10612;36;Inlagd Sill;Seafood;55;19.0;SAVEA
+1997-07-28;10612;49;Maxilaku;Confections;18;20.0;SAVEA
+1997-07-28;10612;60;Camembert Pierrot;Dairy Products;40;34.0;SAVEA
+1997-07-28;10612;76;Lakkalikööri;Beverages;80;18.0;SAVEA
+1997-07-29;10613;13;Konbu;Seafood;8;6.0;HILAA
+1997-07-29;10613;75;Rhönbräu Klosterbier;Beverages;40;7.75;HILAA
+1997-07-29;10614;11;Queso Cabrales;Dairy Products;14;21.0;BLAUS
+1997-07-29;10614;21;Sir Rodney's Scones;Confections;8;10.0;BLAUS
+1997-07-29;10614;39;Chartreuse verte;Beverages;5;18.0;BLAUS
+1997-07-30;10615;55;Pâté chinois;Meat/Poultry;5;24.0;WILMK
+1997-07-31;10616;38;Côte de Blaye;Beverages;15;263.5;GREAL
+1997-07-31;10616;56;Gnocchi di nonna Alice;Grains/Cereals;14;38.0;GREAL
+1997-07-31;10616;70;Outback Lager;Beverages;15;15.0;GREAL
+1997-07-31;10616;71;Flotemysost;Dairy Products;15;21.5;GREAL
+1997-07-31;10617;59;Raclette Courdavault;Dairy Products;30;55.0;GREAL
+1997-08-01;10618;6;Grandma's Boysenberry Spread;Condiments;70;25.0;MEREP
+1997-08-01;10618;56;Gnocchi di nonna Alice;Grains/Cereals;20;38.0;MEREP
+1997-08-01;10618;68;Scottish Longbreads;Confections;15;12.5;MEREP
+1997-08-04;10619;21;Sir Rodney's Scones;Confections;42;10.0;MEREP
+1997-08-04;10619;22;Gustaf's Knäckebröd;Grains/Cereals;40;21.0;MEREP
+1997-08-05;10620;24;Guaraná Fantástica;Beverages;5;4.5;LAUGB
+1997-08-05;10620;52;Filo Mix;Grains/Cereals;5;7.0;LAUGB
+1997-08-05;10621;19;Teatime Chocolate Biscuits;Confections;5;9.2;ISLAT
+1997-08-05;10621;23;Tunnbröd;Grains/Cereals;10;9.0;ISLAT
+1997-08-05;10621;70;Outback Lager;Beverages;20;15.0;ISLAT
+1997-08-05;10621;71;Flotemysost;Dairy Products;15;21.5;ISLAT
+1997-08-06;10622;2;Chang;Beverages;20;19.0;RICAR
+1997-08-06;10622;68;Scottish Longbreads;Confections;18;12.5;RICAR
+1997-08-07;10623;14;Tofu;Produce;21;23.25;FRANK
+1997-08-07;10623;19;Teatime Chocolate Biscuits;Confections;15;9.2;FRANK
+1997-08-07;10623;21;Sir Rodney's Scones;Confections;25;10.0;FRANK
+1997-08-07;10623;24;Guaraná Fantástica;Beverages;3;4.5;FRANK
+1997-08-07;10623;35;Steeleye Stout;Beverages;30;18.0;FRANK
+1997-08-07;10624;28;Rössle Sauerkraut;Produce;10;45.6;THECR
+1997-08-07;10624;29;Thüringer Rostbratwurst;Meat/Poultry;6;123.79;THECR
+1997-08-07;10624;44;Gula Malacca;Condiments;10;19.45;THECR
+1997-08-08;10625;14;Tofu;Produce;3;23.25;ANATR
+1997-08-08;10625;42;Singaporean Hokkien Fried Mee;Grains/Cereals;5;14.0;ANATR
+1997-08-08;10625;60;Camembert Pierrot;Dairy Products;10;34.0;ANATR
+1997-08-11;10626;53;Perth Pasties;Meat/Poultry;12;32.8;BERGS
+1997-08-11;10626;60;Camembert Pierrot;Dairy Products;20;34.0;BERGS
+1997-08-11;10626;71;Flotemysost;Dairy Products;20;21.5;BERGS
+1997-08-11;10627;62;Tarte au sucre;Confections;15;49.3;SAVEA
+1997-08-11;10627;73;Röd Kaviar;Seafood;35;15.0;SAVEA
+1997-08-12;10628;1;Chai;Beverages;25;18.0;BLONP
+1997-08-12;10629;29;Thüringer Rostbratwurst;Meat/Poultry;20;123.79;GODOS
+1997-08-12;10629;64;Wimmers gute Semmelknödel;Grains/Cereals;9;33.25;GODOS
+1997-08-13;10630;55;Pâté chinois;Meat/Poultry;12;24.0;KOENE
+1997-08-13;10630;76;Lakkalikööri;Beverages;35;18.0;KOENE
+1997-08-14;10631;75;Rhönbräu Klosterbier;Beverages;8;7.75;LAMAI
+1997-08-14;10632;2;Chang;Beverages;30;19.0;WANDK
+1997-08-14;10632;33;Geitost;Dairy Products;20;2.5;WANDK
+1997-08-15;10633;12;Queso Manchego La Pastora;Dairy Products;36;38.0;ERNSH
+1997-08-15;10633;13;Konbu;Seafood;13;6.0;ERNSH
+1997-08-15;10633;26;Gumbär Gummibärchen;Confections;35;31.23;ERNSH
+1997-08-15;10633;62;Tarte au sucre;Confections;80;49.3;ERNSH
+1997-08-15;10634;7;Uncle Bob's Organic Dried Pears;Produce;35;30.0;FOLIG
+1997-08-15;10634;18;Carnarvon Tigers;Seafood;50;62.5;FOLIG
+1997-08-15;10634;51;Manjimup Dried Apples;Produce;15;53.0;FOLIG
+1997-08-15;10634;75;Rhönbräu Klosterbier;Beverages;2;7.75;FOLIG
+1997-08-18;10635;4;Chef Anton's Cajun Seasoning;Condiments;10;22.0;MAGAA
+1997-08-18;10635;5;Chef Anton's Gumbo Mix;Condiments;15;21.35;MAGAA
+1997-08-18;10635;22;Gustaf's Knäckebröd;Grains/Cereals;40;21.0;MAGAA
+1997-08-19;10636;4;Chef Anton's Cajun Seasoning;Condiments;25;22.0;WARTH
+1997-08-19;10636;58;Escargots de Bourgogne;Seafood;6;13.25;WARTH
+1997-08-19;10637;11;Queso Cabrales;Dairy Products;10;21.0;QUEEN
+1997-08-19;10637;50;Valkoinen suklaa;Confections;25;16.25;QUEEN
+1997-08-19;10637;56;Gnocchi di nonna Alice;Grains/Cereals;60;38.0;QUEEN
+1997-08-20;10638;45;Rogede sild;Seafood;20;9.5;LINOD
+1997-08-20;10638;65;Louisiana Fiery Hot Pepper Sauce;Condiments;21;21.05;LINOD
+1997-08-20;10638;72;Mozzarella di Giovanni;Dairy Products;60;34.8;LINOD
+1997-08-20;10639;18;Carnarvon Tigers;Seafood;8;62.5;SANTG
+1997-08-21;10640;69;Gudbrandsdalsost;Dairy Products;20;36.0;WANDK
+1997-08-21;10640;70;Outback Lager;Beverages;15;15.0;WANDK
+1997-08-22;10641;2;Chang;Beverages;50;19.0;HILAA
+1997-08-22;10641;40;Boston Crab Meat;Seafood;60;18.4;HILAA
+1997-08-22;10642;21;Sir Rodney's Scones;Confections;30;10.0;SIMOB
+1997-08-22;10642;61;Sirop d'érable;Condiments;20;28.5;SIMOB
+1997-08-25;10643;28;Rössle Sauerkraut;Produce;15;45.6;ALFKI
+1997-08-25;10643;39;Chartreuse verte;Beverages;21;18.0;ALFKI
+1997-08-25;10643;46;Spegesild;Seafood;2;12.0;ALFKI
+1997-08-25;10644;18;Carnarvon Tigers;Seafood;4;62.5;WELLI
+1997-08-25;10644;43;Ipoh Coffee;Beverages;20;46.0;WELLI
+1997-08-25;10644;46;Spegesild;Seafood;21;12.0;WELLI
+1997-08-26;10645;18;Carnarvon Tigers;Seafood;20;62.5;HANAR
+1997-08-26;10645;36;Inlagd Sill;Seafood;15;19.0;HANAR
+1997-08-27;10646;1;Chai;Beverages;15;18.0;HUNGO
+1997-08-27;10646;10;Ikura;Seafood;18;31.0;HUNGO
+1997-08-27;10646;71;Flotemysost;Dairy Products;30;21.5;HUNGO
+1997-08-27;10646;77;Original Frankfurter grüne Soße;Condiments;35;13.0;HUNGO
+1997-08-27;10647;19;Teatime Chocolate Biscuits;Confections;30;9.2;QUEDE
+1997-08-27;10647;39;Chartreuse verte;Beverages;20;18.0;QUEDE
+1997-08-28;10648;22;Gustaf's Knäckebröd;Grains/Cereals;15;21.0;RICAR
+1997-08-28;10648;24;Guaraná Fantástica;Beverages;15;4.5;RICAR
+1997-08-28;10649;28;Rössle Sauerkraut;Produce;20;45.6;MAISD
+1997-08-28;10649;72;Mozzarella di Giovanni;Dairy Products;15;34.8;MAISD
+1997-08-29;10650;30;Nord-Ost Matjeshering;Seafood;30;25.89;FAMIA
+1997-08-29;10650;53;Perth Pasties;Meat/Poultry;25;32.8;FAMIA
+1997-08-29;10650;54;Tourtière;Meat/Poultry;30;7.45;FAMIA
+1997-09-01;10651;19;Teatime Chocolate Biscuits;Confections;12;9.2;WANDK
+1997-09-01;10651;22;Gustaf's Knäckebröd;Grains/Cereals;20;21.0;WANDK
+1997-09-01;10652;30;Nord-Ost Matjeshering;Seafood;2;25.89;GOURL
+1997-09-01;10652;42;Singaporean Hokkien Fried Mee;Grains/Cereals;20;14.0;GOURL
+1997-09-02;10653;16;Pavlova;Confections;30;17.45;FRANK
+1997-09-02;10653;60;Camembert Pierrot;Dairy Products;20;34.0;FRANK
+1997-09-02;10654;4;Chef Anton's Cajun Seasoning;Condiments;12;22.0;BERGS
+1997-09-02;10654;39;Chartreuse verte;Beverages;20;18.0;BERGS
+1997-09-02;10654;54;Tourtière;Meat/Poultry;6;7.45;BERGS
+1997-09-03;10655;41;Jack's New England Clam Chowder;Seafood;20;9.65;REGGC
+1997-09-04;10656;14;Tofu;Produce;3;23.25;GREAL
+1997-09-04;10656;44;Gula Malacca;Condiments;28;19.45;GREAL
+1997-09-04;10656;47;Zaanse koeken;Confections;6;9.5;GREAL
+1997-09-04;10657;15;Genen Shouyu;Condiments;50;15.5;SAVEA
+1997-09-04;10657;41;Jack's New England Clam Chowder;Seafood;24;9.65;SAVEA
+1997-09-04;10657;46;Spegesild;Seafood;45;12.0;SAVEA
+1997-09-04;10657;47;Zaanse koeken;Confections;10;9.5;SAVEA
+1997-09-04;10657;56;Gnocchi di nonna Alice;Grains/Cereals;45;38.0;SAVEA
+1997-09-04;10657;60;Camembert Pierrot;Dairy Products;30;34.0;SAVEA
+1997-09-05;10658;21;Sir Rodney's Scones;Confections;60;10.0;QUICK
+1997-09-05;10658;40;Boston Crab Meat;Seafood;70;18.4;QUICK
+1997-09-05;10658;60;Camembert Pierrot;Dairy Products;55;34.0;QUICK
+1997-09-05;10658;77;Original Frankfurter grüne Soße;Condiments;70;13.0;QUICK
+1997-09-05;10659;31;Gorgonzola Telino;Dairy Products;20;12.5;QUEEN
+1997-09-05;10659;40;Boston Crab Meat;Seafood;24;18.4;QUEEN
+1997-09-05;10659;70;Outback Lager;Beverages;40;15.0;QUEEN
+1997-09-08;10660;20;Sir Rodney's Marmalade;Confections;21;81.0;HUNGC
+1997-09-09;10661;39;Chartreuse verte;Beverages;3;18.0;HUNGO
+1997-09-09;10661;58;Escargots de Bourgogne;Seafood;49;13.25;HUNGO
+1997-09-09;10662;68;Scottish Longbreads;Confections;10;12.5;LONEP
+1997-09-10;10663;40;Boston Crab Meat;Seafood;30;18.4;BONAP
+1997-09-10;10663;42;Singaporean Hokkien Fried Mee;Grains/Cereals;30;14.0;BONAP
+1997-09-10;10663;51;Manjimup Dried Apples;Produce;20;53.0;BONAP
+1997-09-10;10664;10;Ikura;Seafood;24;31.0;FURIB
+1997-09-10;10664;56;Gnocchi di nonna Alice;Grains/Cereals;12;38.0;FURIB
+1997-09-10;10664;65;Louisiana Fiery Hot Pepper Sauce;Condiments;15;21.05;FURIB
+1997-09-11;10665;51;Manjimup Dried Apples;Produce;20;53.0;LONEP
+1997-09-11;10665;59;Raclette Courdavault;Dairy Products;1;55.0;LONEP
+1997-09-11;10665;76;Lakkalikööri;Beverages;10;18.0;LONEP
+1997-09-12;10666;29;Thüringer Rostbratwurst;Meat/Poultry;36;123.79;RICSU
+1997-09-12;10666;65;Louisiana Fiery Hot Pepper Sauce;Condiments;10;21.05;RICSU
+1997-09-12;10667;69;Gudbrandsdalsost;Dairy Products;45;36.0;ERNSH
+1997-09-12;10667;71;Flotemysost;Dairy Products;14;21.5;ERNSH
+1997-09-15;10668;31;Gorgonzola Telino;Dairy Products;8;12.5;WANDK
+1997-09-15;10668;55;Pâté chinois;Meat/Poultry;4;24.0;WANDK
+1997-09-15;10668;64;Wimmers gute Semmelknödel;Grains/Cereals;15;33.25;WANDK
+1997-09-15;10669;36;Inlagd Sill;Seafood;30;19.0;SIMOB
+1997-09-16;10670;23;Tunnbröd;Grains/Cereals;32;9.0;FRANK
+1997-09-16;10670;46;Spegesild;Seafood;60;12.0;FRANK
+1997-09-16;10670;67;Laughing Lumberjack Lager;Beverages;25;14.0;FRANK
+1997-09-16;10670;73;Röd Kaviar;Seafood;50;15.0;FRANK
+1997-09-16;10670;75;Rhönbräu Klosterbier;Beverages;25;7.75;FRANK
+1997-09-17;10671;16;Pavlova;Confections;10;17.45;FRANR
+1997-09-17;10671;62;Tarte au sucre;Confections;10;49.3;FRANR
+1997-09-17;10671;65;Louisiana Fiery Hot Pepper Sauce;Condiments;12;21.05;FRANR
+1997-09-17;10672;38;Côte de Blaye;Beverages;15;263.5;BERGS
+1997-09-17;10672;71;Flotemysost;Dairy Products;12;21.5;BERGS
+1997-09-18;10673;16;Pavlova;Confections;3;17.45;WILMK
+1997-09-18;10673;42;Singaporean Hokkien Fried Mee;Grains/Cereals;6;14.0;WILMK
+1997-09-18;10673;43;Ipoh Coffee;Beverages;6;46.0;WILMK
+1997-09-18;10674;23;Tunnbröd;Grains/Cereals;5;9.0;ISLAT
+1997-09-19;10675;14;Tofu;Produce;30;23.25;FRANK
+1997-09-19;10675;53;Perth Pasties;Meat/Poultry;10;32.8;FRANK
+1997-09-19;10675;58;Escargots de Bourgogne;Seafood;30;13.25;FRANK
+1997-09-22;10676;10;Ikura;Seafood;2;31.0;TORTU
+1997-09-22;10676;19;Teatime Chocolate Biscuits;Confections;7;9.2;TORTU
+1997-09-22;10676;44;Gula Malacca;Condiments;21;19.45;TORTU
+1997-09-22;10677;26;Gumbär Gummibärchen;Confections;30;31.23;ANTON
+1997-09-22;10677;33;Geitost;Dairy Products;8;2.5;ANTON
+1997-09-23;10678;12;Queso Manchego La Pastora;Dairy Products;100;38.0;SAVEA
+1997-09-23;10678;33;Geitost;Dairy Products;30;2.5;SAVEA
+1997-09-23;10678;41;Jack's New England Clam Chowder;Seafood;120;9.65;SAVEA
+1997-09-23;10678;54;Tourtière;Meat/Poultry;30;7.45;SAVEA
+1997-09-23;10679;59;Raclette Courdavault;Dairy Products;12;55.0;BLONP
+1997-09-24;10680;16;Pavlova;Confections;50;17.45;OLDWO
+1997-09-24;10680;31;Gorgonzola Telino;Dairy Products;20;12.5;OLDWO
+1997-09-24;10680;42;Singaporean Hokkien Fried Mee;Grains/Cereals;40;14.0;OLDWO
+1997-09-25;10681;19;Teatime Chocolate Biscuits;Confections;30;9.2;GREAL
+1997-09-25;10681;21;Sir Rodney's Scones;Confections;12;10.0;GREAL
+1997-09-25;10681;64;Wimmers gute Semmelknödel;Grains/Cereals;28;33.25;GREAL
+1997-09-25;10682;33;Geitost;Dairy Products;30;2.5;ANTON
+1997-09-25;10682;66;Louisiana Hot Spiced Okra;Condiments;4;17.0;ANTON
+1997-09-25;10682;75;Rhönbräu Klosterbier;Beverages;30;7.75;ANTON
+1997-09-26;10683;52;Filo Mix;Grains/Cereals;9;7.0;DUMON
+1997-09-26;10684;40;Boston Crab Meat;Seafood;20;18.4;OTTIK
+1997-09-26;10684;47;Zaanse koeken;Confections;40;9.5;OTTIK
+1997-09-26;10684;60;Camembert Pierrot;Dairy Products;30;34.0;OTTIK
+1997-09-29;10685;10;Ikura;Seafood;20;31.0;GOURL
+1997-09-29;10685;41;Jack's New England Clam Chowder;Seafood;4;9.65;GOURL
+1997-09-29;10685;47;Zaanse koeken;Confections;15;9.5;GOURL
+1997-09-30;10686;17;Alice Mutton;Meat/Poultry;30;39.0;PICCO
+1997-09-30;10686;26;Gumbär Gummibärchen;Confections;15;31.23;PICCO
+1997-09-30;10687;9;Mishi Kobe Niku;Meat/Poultry;50;97.0;HUNGO
+1997-09-30;10687;29;Thüringer Rostbratwurst;Meat/Poultry;10;123.79;HUNGO
+1997-09-30;10687;36;Inlagd Sill;Seafood;6;19.0;HUNGO
+1997-10-01;10688;10;Ikura;Seafood;18;31.0;VAFFE
+1997-10-01;10688;28;Rössle Sauerkraut;Produce;60;45.6;VAFFE
+1997-10-01;10688;34;Sasquatch Ale;Beverages;14;14.0;VAFFE
+1997-10-01;10689;1;Chai;Beverages;35;18.0;BERGS
+1997-10-02;10690;56;Gnocchi di nonna Alice;Grains/Cereals;20;38.0;HANAR
+1997-10-02;10690;77;Original Frankfurter grüne Soße;Condiments;30;13.0;HANAR
+1997-10-03;10691;1;Chai;Beverages;30;18.0;QUICK
+1997-10-03;10691;29;Thüringer Rostbratwurst;Meat/Poultry;40;123.79;QUICK
+1997-10-03;10691;43;Ipoh Coffee;Beverages;40;46.0;QUICK
+1997-10-03;10691;44;Gula Malacca;Condiments;24;19.45;QUICK
+1997-10-03;10691;62;Tarte au sucre;Confections;48;49.3;QUICK
+1997-10-03;10692;63;Vegie-spread;Condiments;20;43.9;ALFKI
+1997-10-06;10693;9;Mishi Kobe Niku;Meat/Poultry;6;97.0;WHITC
+1997-10-06;10693;54;Tourtière;Meat/Poultry;60;7.45;WHITC
+1997-10-06;10693;69;Gudbrandsdalsost;Dairy Products;30;36.0;WHITC
+1997-10-06;10693;73;Röd Kaviar;Seafood;15;15.0;WHITC
+1997-10-06;10694;7;Uncle Bob's Organic Dried Pears;Produce;90;30.0;QUICK
+1997-10-06;10694;59;Raclette Courdavault;Dairy Products;25;55.0;QUICK
+1997-10-06;10694;70;Outback Lager;Beverages;50;15.0;QUICK
+1997-10-07;10695;8;Northwoods Cranberry Sauce;Condiments;10;40.0;WILMK
+1997-10-07;10695;12;Queso Manchego La Pastora;Dairy Products;4;38.0;WILMK
+1997-10-07;10695;24;Guaraná Fantástica;Beverages;20;4.5;WILMK
+1997-10-08;10696;17;Alice Mutton;Meat/Poultry;20;39.0;WHITC
+1997-10-08;10696;46;Spegesild;Seafood;18;12.0;WHITC
+1997-10-08;10697;19;Teatime Chocolate Biscuits;Confections;7;9.2;LINOD
+1997-10-08;10697;35;Steeleye Stout;Beverages;9;18.0;LINOD
+1997-10-08;10697;58;Escargots de Bourgogne;Seafood;30;13.25;LINOD
+1997-10-08;10697;70;Outback Lager;Beverages;30;15.0;LINOD
+1997-10-09;10698;11;Queso Cabrales;Dairy Products;15;21.0;ERNSH
+1997-10-09;10698;17;Alice Mutton;Meat/Poultry;8;39.0;ERNSH
+1997-10-09;10698;29;Thüringer Rostbratwurst;Meat/Poultry;12;123.79;ERNSH
+1997-10-09;10698;65;Louisiana Fiery Hot Pepper Sauce;Condiments;65;21.05;ERNSH
+1997-10-09;10698;70;Outback Lager;Beverages;8;15.0;ERNSH
+1997-10-09;10699;47;Zaanse koeken;Confections;12;9.5;MORGK
+1997-10-10;10700;1;Chai;Beverages;5;18.0;SAVEA
+1997-10-10;10700;34;Sasquatch Ale;Beverages;12;14.0;SAVEA
+1997-10-10;10700;68;Scottish Longbreads;Confections;40;12.5;SAVEA
+1997-10-10;10700;71;Flotemysost;Dairy Products;60;21.5;SAVEA
+1997-10-13;10701;59;Raclette Courdavault;Dairy Products;42;55.0;HUNGO
+1997-10-13;10701;71;Flotemysost;Dairy Products;20;21.5;HUNGO
+1997-10-13;10701;76;Lakkalikööri;Beverages;35;18.0;HUNGO
+1997-10-13;10702;3;Aniseed Syrup;Condiments;6;10.0;ALFKI
+1997-10-13;10702;76;Lakkalikööri;Beverages;15;18.0;ALFKI
+1997-10-14;10703;2;Chang;Beverages;5;19.0;FOLKO
+1997-10-14;10703;59;Raclette Courdavault;Dairy Products;35;55.0;FOLKO
+1997-10-14;10703;73;Röd Kaviar;Seafood;35;15.0;FOLKO
+1997-10-14;10704;4;Chef Anton's Cajun Seasoning;Condiments;6;22.0;QUEEN
+1997-10-14;10704;24;Guaraná Fantástica;Beverages;35;4.5;QUEEN
+1997-10-14;10704;48;Chocolade;Confections;24;12.75;QUEEN
+1997-10-15;10705;31;Gorgonzola Telino;Dairy Products;20;12.5;HILAA
+1997-10-15;10705;32;Mascarpone Fabioli;Dairy Products;4;32.0;HILAA
+1997-10-16;10706;16;Pavlova;Confections;20;17.45;OLDWO
+1997-10-16;10706;43;Ipoh Coffee;Beverages;24;46.0;OLDWO
+1997-10-16;10706;59;Raclette Courdavault;Dairy Products;8;55.0;OLDWO
+1997-10-16;10707;55;Pâté chinois;Meat/Poultry;21;24.0;AROUT
+1997-10-16;10707;57;Ravioli Angelo;Grains/Cereals;40;19.5;AROUT
+1997-10-16;10707;70;Outback Lager;Beverages;28;15.0;AROUT
+1997-10-17;10708;5;Chef Anton's Gumbo Mix;Condiments;4;21.35;THEBI
+1997-10-17;10708;36;Inlagd Sill;Seafood;5;19.0;THEBI
+1997-10-17;10709;8;Northwoods Cranberry Sauce;Condiments;40;40.0;GOURL
+1997-10-17;10709;51;Manjimup Dried Apples;Produce;28;53.0;GOURL
+1997-10-17;10709;60;Camembert Pierrot;Dairy Products;10;34.0;GOURL
+1997-10-20;10710;19;Teatime Chocolate Biscuits;Confections;5;9.2;FRANS
+1997-10-20;10710;47;Zaanse koeken;Confections;5;9.5;FRANS
+1997-10-21;10711;19;Teatime Chocolate Biscuits;Confections;12;9.2;SAVEA
+1997-10-21;10711;41;Jack's New England Clam Chowder;Seafood;42;9.65;SAVEA
+1997-10-21;10711;53;Perth Pasties;Meat/Poultry;120;32.8;SAVEA
+1997-10-21;10712;53;Perth Pasties;Meat/Poultry;3;32.8;HUNGO
+1997-10-21;10712;56;Gnocchi di nonna Alice;Grains/Cereals;30;38.0;HUNGO
+1997-10-22;10713;10;Ikura;Seafood;18;31.0;SAVEA
+1997-10-22;10713;26;Gumbär Gummibärchen;Confections;30;31.23;SAVEA
+1997-10-22;10713;45;Rogede sild;Seafood;110;9.5;SAVEA
+1997-10-22;10713;46;Spegesild;Seafood;24;12.0;SAVEA
+1997-10-22;10714;2;Chang;Beverages;30;19.0;SAVEA
+1997-10-22;10714;17;Alice Mutton;Meat/Poultry;27;39.0;SAVEA
+1997-10-22;10714;47;Zaanse koeken;Confections;50;9.5;SAVEA
+1997-10-22;10714;56;Gnocchi di nonna Alice;Grains/Cereals;18;38.0;SAVEA
+1997-10-22;10714;58;Escargots de Bourgogne;Seafood;12;13.25;SAVEA
+1997-10-23;10715;10;Ikura;Seafood;21;31.0;BONAP
+1997-10-23;10715;71;Flotemysost;Dairy Products;30;21.5;BONAP
+1997-10-24;10716;21;Sir Rodney's Scones;Confections;5;10.0;RANCH
+1997-10-24;10716;51;Manjimup Dried Apples;Produce;7;53.0;RANCH
+1997-10-24;10716;61;Sirop d'érable;Condiments;10;28.5;RANCH
+1997-10-24;10717;21;Sir Rodney's Scones;Confections;32;10.0;FRANK
+1997-10-24;10717;54;Tourtière;Meat/Poultry;15;7.45;FRANK
+1997-10-24;10717;69;Gudbrandsdalsost;Dairy Products;25;36.0;FRANK
+1997-10-27;10718;12;Queso Manchego La Pastora;Dairy Products;36;38.0;KOENE
+1997-10-27;10718;16;Pavlova;Confections;20;17.45;KOENE
+1997-10-27;10718;36;Inlagd Sill;Seafood;40;19.0;KOENE
+1997-10-27;10718;62;Tarte au sucre;Confections;20;49.3;KOENE
+1997-10-27;10719;18;Carnarvon Tigers;Seafood;12;62.5;LETSS
+1997-10-27;10719;30;Nord-Ost Matjeshering;Seafood;3;25.89;LETSS
+1997-10-27;10719;54;Tourtière;Meat/Poultry;40;7.45;LETSS
+1997-10-28;10720;35;Steeleye Stout;Beverages;21;18.0;QUEDE
+1997-10-28;10720;71;Flotemysost;Dairy Products;8;21.5;QUEDE
+1997-10-29;10721;44;Gula Malacca;Condiments;50;19.45;QUICK
+1997-10-29;10722;2;Chang;Beverages;3;19.0;SAVEA
+1997-10-29;10722;31;Gorgonzola Telino;Dairy Products;50;12.5;SAVEA
+1997-10-29;10722;68;Scottish Longbreads;Confections;45;12.5;SAVEA
+1997-10-29;10722;75;Rhönbräu Klosterbier;Beverages;42;7.75;SAVEA
+1997-10-30;10723;26;Gumbär Gummibärchen;Confections;15;31.23;WHITC
+1997-10-30;10724;10;Ikura;Seafood;16;31.0;MEREP
+1997-10-30;10724;61;Sirop d'érable;Condiments;5;28.5;MEREP
+1997-10-31;10725;41;Jack's New England Clam Chowder;Seafood;12;9.65;FAMIA
+1997-10-31;10725;52;Filo Mix;Grains/Cereals;4;7.0;FAMIA
+1997-10-31;10725;55;Pâté chinois;Meat/Poultry;6;24.0;FAMIA
+1997-11-03;10726;4;Chef Anton's Cajun Seasoning;Condiments;25;22.0;EASTC
+1997-11-03;10726;11;Queso Cabrales;Dairy Products;5;21.0;EASTC
+1997-11-03;10727;17;Alice Mutton;Meat/Poultry;20;39.0;REGGC
+1997-11-03;10727;56;Gnocchi di nonna Alice;Grains/Cereals;10;38.0;REGGC
+1997-11-03;10727;59;Raclette Courdavault;Dairy Products;10;55.0;REGGC
+1997-11-04;10728;30;Nord-Ost Matjeshering;Seafood;15;25.89;QUEEN
+1997-11-04;10728;40;Boston Crab Meat;Seafood;6;18.4;QUEEN
+1997-11-04;10728;55;Pâté chinois;Meat/Poultry;12;24.0;QUEEN
+1997-11-04;10728;60;Camembert Pierrot;Dairy Products;15;34.0;QUEEN
+1997-11-04;10729;1;Chai;Beverages;50;18.0;LINOD
+1997-11-04;10729;21;Sir Rodney's Scones;Confections;30;10.0;LINOD
+1997-11-04;10729;50;Valkoinen suklaa;Confections;40;16.25;LINOD
+1997-11-05;10730;16;Pavlova;Confections;15;17.45;BONAP
+1997-11-05;10730;31;Gorgonzola Telino;Dairy Products;3;12.5;BONAP
+1997-11-05;10730;65;Louisiana Fiery Hot Pepper Sauce;Condiments;10;21.05;BONAP
+1997-11-06;10731;21;Sir Rodney's Scones;Confections;40;10.0;CHOPS
+1997-11-06;10731;51;Manjimup Dried Apples;Produce;30;53.0;CHOPS
+1997-11-06;10732;76;Lakkalikööri;Beverages;20;18.0;BONAP
+1997-11-07;10733;14;Tofu;Produce;16;23.25;BERGS
+1997-11-07;10733;28;Rössle Sauerkraut;Produce;20;45.6;BERGS
+1997-11-07;10733;52;Filo Mix;Grains/Cereals;25;7.0;BERGS
+1997-11-07;10734;6;Grandma's Boysenberry Spread;Condiments;30;25.0;GOURL
+1997-11-07;10734;30;Nord-Ost Matjeshering;Seafood;15;25.89;GOURL
+1997-11-07;10734;76;Lakkalikööri;Beverages;20;18.0;GOURL
+1997-11-10;10735;61;Sirop d'érable;Condiments;20;28.5;LETSS
+1997-11-10;10735;77;Original Frankfurter grüne Soße;Condiments;2;13.0;LETSS
+1997-11-11;10736;65;Louisiana Fiery Hot Pepper Sauce;Condiments;40;21.05;HUNGO
+1997-11-11;10736;75;Rhönbräu Klosterbier;Beverages;20;7.75;HUNGO
+1997-11-11;10737;13;Konbu;Seafood;4;6.0;VINET
+1997-11-11;10737;41;Jack's New England Clam Chowder;Seafood;12;9.65;VINET
+1997-11-12;10738;16;Pavlova;Confections;3;17.45;SPECD
+1997-11-12;10739;36;Inlagd Sill;Seafood;6;19.0;VINET
+1997-11-12;10739;52;Filo Mix;Grains/Cereals;18;7.0;VINET
+1997-11-13;10740;28;Rössle Sauerkraut;Produce;5;45.6;WHITC
+1997-11-13;10740;35;Steeleye Stout;Beverages;35;18.0;WHITC
+1997-11-13;10740;45;Rogede sild;Seafood;40;9.5;WHITC
+1997-11-13;10740;56;Gnocchi di nonna Alice;Grains/Cereals;14;38.0;WHITC
+1997-11-14;10741;2;Chang;Beverages;15;19.0;AROUT
+1997-11-14;10742;3;Aniseed Syrup;Condiments;20;10.0;BOTTM
+1997-11-14;10742;60;Camembert Pierrot;Dairy Products;50;34.0;BOTTM
+1997-11-14;10742;72;Mozzarella di Giovanni;Dairy Products;35;34.8;BOTTM
+1997-11-17;10743;46;Spegesild;Seafood;28;12.0;AROUT
+1997-11-17;10744;40;Boston Crab Meat;Seafood;50;18.4;VAFFE
+1997-11-18;10745;18;Carnarvon Tigers;Seafood;24;62.5;QUICK
+1997-11-18;10745;44;Gula Malacca;Condiments;16;19.45;QUICK
+1997-11-18;10745;59;Raclette Courdavault;Dairy Products;45;55.0;QUICK
+1997-11-18;10745;72;Mozzarella di Giovanni;Dairy Products;7;34.8;QUICK
+1997-11-19;10746;13;Konbu;Seafood;6;6.0;CHOPS
+1997-11-19;10746;42;Singaporean Hokkien Fried Mee;Grains/Cereals;28;14.0;CHOPS
+1997-11-19;10746;62;Tarte au sucre;Confections;9;49.3;CHOPS
+1997-11-19;10746;69;Gudbrandsdalsost;Dairy Products;40;36.0;CHOPS
+1997-11-19;10747;31;Gorgonzola Telino;Dairy Products;8;12.5;PICCO
+1997-11-19;10747;41;Jack's New England Clam Chowder;Seafood;35;9.65;PICCO
+1997-11-19;10747;63;Vegie-spread;Condiments;9;43.9;PICCO
+1997-11-19;10747;69;Gudbrandsdalsost;Dairy Products;30;36.0;PICCO
+1997-11-20;10748;23;Tunnbröd;Grains/Cereals;44;9.0;SAVEA
+1997-11-20;10748;40;Boston Crab Meat;Seafood;40;18.4;SAVEA
+1997-11-20;10748;56;Gnocchi di nonna Alice;Grains/Cereals;28;38.0;SAVEA
+1997-11-20;10749;56;Gnocchi di nonna Alice;Grains/Cereals;15;38.0;ISLAT
+1997-11-20;10749;59;Raclette Courdavault;Dairy Products;6;55.0;ISLAT
+1997-11-20;10749;76;Lakkalikööri;Beverages;10;18.0;ISLAT
+1997-11-21;10750;14;Tofu;Produce;5;23.25;WARTH
+1997-11-21;10750;45;Rogede sild;Seafood;40;9.5;WARTH
+1997-11-21;10750;59;Raclette Courdavault;Dairy Products;25;55.0;WARTH
+1997-11-24;10751;26;Gumbär Gummibärchen;Confections;12;31.23;RICSU
+1997-11-24;10751;30;Nord-Ost Matjeshering;Seafood;30;25.89;RICSU
+1997-11-24;10751;50;Valkoinen suklaa;Confections;20;16.25;RICSU
+1997-11-24;10751;73;Röd Kaviar;Seafood;15;15.0;RICSU
+1997-11-24;10752;1;Chai;Beverages;8;18.0;NORTS
+1997-11-24;10752;69;Gudbrandsdalsost;Dairy Products;3;36.0;NORTS
+1997-11-25;10753;45;Rogede sild;Seafood;4;9.5;FRANS
+1997-11-25;10753;74;Longlife Tofu;Produce;5;10.0;FRANS
+1997-11-25;10754;40;Boston Crab Meat;Seafood;3;18.4;MAGAA
+1997-11-26;10755;47;Zaanse koeken;Confections;30;9.5;BONAP
+1997-11-26;10755;56;Gnocchi di nonna Alice;Grains/Cereals;30;38.0;BONAP
+1997-11-26;10755;57;Ravioli Angelo;Grains/Cereals;14;19.5;BONAP
+1997-11-26;10755;69;Gudbrandsdalsost;Dairy Products;25;36.0;BONAP
+1997-11-27;10756;18;Carnarvon Tigers;Seafood;21;62.5;SPLIR
+1997-11-27;10756;36;Inlagd Sill;Seafood;20;19.0;SPLIR
+1997-11-27;10756;68;Scottish Longbreads;Confections;6;12.5;SPLIR
+1997-11-27;10756;69;Gudbrandsdalsost;Dairy Products;20;36.0;SPLIR
+1997-11-27;10757;34;Sasquatch Ale;Beverages;30;14.0;SAVEA
+1997-11-27;10757;59;Raclette Courdavault;Dairy Products;7;55.0;SAVEA
+1997-11-27;10757;62;Tarte au sucre;Confections;30;49.3;SAVEA
+1997-11-27;10757;64;Wimmers gute Semmelknödel;Grains/Cereals;24;33.25;SAVEA
+1997-11-28;10758;26;Gumbär Gummibärchen;Confections;20;31.23;RICSU
+1997-11-28;10758;52;Filo Mix;Grains/Cereals;60;7.0;RICSU
+1997-11-28;10758;70;Outback Lager;Beverages;40;15.0;RICSU
+1997-11-28;10759;32;Mascarpone Fabioli;Dairy Products;10;32.0;ANATR
+1997-12-01;10760;25;NuNuCa Nuß-Nougat-Creme;Confections;12;14.0;MAISD
+1997-12-01;10760;27;Schoggi Schokolade;Confections;40;43.9;MAISD
+1997-12-01;10760;43;Ipoh Coffee;Beverages;30;46.0;MAISD
+1997-12-02;10761;25;NuNuCa Nuß-Nougat-Creme;Confections;35;14.0;RATTC
+1997-12-02;10761;75;Rhönbräu Klosterbier;Beverages;18;7.75;RATTC
+1997-12-02;10762;39;Chartreuse verte;Beverages;16;18.0;FOLKO
+1997-12-02;10762;47;Zaanse koeken;Confections;30;9.5;FOLKO
+1997-12-02;10762;51;Manjimup Dried Apples;Produce;28;53.0;FOLKO
+1997-12-02;10762;56;Gnocchi di nonna Alice;Grains/Cereals;60;38.0;FOLKO
+1997-12-03;10763;21;Sir Rodney's Scones;Confections;40;10.0;FOLIG
+1997-12-03;10763;22;Gustaf's Knäckebröd;Grains/Cereals;6;21.0;FOLIG
+1997-12-03;10763;24;Guaraná Fantástica;Beverages;20;4.5;FOLIG
+1997-12-03;10764;3;Aniseed Syrup;Condiments;20;10.0;ERNSH
+1997-12-03;10764;39;Chartreuse verte;Beverages;130;18.0;ERNSH
+1997-12-04;10765;65;Louisiana Fiery Hot Pepper Sauce;Condiments;80;21.05;QUICK
+1997-12-05;10766;2;Chang;Beverages;40;19.0;OTTIK
+1997-12-05;10766;7;Uncle Bob's Organic Dried Pears;Produce;35;30.0;OTTIK
+1997-12-05;10766;68;Scottish Longbreads;Confections;40;12.5;OTTIK
+1997-12-05;10767;42;Singaporean Hokkien Fried Mee;Grains/Cereals;2;14.0;SUPRD
+1997-12-08;10768;22;Gustaf's Knäckebröd;Grains/Cereals;4;21.0;AROUT
+1997-12-08;10768;31;Gorgonzola Telino;Dairy Products;50;12.5;AROUT
+1997-12-08;10768;60;Camembert Pierrot;Dairy Products;15;34.0;AROUT
+1997-12-08;10768;71;Flotemysost;Dairy Products;12;21.5;AROUT
+1997-12-08;10769;41;Jack's New England Clam Chowder;Seafood;30;9.65;VAFFE
+1997-12-08;10769;52;Filo Mix;Grains/Cereals;15;7.0;VAFFE
+1997-12-08;10769;61;Sirop d'érable;Condiments;20;28.5;VAFFE
+1997-12-08;10769;62;Tarte au sucre;Confections;15;49.3;VAFFE
+1997-12-09;10770;11;Queso Cabrales;Dairy Products;15;21.0;HANAR
+1997-12-10;10771;71;Flotemysost;Dairy Products;16;21.5;ERNSH
+1997-12-10;10772;29;Thüringer Rostbratwurst;Meat/Poultry;18;123.79;LEHMS
+1997-12-10;10772;59;Raclette Courdavault;Dairy Products;25;55.0;LEHMS
+1997-12-11;10773;17;Alice Mutton;Meat/Poultry;33;39.0;ERNSH
+1997-12-11;10773;31;Gorgonzola Telino;Dairy Products;70;12.5;ERNSH
+1997-12-11;10773;75;Rhönbräu Klosterbier;Beverages;7;7.75;ERNSH
+1997-12-11;10774;31;Gorgonzola Telino;Dairy Products;2;12.5;FOLKO
+1997-12-11;10774;66;Louisiana Hot Spiced Okra;Condiments;50;17.0;FOLKO
+1997-12-12;10775;10;Ikura;Seafood;6;31.0;THECR
+1997-12-12;10775;67;Laughing Lumberjack Lager;Beverages;3;14.0;THECR
+1997-12-15;10776;31;Gorgonzola Telino;Dairy Products;16;12.5;ERNSH
+1997-12-15;10776;42;Singaporean Hokkien Fried Mee;Grains/Cereals;12;14.0;ERNSH
+1997-12-15;10776;45;Rogede sild;Seafood;27;9.5;ERNSH
+1997-12-15;10776;51;Manjimup Dried Apples;Produce;120;53.0;ERNSH
+1997-12-15;10777;42;Singaporean Hokkien Fried Mee;Grains/Cereals;20;14.0;GOURL
+1997-12-16;10778;41;Jack's New England Clam Chowder;Seafood;10;9.65;BERGS
+1997-12-16;10779;16;Pavlova;Confections;20;17.45;MORGK
+1997-12-16;10779;62;Tarte au sucre;Confections;20;49.3;MORGK
+1997-12-16;10780;70;Outback Lager;Beverages;35;15.0;LILAS
+1997-12-16;10780;77;Original Frankfurter grüne Soße;Condiments;15;13.0;LILAS
+1997-12-17;10781;54;Tourtière;Meat/Poultry;3;7.45;WARTH
+1997-12-17;10781;56;Gnocchi di nonna Alice;Grains/Cereals;20;38.0;WARTH
+1997-12-17;10781;74;Longlife Tofu;Produce;35;10.0;WARTH
+1997-12-17;10782;31;Gorgonzola Telino;Dairy Products;1;12.5;CACTU
+1997-12-18;10783;31;Gorgonzola Telino;Dairy Products;10;12.5;HANAR
+1997-12-18;10783;38;Côte de Blaye;Beverages;5;263.5;HANAR
+1997-12-18;10784;36;Inlagd Sill;Seafood;30;19.0;MAGAA
+1997-12-18;10784;39;Chartreuse verte;Beverages;2;18.0;MAGAA
+1997-12-18;10784;72;Mozzarella di Giovanni;Dairy Products;30;34.8;MAGAA
+1997-12-18;10785;10;Ikura;Seafood;10;31.0;GROSR
+1997-12-18;10785;75;Rhönbräu Klosterbier;Beverages;10;7.75;GROSR
+1997-12-19;10786;8;Northwoods Cranberry Sauce;Condiments;30;40.0;QUEEN
+1997-12-19;10786;30;Nord-Ost Matjeshering;Seafood;15;25.89;QUEEN
+1997-12-19;10786;75;Rhönbräu Klosterbier;Beverages;42;7.75;QUEEN
+1997-12-19;10787;2;Chang;Beverages;15;19.0;LAMAI
+1997-12-19;10787;29;Thüringer Rostbratwurst;Meat/Poultry;20;123.79;LAMAI
+1997-12-22;10788;19;Teatime Chocolate Biscuits;Confections;50;9.2;QUICK
+1997-12-22;10788;75;Rhönbräu Klosterbier;Beverages;40;7.75;QUICK
+1997-12-22;10789;18;Carnarvon Tigers;Seafood;30;62.5;FOLIG
+1997-12-22;10789;35;Steeleye Stout;Beverages;15;18.0;FOLIG
+1997-12-22;10789;63;Vegie-spread;Condiments;30;43.9;FOLIG
+1997-12-22;10789;68;Scottish Longbreads;Confections;18;12.5;FOLIG
+1997-12-22;10790;7;Uncle Bob's Organic Dried Pears;Produce;3;30.0;GOURL
+1997-12-22;10790;56;Gnocchi di nonna Alice;Grains/Cereals;20;38.0;GOURL
+1997-12-23;10791;29;Thüringer Rostbratwurst;Meat/Poultry;14;123.79;FRANK
+1997-12-23;10791;41;Jack's New England Clam Chowder;Seafood;20;9.65;FRANK
+1997-12-23;10792;2;Chang;Beverages;10;19.0;WOLZA
+1997-12-23;10792;54;Tourtière;Meat/Poultry;3;7.45;WOLZA
+1997-12-23;10792;68;Scottish Longbreads;Confections;15;12.5;WOLZA
+1997-12-24;10793;41;Jack's New England Clam Chowder;Seafood;14;9.65;AROUT
+1997-12-24;10793;52;Filo Mix;Grains/Cereals;8;7.0;AROUT
+1997-12-24;10794;14;Tofu;Produce;15;23.25;QUEDE
+1997-12-24;10794;54;Tourtière;Meat/Poultry;6;7.45;QUEDE
+1997-12-24;10795;16;Pavlova;Confections;65;17.45;ERNSH
+1997-12-24;10795;17;Alice Mutton;Meat/Poultry;35;39.0;ERNSH
+1997-12-25;10796;26;Gumbär Gummibärchen;Confections;21;31.23;HILAA
+1997-12-25;10796;44;Gula Malacca;Condiments;10;19.45;HILAA
+1997-12-25;10796;64;Wimmers gute Semmelknödel;Grains/Cereals;35;33.25;HILAA
+1997-12-25;10796;69;Gudbrandsdalsost;Dairy Products;24;36.0;HILAA
+1997-12-25;10797;11;Queso Cabrales;Dairy Products;20;21.0;DRACD
+1997-12-26;10798;62;Tarte au sucre;Confections;2;49.3;ISLAT
+1997-12-26;10798;72;Mozzarella di Giovanni;Dairy Products;10;34.8;ISLAT
+1997-12-26;10799;13;Konbu;Seafood;20;6.0;KOENE
+1997-12-26;10799;24;Guaraná Fantástica;Beverages;20;4.5;KOENE
+1997-12-26;10799;59;Raclette Courdavault;Dairy Products;25;55.0;KOENE
+1997-12-26;10800;11;Queso Cabrales;Dairy Products;50;21.0;SEVES
+1997-12-26;10800;51;Manjimup Dried Apples;Produce;10;53.0;SEVES
+1997-12-26;10800;54;Tourtière;Meat/Poultry;7;7.45;SEVES
+1997-12-29;10801;17;Alice Mutton;Meat/Poultry;40;39.0;BOLID
+1997-12-29;10801;29;Thüringer Rostbratwurst;Meat/Poultry;20;123.79;BOLID
+1997-12-29;10802;30;Nord-Ost Matjeshering;Seafood;25;25.89;SIMOB
+1997-12-29;10802;51;Manjimup Dried Apples;Produce;30;53.0;SIMOB
+1997-12-29;10802;55;Pâté chinois;Meat/Poultry;60;24.0;SIMOB
+1997-12-29;10802;62;Tarte au sucre;Confections;5;49.3;SIMOB
+1997-12-30;10803;19;Teatime Chocolate Biscuits;Confections;24;9.2;WELLI
+1997-12-30;10803;25;NuNuCa Nuß-Nougat-Creme;Confections;15;14.0;WELLI
+1997-12-30;10803;59;Raclette Courdavault;Dairy Products;15;55.0;WELLI
+1997-12-30;10804;10;Ikura;Seafood;36;31.0;SEVES
+1997-12-30;10804;28;Rössle Sauerkraut;Produce;24;45.6;SEVES
+1997-12-30;10804;49;Maxilaku;Confections;4;20.0;SEVES
+1997-12-30;10805;34;Sasquatch Ale;Beverages;10;14.0;THEBI
+1997-12-30;10805;38;Côte de Blaye;Beverages;10;263.5;THEBI
+1997-12-31;10806;2;Chang;Beverages;20;19.0;VICTE
+1997-12-31;10806;65;Louisiana Fiery Hot Pepper Sauce;Condiments;2;21.05;VICTE
+1997-12-31;10806;74;Longlife Tofu;Produce;15;10.0;VICTE
+1997-12-31;10807;40;Boston Crab Meat;Seafood;1;18.4;FRANS
+1998-01-01;10808;56;Gnocchi di nonna Alice;Grains/Cereals;20;38.0;OLDWO
+1998-01-01;10808;76;Lakkalikööri;Beverages;50;18.0;OLDWO
+1998-01-01;10809;52;Filo Mix;Grains/Cereals;20;7.0;WELLI
+1998-01-01;10810;13;Konbu;Seafood;7;6.0;LAUGB
+1998-01-01;10810;25;NuNuCa Nuß-Nougat-Creme;Confections;5;14.0;LAUGB
+1998-01-01;10810;70;Outback Lager;Beverages;5;15.0;LAUGB
+1998-01-02;10811;19;Teatime Chocolate Biscuits;Confections;15;9.2;LINOD
+1998-01-02;10811;23;Tunnbröd;Grains/Cereals;18;9.0;LINOD
+1998-01-02;10811;40;Boston Crab Meat;Seafood;30;18.4;LINOD
+1998-01-02;10812;31;Gorgonzola Telino;Dairy Products;16;12.5;REGGC
+1998-01-02;10812;72;Mozzarella di Giovanni;Dairy Products;40;34.8;REGGC
+1998-01-02;10812;77;Original Frankfurter grüne Soße;Condiments;20;13.0;REGGC
+1998-01-05;10813;2;Chang;Beverages;12;19.0;RICAR
+1998-01-05;10813;46;Spegesild;Seafood;35;12.0;RICAR
+1998-01-05;10814;41;Jack's New England Clam Chowder;Seafood;20;9.65;VICTE
+1998-01-05;10814;43;Ipoh Coffee;Beverages;20;46.0;VICTE
+1998-01-05;10814;48;Chocolade;Confections;8;12.75;VICTE
+1998-01-05;10814;61;Sirop d'érable;Condiments;30;28.5;VICTE
+1998-01-05;10815;33;Geitost;Dairy Products;16;2.5;SAVEA
+1998-01-06;10816;38;Côte de Blaye;Beverages;30;263.5;GREAL
+1998-01-06;10816;62;Tarte au sucre;Confections;20;49.3;GREAL
+1998-01-06;10817;26;Gumbär Gummibärchen;Confections;40;31.23;KOENE
+1998-01-06;10817;38;Côte de Blaye;Beverages;30;263.5;KOENE
+1998-01-06;10817;40;Boston Crab Meat;Seafood;60;18.4;KOENE
+1998-01-06;10817;62;Tarte au sucre;Confections;25;49.3;KOENE
+1998-01-07;10818;32;Mascarpone Fabioli;Dairy Products;20;32.0;MAGAA
+1998-01-07;10818;41;Jack's New England Clam Chowder;Seafood;20;9.65;MAGAA
+1998-01-07;10819;43;Ipoh Coffee;Beverages;7;46.0;CACTU
+1998-01-07;10819;75;Rhönbräu Klosterbier;Beverages;20;7.75;CACTU
+1998-01-07;10820;56;Gnocchi di nonna Alice;Grains/Cereals;30;38.0;RATTC
+1998-01-08;10821;35;Steeleye Stout;Beverages;20;18.0;SPLIR
+1998-01-08;10821;51;Manjimup Dried Apples;Produce;6;53.0;SPLIR
+1998-01-08;10822;62;Tarte au sucre;Confections;3;49.3;TRAIH
+1998-01-08;10822;70;Outback Lager;Beverages;6;15.0;TRAIH
+1998-01-09;10823;11;Queso Cabrales;Dairy Products;20;21.0;LILAS
+1998-01-09;10823;57;Ravioli Angelo;Grains/Cereals;15;19.5;LILAS
+1998-01-09;10823;59;Raclette Courdavault;Dairy Products;40;55.0;LILAS
+1998-01-09;10823;77;Original Frankfurter grüne Soße;Condiments;15;13.0;LILAS
+1998-01-09;10824;41;Jack's New England Clam Chowder;Seafood;12;9.65;FOLKO
+1998-01-09;10824;70;Outback Lager;Beverages;9;15.0;FOLKO
+1998-01-09;10825;26;Gumbär Gummibärchen;Confections;12;31.23;DRACD
+1998-01-09;10825;53;Perth Pasties;Meat/Poultry;20;32.8;DRACD
+1998-01-12;10826;31;Gorgonzola Telino;Dairy Products;35;12.5;BLONP
+1998-01-12;10826;57;Ravioli Angelo;Grains/Cereals;15;19.5;BLONP
+1998-01-12;10827;10;Ikura;Seafood;15;31.0;BONAP
+1998-01-12;10827;39;Chartreuse verte;Beverages;21;18.0;BONAP
+1998-01-13;10828;20;Sir Rodney's Marmalade;Confections;5;81.0;RANCH
+1998-01-13;10828;38;Côte de Blaye;Beverages;2;263.5;RANCH
+1998-01-13;10829;2;Chang;Beverages;10;19.0;ISLAT
+1998-01-13;10829;8;Northwoods Cranberry Sauce;Condiments;20;40.0;ISLAT
+1998-01-13;10829;13;Konbu;Seafood;10;6.0;ISLAT
+1998-01-13;10829;60;Camembert Pierrot;Dairy Products;21;34.0;ISLAT
+1998-01-13;10830;6;Grandma's Boysenberry Spread;Condiments;6;25.0;TRADH
+1998-01-13;10830;39;Chartreuse verte;Beverages;28;18.0;TRADH
+1998-01-13;10830;60;Camembert Pierrot;Dairy Products;30;34.0;TRADH
+1998-01-13;10830;68;Scottish Longbreads;Confections;24;12.5;TRADH
+1998-01-14;10831;19;Teatime Chocolate Biscuits;Confections;2;9.2;SANTG
+1998-01-14;10831;35;Steeleye Stout;Beverages;8;18.0;SANTG
+1998-01-14;10831;38;Côte de Blaye;Beverages;8;263.5;SANTG
+1998-01-14;10831;43;Ipoh Coffee;Beverages;9;46.0;SANTG
+1998-01-14;10832;13;Konbu;Seafood;3;6.0;LAMAI
+1998-01-14;10832;25;NuNuCa Nuß-Nougat-Creme;Confections;10;14.0;LAMAI
+1998-01-14;10832;44;Gula Malacca;Condiments;16;19.45;LAMAI
+1998-01-14;10832;64;Wimmers gute Semmelknödel;Grains/Cereals;3;33.25;LAMAI
+1998-01-15;10833;7;Uncle Bob's Organic Dried Pears;Produce;20;30.0;OTTIK
+1998-01-15;10833;31;Gorgonzola Telino;Dairy Products;9;12.5;OTTIK
+1998-01-15;10833;53;Perth Pasties;Meat/Poultry;9;32.8;OTTIK
+1998-01-15;10834;29;Thüringer Rostbratwurst;Meat/Poultry;8;123.79;TRADH
+1998-01-15;10834;30;Nord-Ost Matjeshering;Seafood;20;25.89;TRADH
+1998-01-15;10835;59;Raclette Courdavault;Dairy Products;15;55.0;ALFKI
+1998-01-15;10835;77;Original Frankfurter grüne Soße;Condiments;2;13.0;ALFKI
+1998-01-16;10836;22;Gustaf's Knäckebröd;Grains/Cereals;52;21.0;ERNSH
+1998-01-16;10836;35;Steeleye Stout;Beverages;6;18.0;ERNSH
+1998-01-16;10836;57;Ravioli Angelo;Grains/Cereals;24;19.5;ERNSH
+1998-01-16;10836;60;Camembert Pierrot;Dairy Products;60;34.0;ERNSH
+1998-01-16;10836;64;Wimmers gute Semmelknödel;Grains/Cereals;30;33.25;ERNSH
+1998-01-16;10837;13;Konbu;Seafood;6;6.0;BERGS
+1998-01-16;10837;40;Boston Crab Meat;Seafood;25;18.4;BERGS
+1998-01-16;10837;47;Zaanse koeken;Confections;40;9.5;BERGS
+1998-01-16;10837;76;Lakkalikööri;Beverages;21;18.0;BERGS
+1998-01-19;10838;1;Chai;Beverages;4;18.0;LINOD
+1998-01-19;10838;18;Carnarvon Tigers;Seafood;25;62.5;LINOD
+1998-01-19;10838;36;Inlagd Sill;Seafood;50;19.0;LINOD
+1998-01-19;10839;58;Escargots de Bourgogne;Seafood;30;13.25;TRADH
+1998-01-19;10839;72;Mozzarella di Giovanni;Dairy Products;15;34.8;TRADH
+1998-01-19;10840;25;NuNuCa Nuß-Nougat-Creme;Confections;6;14.0;LINOD
+1998-01-19;10840;39;Chartreuse verte;Beverages;10;18.0;LINOD
+1998-01-20;10841;10;Ikura;Seafood;16;31.0;SUPRD
+1998-01-20;10841;56;Gnocchi di nonna Alice;Grains/Cereals;30;38.0;SUPRD
+1998-01-20;10841;59;Raclette Courdavault;Dairy Products;50;55.0;SUPRD
+1998-01-20;10841;77;Original Frankfurter grüne Soße;Condiments;15;13.0;SUPRD
+1998-01-20;10842;11;Queso Cabrales;Dairy Products;15;21.0;TORTU
+1998-01-20;10842;43;Ipoh Coffee;Beverages;5;46.0;TORTU
+1998-01-20;10842;68;Scottish Longbreads;Confections;20;12.5;TORTU
+1998-01-20;10842;70;Outback Lager;Beverages;12;15.0;TORTU
+1998-01-21;10843;51;Manjimup Dried Apples;Produce;4;53.0;VICTE
+1998-01-21;10844;22;Gustaf's Knäckebröd;Grains/Cereals;35;21.0;PICCO
+1998-01-21;10845;23;Tunnbröd;Grains/Cereals;70;9.0;QUICK
+1998-01-21;10845;35;Steeleye Stout;Beverages;25;18.0;QUICK
+1998-01-21;10845;42;Singaporean Hokkien Fried Mee;Grains/Cereals;42;14.0;QUICK
+1998-01-21;10845;58;Escargots de Bourgogne;Seafood;60;13.25;QUICK
+1998-01-21;10845;64;Wimmers gute Semmelknödel;Grains/Cereals;48;33.25;QUICK
+1998-01-22;10846;4;Chef Anton's Cajun Seasoning;Condiments;21;22.0;SUPRD
+1998-01-22;10846;70;Outback Lager;Beverages;30;15.0;SUPRD
+1998-01-22;10846;74;Longlife Tofu;Produce;20;10.0;SUPRD
+1998-01-22;10847;1;Chai;Beverages;80;18.0;SAVEA
+1998-01-22;10847;19;Teatime Chocolate Biscuits;Confections;12;9.2;SAVEA
+1998-01-22;10847;37;Gravad lax;Seafood;60;26.0;SAVEA
+1998-01-22;10847;45;Rogede sild;Seafood;36;9.5;SAVEA
+1998-01-22;10847;60;Camembert Pierrot;Dairy Products;45;34.0;SAVEA
+1998-01-22;10847;71;Flotemysost;Dairy Products;55;21.5;SAVEA
+1998-01-23;10848;5;Chef Anton's Gumbo Mix;Condiments;30;21.35;CONSH
+1998-01-23;10848;9;Mishi Kobe Niku;Meat/Poultry;3;97.0;CONSH
+1998-01-23;10849;3;Aniseed Syrup;Condiments;49;10.0;KOENE
+1998-01-23;10849;26;Gumbär Gummibärchen;Confections;18;31.23;KOENE
+1998-01-23;10850;25;NuNuCa Nuß-Nougat-Creme;Confections;20;14.0;VICTE
+1998-01-23;10850;33;Geitost;Dairy Products;4;2.5;VICTE
+1998-01-23;10850;70;Outback Lager;Beverages;30;15.0;VICTE
+1998-01-26;10851;2;Chang;Beverages;5;19.0;RICAR
+1998-01-26;10851;25;NuNuCa Nuß-Nougat-Creme;Confections;10;14.0;RICAR
+1998-01-26;10851;57;Ravioli Angelo;Grains/Cereals;10;19.5;RICAR
+1998-01-26;10851;59;Raclette Courdavault;Dairy Products;42;55.0;RICAR
+1998-01-26;10852;2;Chang;Beverages;15;19.0;RATTC
+1998-01-26;10852;17;Alice Mutton;Meat/Poultry;6;39.0;RATTC
+1998-01-26;10852;62;Tarte au sucre;Confections;50;49.3;RATTC
+1998-01-27;10853;18;Carnarvon Tigers;Seafood;10;62.5;BLAUS
+1998-01-27;10854;10;Ikura;Seafood;100;31.0;ERNSH
+1998-01-27;10854;13;Konbu;Seafood;65;6.0;ERNSH
+1998-01-27;10855;16;Pavlova;Confections;50;17.45;OLDWO
+1998-01-27;10855;31;Gorgonzola Telino;Dairy Products;14;12.5;OLDWO
+1998-01-27;10855;56;Gnocchi di nonna Alice;Grains/Cereals;24;38.0;OLDWO
+1998-01-27;10855;65;Louisiana Fiery Hot Pepper Sauce;Condiments;15;21.05;OLDWO
+1998-01-28;10856;2;Chang;Beverages;20;19.0;ANTON
+1998-01-28;10856;42;Singaporean Hokkien Fried Mee;Grains/Cereals;20;14.0;ANTON
+1998-01-28;10857;3;Aniseed Syrup;Condiments;30;10.0;BERGS
+1998-01-28;10857;26;Gumbär Gummibärchen;Confections;35;31.23;BERGS
+1998-01-28;10857;29;Thüringer Rostbratwurst;Meat/Poultry;10;123.79;BERGS
+1998-01-29;10858;7;Uncle Bob's Organic Dried Pears;Produce;5;30.0;LACOR
+1998-01-29;10858;27;Schoggi Schokolade;Confections;10;43.9;LACOR
+1998-01-29;10858;70;Outback Lager;Beverages;4;15.0;LACOR
+1998-01-29;10859;24;Guaraná Fantástica;Beverages;40;4.5;FRANK
+1998-01-29;10859;54;Tourtière;Meat/Poultry;35;7.45;FRANK
+1998-01-29;10859;64;Wimmers gute Semmelknödel;Grains/Cereals;30;33.25;FRANK
+1998-01-29;10860;51;Manjimup Dried Apples;Produce;3;53.0;FRANR
+1998-01-29;10860;76;Lakkalikööri;Beverages;20;18.0;FRANR
+1998-01-30;10861;17;Alice Mutton;Meat/Poultry;42;39.0;WHITC
+1998-01-30;10861;18;Carnarvon Tigers;Seafood;20;62.5;WHITC
+1998-01-30;10861;21;Sir Rodney's Scones;Confections;40;10.0;WHITC
+1998-01-30;10861;33;Geitost;Dairy Products;35;2.5;WHITC
+1998-01-30;10861;62;Tarte au sucre;Confections;3;49.3;WHITC
+1998-01-30;10862;11;Queso Cabrales;Dairy Products;25;21.0;LEHMS
+1998-01-30;10862;52;Filo Mix;Grains/Cereals;8;7.0;LEHMS
+1998-02-02;10863;1;Chai;Beverages;20;18.0;HILAA
+1998-02-02;10863;58;Escargots de Bourgogne;Seafood;12;13.25;HILAA
+1998-02-02;10864;35;Steeleye Stout;Beverages;4;18.0;AROUT
+1998-02-02;10864;67;Laughing Lumberjack Lager;Beverages;15;14.0;AROUT
+1998-02-02;10865;38;Côte de Blaye;Beverages;60;263.5;QUICK
+1998-02-02;10865;39;Chartreuse verte;Beverages;80;18.0;QUICK
+1998-02-03;10866;2;Chang;Beverages;21;19.0;BERGS
+1998-02-03;10866;24;Guaraná Fantástica;Beverages;6;4.5;BERGS
+1998-02-03;10866;30;Nord-Ost Matjeshering;Seafood;40;25.89;BERGS
+1998-02-03;10867;53;Perth Pasties;Meat/Poultry;3;32.8;LONEP
+1998-02-04;10868;26;Gumbär Gummibärchen;Confections;20;31.23;QUEEN
+1998-02-04;10868;35;Steeleye Stout;Beverages;30;18.0;QUEEN
+1998-02-04;10868;49;Maxilaku;Confections;42;20.0;QUEEN
+1998-02-04;10869;1;Chai;Beverages;40;18.0;SEVES
+1998-02-04;10869;11;Queso Cabrales;Dairy Products;10;21.0;SEVES
+1998-02-04;10869;23;Tunnbröd;Grains/Cereals;50;9.0;SEVES
+1998-02-04;10869;68;Scottish Longbreads;Confections;20;12.5;SEVES
+1998-02-04;10870;35;Steeleye Stout;Beverages;3;18.0;WOLZA
+1998-02-04;10870;51;Manjimup Dried Apples;Produce;2;53.0;WOLZA
+1998-02-05;10871;6;Grandma's Boysenberry Spread;Condiments;50;25.0;BONAP
+1998-02-05;10871;16;Pavlova;Confections;12;17.45;BONAP
+1998-02-05;10871;17;Alice Mutton;Meat/Poultry;16;39.0;BONAP
+1998-02-05;10872;55;Pâté chinois;Meat/Poultry;10;24.0;GODOS
+1998-02-05;10872;62;Tarte au sucre;Confections;20;49.3;GODOS
+1998-02-05;10872;64;Wimmers gute Semmelknödel;Grains/Cereals;15;33.25;GODOS
+1998-02-05;10872;65;Louisiana Fiery Hot Pepper Sauce;Condiments;21;21.05;GODOS
+1998-02-06;10873;21;Sir Rodney's Scones;Confections;20;10.0;WILMK
+1998-02-06;10873;28;Rössle Sauerkraut;Produce;3;45.6;WILMK
+1998-02-06;10874;10;Ikura;Seafood;10;31.0;GODOS
+1998-02-06;10875;19;Teatime Chocolate Biscuits;Confections;25;9.2;BERGS
+1998-02-06;10875;47;Zaanse koeken;Confections;21;9.5;BERGS
+1998-02-06;10875;49;Maxilaku;Confections;15;20.0;BERGS
+1998-02-09;10876;46;Spegesild;Seafood;21;12.0;BONAP
+1998-02-09;10876;64;Wimmers gute Semmelknödel;Grains/Cereals;20;33.25;BONAP
+1998-02-09;10877;16;Pavlova;Confections;30;17.45;RICAR
+1998-02-09;10877;18;Carnarvon Tigers;Seafood;25;62.5;RICAR
+1998-02-10;10878;20;Sir Rodney's Marmalade;Confections;20;81.0;QUICK
+1998-02-10;10879;40;Boston Crab Meat;Seafood;12;18.4;WILMK
+1998-02-10;10879;65;Louisiana Fiery Hot Pepper Sauce;Condiments;10;21.05;WILMK
+1998-02-10;10879;76;Lakkalikööri;Beverages;10;18.0;WILMK
+1998-02-10;10880;23;Tunnbröd;Grains/Cereals;30;9.0;FOLKO
+1998-02-10;10880;61;Sirop d'érable;Condiments;30;28.5;FOLKO
+1998-02-10;10880;70;Outback Lager;Beverages;50;15.0;FOLKO
+1998-02-11;10881;73;Röd Kaviar;Seafood;10;15.0;CACTU
+1998-02-11;10882;42;Singaporean Hokkien Fried Mee;Grains/Cereals;25;14.0;SAVEA
+1998-02-11;10882;49;Maxilaku;Confections;20;20.0;SAVEA
+1998-02-11;10882;54;Tourtière;Meat/Poultry;32;7.45;SAVEA
+1998-02-12;10883;24;Guaraná Fantástica;Beverages;8;4.5;LONEP
+1998-02-12;10884;21;Sir Rodney's Scones;Confections;40;10.0;LETSS
+1998-02-12;10884;56;Gnocchi di nonna Alice;Grains/Cereals;21;38.0;LETSS
+1998-02-12;10884;65;Louisiana Fiery Hot Pepper Sauce;Condiments;12;21.05;LETSS
+1998-02-12;10885;2;Chang;Beverages;20;19.0;SUPRD
+1998-02-12;10885;24;Guaraná Fantástica;Beverages;12;4.5;SUPRD
+1998-02-12;10885;70;Outback Lager;Beverages;30;15.0;SUPRD
+1998-02-12;10885;77;Original Frankfurter grüne Soße;Condiments;25;13.0;SUPRD
+1998-02-13;10886;10;Ikura;Seafood;70;31.0;HANAR
+1998-02-13;10886;31;Gorgonzola Telino;Dairy Products;35;12.5;HANAR
+1998-02-13;10886;77;Original Frankfurter grüne Soße;Condiments;40;13.0;HANAR
+1998-02-13;10887;25;NuNuCa Nuß-Nougat-Creme;Confections;5;14.0;GALED
+1998-02-16;10888;2;Chang;Beverages;20;19.0;GODOS
+1998-02-16;10888;68;Scottish Longbreads;Confections;18;12.5;GODOS
+1998-02-16;10889;11;Queso Cabrales;Dairy Products;40;21.0;RATTC
+1998-02-16;10889;38;Côte de Blaye;Beverages;40;263.5;RATTC
+1998-02-16;10890;17;Alice Mutton;Meat/Poultry;15;39.0;DUMON
+1998-02-16;10890;34;Sasquatch Ale;Beverages;10;14.0;DUMON
+1998-02-16;10890;41;Jack's New England Clam Chowder;Seafood;14;9.65;DUMON
+1998-02-17;10891;30;Nord-Ost Matjeshering;Seafood;15;25.89;LEHMS
+1998-02-17;10892;59;Raclette Courdavault;Dairy Products;40;55.0;MAISD
+1998-02-18;10893;8;Northwoods Cranberry Sauce;Condiments;30;40.0;KOENE
+1998-02-18;10893;24;Guaraná Fantástica;Beverages;10;4.5;KOENE
+1998-02-18;10893;29;Thüringer Rostbratwurst;Meat/Poultry;24;123.79;KOENE
+1998-02-18;10893;30;Nord-Ost Matjeshering;Seafood;35;25.89;KOENE
+1998-02-18;10893;36;Inlagd Sill;Seafood;20;19.0;KOENE
+1998-02-18;10894;13;Konbu;Seafood;28;6.0;SAVEA
+1998-02-18;10894;69;Gudbrandsdalsost;Dairy Products;50;36.0;SAVEA
+1998-02-18;10894;75;Rhönbräu Klosterbier;Beverages;120;7.75;SAVEA
+1998-02-18;10895;24;Guaraná Fantástica;Beverages;110;4.5;ERNSH
+1998-02-18;10895;39;Chartreuse verte;Beverages;45;18.0;ERNSH
+1998-02-18;10895;40;Boston Crab Meat;Seafood;91;18.4;ERNSH
+1998-02-18;10895;60;Camembert Pierrot;Dairy Products;100;34.0;ERNSH
+1998-02-19;10896;45;Rogede sild;Seafood;15;9.5;MAISD
+1998-02-19;10896;56;Gnocchi di nonna Alice;Grains/Cereals;16;38.0;MAISD
+1998-02-19;10897;29;Thüringer Rostbratwurst;Meat/Poultry;80;123.79;HUNGO
+1998-02-19;10897;30;Nord-Ost Matjeshering;Seafood;36;25.89;HUNGO
+1998-02-20;10898;13;Konbu;Seafood;5;6.0;OCEAN
+1998-02-20;10899;39;Chartreuse verte;Beverages;8;18.0;LILAS
+1998-02-20;10900;70;Outback Lager;Beverages;3;15.0;WELLI
+1998-02-23;10901;41;Jack's New England Clam Chowder;Seafood;30;9.65;HILAA
+1998-02-23;10901;71;Flotemysost;Dairy Products;30;21.5;HILAA
+1998-02-23;10902;55;Pâté chinois;Meat/Poultry;30;24.0;FOLKO
+1998-02-23;10902;62;Tarte au sucre;Confections;6;49.3;FOLKO
+1998-02-24;10903;13;Konbu;Seafood;40;6.0;HANAR
+1998-02-24;10903;65;Louisiana Fiery Hot Pepper Sauce;Condiments;21;21.05;HANAR
+1998-02-24;10903;68;Scottish Longbreads;Confections;20;12.5;HANAR
+1998-02-24;10904;58;Escargots de Bourgogne;Seafood;15;13.25;WHITC
+1998-02-24;10904;62;Tarte au sucre;Confections;35;49.3;WHITC
+1998-02-24;10905;1;Chai;Beverages;20;18.0;WELLI
+1998-02-25;10906;61;Sirop d'érable;Condiments;15;28.5;WOLZA
+1998-02-25;10907;75;Rhönbräu Klosterbier;Beverages;14;7.75;SPECD
+1998-02-26;10908;7;Uncle Bob's Organic Dried Pears;Produce;20;30.0;REGGC
+1998-02-26;10908;52;Filo Mix;Grains/Cereals;14;7.0;REGGC
+1998-02-26;10909;7;Uncle Bob's Organic Dried Pears;Produce;12;30.0;SANTG
+1998-02-26;10909;16;Pavlova;Confections;15;17.45;SANTG
+1998-02-26;10909;41;Jack's New England Clam Chowder;Seafood;5;9.65;SANTG
+1998-02-26;10910;19;Teatime Chocolate Biscuits;Confections;12;9.2;WILMK
+1998-02-26;10910;49;Maxilaku;Confections;10;20.0;WILMK
+1998-02-26;10910;61;Sirop d'érable;Condiments;5;28.5;WILMK
+1998-02-26;10911;1;Chai;Beverages;10;18.0;GODOS
+1998-02-26;10911;17;Alice Mutton;Meat/Poultry;12;39.0;GODOS
+1998-02-26;10911;67;Laughing Lumberjack Lager;Beverages;15;14.0;GODOS
+1998-02-26;10912;11;Queso Cabrales;Dairy Products;40;21.0;HUNGO
+1998-02-26;10912;29;Thüringer Rostbratwurst;Meat/Poultry;60;123.79;HUNGO
+1998-02-26;10913;4;Chef Anton's Cajun Seasoning;Condiments;30;22.0;QUEEN
+1998-02-26;10913;33;Geitost;Dairy Products;40;2.5;QUEEN
+1998-02-26;10913;58;Escargots de Bourgogne;Seafood;15;13.25;QUEEN
+1998-02-27;10914;71;Flotemysost;Dairy Products;25;21.5;QUEEN
+1998-02-27;10915;17;Alice Mutton;Meat/Poultry;10;39.0;TORTU
+1998-02-27;10915;33;Geitost;Dairy Products;30;2.5;TORTU
+1998-02-27;10915;54;Tourtière;Meat/Poultry;10;7.45;TORTU
+1998-02-27;10916;16;Pavlova;Confections;6;17.45;RANCH
+1998-02-27;10916;32;Mascarpone Fabioli;Dairy Products;6;32.0;RANCH
+1998-02-27;10916;57;Ravioli Angelo;Grains/Cereals;20;19.5;RANCH
+1998-03-02;10917;30;Nord-Ost Matjeshering;Seafood;1;25.89;ROMEY
+1998-03-02;10917;60;Camembert Pierrot;Dairy Products;10;34.0;ROMEY
+1998-03-02;10918;1;Chai;Beverages;60;18.0;BOTTM
+1998-03-02;10918;60;Camembert Pierrot;Dairy Products;25;34.0;BOTTM
+1998-03-02;10919;16;Pavlova;Confections;24;17.45;LINOD
+1998-03-02;10919;25;NuNuCa Nuß-Nougat-Creme;Confections;24;14.0;LINOD
+1998-03-02;10919;40;Boston Crab Meat;Seafood;20;18.4;LINOD
+1998-03-03;10920;50;Valkoinen suklaa;Confections;24;16.25;AROUT
+1998-03-03;10921;35;Steeleye Stout;Beverages;10;18.0;VAFFE
+1998-03-03;10921;63;Vegie-spread;Condiments;40;43.9;VAFFE
+1998-03-03;10922;17;Alice Mutton;Meat/Poultry;15;39.0;HANAR
+1998-03-03;10922;24;Guaraná Fantástica;Beverages;35;4.5;HANAR
+1998-03-03;10923;42;Singaporean Hokkien Fried Mee;Grains/Cereals;10;14.0;LAMAI
+1998-03-03;10923;43;Ipoh Coffee;Beverages;10;46.0;LAMAI
+1998-03-03;10923;67;Laughing Lumberjack Lager;Beverages;24;14.0;LAMAI
+1998-03-04;10924;10;Ikura;Seafood;20;31.0;BERGS
+1998-03-04;10924;28;Rössle Sauerkraut;Produce;30;45.6;BERGS
+1998-03-04;10924;75;Rhönbräu Klosterbier;Beverages;6;7.75;BERGS
+1998-03-04;10925;36;Inlagd Sill;Seafood;25;19.0;HANAR
+1998-03-04;10925;52;Filo Mix;Grains/Cereals;12;7.0;HANAR
+1998-03-04;10926;11;Queso Cabrales;Dairy Products;2;21.0;ANATR
+1998-03-04;10926;13;Konbu;Seafood;10;6.0;ANATR
+1998-03-04;10926;19;Teatime Chocolate Biscuits;Confections;7;9.2;ANATR
+1998-03-04;10926;72;Mozzarella di Giovanni;Dairy Products;10;34.8;ANATR
+1998-03-05;10927;20;Sir Rodney's Marmalade;Confections;5;81.0;LACOR
+1998-03-05;10927;52;Filo Mix;Grains/Cereals;5;7.0;LACOR
+1998-03-05;10927;76;Lakkalikööri;Beverages;20;18.0;LACOR
+1998-03-05;10928;47;Zaanse koeken;Confections;5;9.5;GALED
+1998-03-05;10928;76;Lakkalikööri;Beverages;5;18.0;GALED
+1998-03-05;10929;21;Sir Rodney's Scones;Confections;60;10.0;FRANK
+1998-03-05;10929;75;Rhönbräu Klosterbier;Beverages;49;7.75;FRANK
+1998-03-05;10929;77;Original Frankfurter grüne Soße;Condiments;15;13.0;FRANK
+1998-03-06;10930;21;Sir Rodney's Scones;Confections;36;10.0;SUPRD
+1998-03-06;10930;27;Schoggi Schokolade;Confections;25;43.9;SUPRD
+1998-03-06;10930;55;Pâté chinois;Meat/Poultry;25;24.0;SUPRD
+1998-03-06;10930;58;Escargots de Bourgogne;Seafood;30;13.25;SUPRD
+1998-03-06;10931;13;Konbu;Seafood;42;6.0;RICSU
+1998-03-06;10931;57;Ravioli Angelo;Grains/Cereals;30;19.5;RICSU
+1998-03-06;10932;16;Pavlova;Confections;30;17.45;BONAP
+1998-03-06;10932;62;Tarte au sucre;Confections;14;49.3;BONAP
+1998-03-06;10932;72;Mozzarella di Giovanni;Dairy Products;16;34.8;BONAP
+1998-03-06;10932;75;Rhönbräu Klosterbier;Beverages;20;7.75;BONAP
+1998-03-06;10933;53;Perth Pasties;Meat/Poultry;2;32.8;ISLAT
+1998-03-06;10933;61;Sirop d'érable;Condiments;30;28.5;ISLAT
+1998-03-09;10934;6;Grandma's Boysenberry Spread;Condiments;20;25.0;LEHMS
+1998-03-09;10935;1;Chai;Beverages;21;18.0;WELLI
+1998-03-09;10935;18;Carnarvon Tigers;Seafood;4;62.5;WELLI
+1998-03-09;10935;23;Tunnbröd;Grains/Cereals;8;9.0;WELLI
+1998-03-09;10936;36;Inlagd Sill;Seafood;30;19.0;GREAL
+1998-03-10;10937;28;Rössle Sauerkraut;Produce;8;45.6;CACTU
+1998-03-10;10937;34;Sasquatch Ale;Beverages;20;14.0;CACTU
+1998-03-10;10938;13;Konbu;Seafood;20;6.0;QUICK
+1998-03-10;10938;43;Ipoh Coffee;Beverages;24;46.0;QUICK
+1998-03-10;10938;60;Camembert Pierrot;Dairy Products;49;34.0;QUICK
+1998-03-10;10938;71;Flotemysost;Dairy Products;35;21.5;QUICK
+1998-03-10;10939;2;Chang;Beverages;10;19.0;MAGAA
+1998-03-10;10939;67;Laughing Lumberjack Lager;Beverages;40;14.0;MAGAA
+1998-03-11;10940;7;Uncle Bob's Organic Dried Pears;Produce;8;30.0;BONAP
+1998-03-11;10940;13;Konbu;Seafood;20;6.0;BONAP
+1998-03-11;10941;31;Gorgonzola Telino;Dairy Products;44;12.5;SAVEA
+1998-03-11;10941;62;Tarte au sucre;Confections;30;49.3;SAVEA
+1998-03-11;10941;68;Scottish Longbreads;Confections;80;12.5;SAVEA
+1998-03-11;10941;72;Mozzarella di Giovanni;Dairy Products;50;34.8;SAVEA
+1998-03-11;10942;49;Maxilaku;Confections;28;20.0;REGGC
+1998-03-11;10943;13;Konbu;Seafood;15;6.0;BSBEV
+1998-03-11;10943;22;Gustaf's Knäckebröd;Grains/Cereals;21;21.0;BSBEV
+1998-03-11;10943;46;Spegesild;Seafood;15;12.0;BSBEV
+1998-03-12;10944;11;Queso Cabrales;Dairy Products;5;21.0;BOTTM
+1998-03-12;10944;44;Gula Malacca;Condiments;18;19.45;BOTTM
+1998-03-12;10944;56;Gnocchi di nonna Alice;Grains/Cereals;18;38.0;BOTTM
+1998-03-12;10945;13;Konbu;Seafood;20;6.0;MORGK
+1998-03-12;10945;31;Gorgonzola Telino;Dairy Products;10;12.5;MORGK
+1998-03-12;10946;10;Ikura;Seafood;25;31.0;VAFFE
+1998-03-12;10946;24;Guaraná Fantástica;Beverages;25;4.5;VAFFE
+1998-03-12;10946;77;Original Frankfurter grüne Soße;Condiments;40;13.0;VAFFE
+1998-03-13;10947;59;Raclette Courdavault;Dairy Products;4;55.0;BSBEV
+1998-03-13;10948;50;Valkoinen suklaa;Confections;9;16.25;GODOS
+1998-03-13;10948;51;Manjimup Dried Apples;Produce;40;53.0;GODOS
+1998-03-13;10948;55;Pâté chinois;Meat/Poultry;4;24.0;GODOS
+1998-03-13;10949;6;Grandma's Boysenberry Spread;Condiments;12;25.0;BOTTM
+1998-03-13;10949;10;Ikura;Seafood;30;31.0;BOTTM
+1998-03-13;10949;17;Alice Mutton;Meat/Poultry;6;39.0;BOTTM
+1998-03-13;10949;62;Tarte au sucre;Confections;60;49.3;BOTTM
+1998-03-16;10950;4;Chef Anton's Cajun Seasoning;Condiments;5;22.0;MAGAA
+1998-03-16;10951;33;Geitost;Dairy Products;15;2.5;RICSU
+1998-03-16;10951;41;Jack's New England Clam Chowder;Seafood;6;9.65;RICSU
+1998-03-16;10951;75;Rhönbräu Klosterbier;Beverages;50;7.75;RICSU
+1998-03-16;10952;6;Grandma's Boysenberry Spread;Condiments;16;25.0;ALFKI
+1998-03-16;10952;28;Rössle Sauerkraut;Produce;2;45.6;ALFKI
+1998-03-16;10953;20;Sir Rodney's Marmalade;Confections;50;81.0;AROUT
+1998-03-16;10953;31;Gorgonzola Telino;Dairy Products;50;12.5;AROUT
+1998-03-17;10954;16;Pavlova;Confections;28;17.45;LINOD
+1998-03-17;10954;31;Gorgonzola Telino;Dairy Products;25;12.5;LINOD
+1998-03-17;10954;45;Rogede sild;Seafood;30;9.5;LINOD
+1998-03-17;10954;60;Camembert Pierrot;Dairy Products;24;34.0;LINOD
+1998-03-17;10955;75;Rhönbräu Klosterbier;Beverages;12;7.75;FOLKO
+1998-03-17;10956;21;Sir Rodney's Scones;Confections;12;10.0;BLAUS
+1998-03-17;10956;47;Zaanse koeken;Confections;14;9.5;BLAUS
+1998-03-17;10956;51;Manjimup Dried Apples;Produce;8;53.0;BLAUS
+1998-03-18;10957;30;Nord-Ost Matjeshering;Seafood;30;25.89;HILAA
+1998-03-18;10957;35;Steeleye Stout;Beverages;40;18.0;HILAA
+1998-03-18;10957;64;Wimmers gute Semmelknödel;Grains/Cereals;8;33.25;HILAA
+1998-03-18;10958;5;Chef Anton's Gumbo Mix;Condiments;20;21.35;OCEAN
+1998-03-18;10958;7;Uncle Bob's Organic Dried Pears;Produce;6;30.0;OCEAN
+1998-03-18;10958;72;Mozzarella di Giovanni;Dairy Products;5;34.8;OCEAN
+1998-03-18;10959;75;Rhönbräu Klosterbier;Beverages;20;7.75;GOURL
+1998-03-19;10960;24;Guaraná Fantástica;Beverages;10;4.5;HILAA
+1998-03-19;10960;41;Jack's New England Clam Chowder;Seafood;24;9.65;HILAA
+1998-03-19;10961;52;Filo Mix;Grains/Cereals;6;7.0;QUEEN
+1998-03-19;10961;76;Lakkalikööri;Beverages;60;18.0;QUEEN
+1998-03-19;10962;7;Uncle Bob's Organic Dried Pears;Produce;45;30.0;QUICK
+1998-03-19;10962;13;Konbu;Seafood;77;6.0;QUICK
+1998-03-19;10962;53;Perth Pasties;Meat/Poultry;20;32.8;QUICK
+1998-03-19;10962;69;Gudbrandsdalsost;Dairy Products;9;36.0;QUICK
+1998-03-19;10962;76;Lakkalikööri;Beverages;44;18.0;QUICK
+1998-03-19;10963;60;Camembert Pierrot;Dairy Products;2;34.0;FURIB
+1998-03-20;10964;18;Carnarvon Tigers;Seafood;6;62.5;SPECD
+1998-03-20;10964;38;Côte de Blaye;Beverages;5;263.5;SPECD
+1998-03-20;10964;69;Gudbrandsdalsost;Dairy Products;10;36.0;SPECD
+1998-03-20;10965;51;Manjimup Dried Apples;Produce;16;53.0;OLDWO
+1998-03-20;10966;37;Gravad lax;Seafood;8;26.0;CHOPS
+1998-03-20;10966;56;Gnocchi di nonna Alice;Grains/Cereals;12;38.0;CHOPS
+1998-03-20;10966;62;Tarte au sucre;Confections;12;49.3;CHOPS
+1998-03-23;10967;19;Teatime Chocolate Biscuits;Confections;12;9.2;TOMSP
+1998-03-23;10967;49;Maxilaku;Confections;40;20.0;TOMSP
+1998-03-23;10968;12;Queso Manchego La Pastora;Dairy Products;30;38.0;ERNSH
+1998-03-23;10968;24;Guaraná Fantástica;Beverages;30;4.5;ERNSH
+1998-03-23;10968;64;Wimmers gute Semmelknödel;Grains/Cereals;4;33.25;ERNSH
+1998-03-23;10969;46;Spegesild;Seafood;9;12.0;COMMI
+1998-03-24;10970;52;Filo Mix;Grains/Cereals;40;7.0;BOLID
+1998-03-24;10971;29;Thüringer Rostbratwurst;Meat/Poultry;14;123.79;FRANR
+1998-03-24;10972;17;Alice Mutton;Meat/Poultry;6;39.0;LACOR
+1998-03-24;10972;33;Geitost;Dairy Products;7;2.5;LACOR
+1998-03-24;10973;26;Gumbär Gummibärchen;Confections;5;31.23;LACOR
+1998-03-24;10973;41;Jack's New England Clam Chowder;Seafood;6;9.65;LACOR
+1998-03-24;10973;75;Rhönbräu Klosterbier;Beverages;10;7.75;LACOR
+1998-03-25;10974;63;Vegie-spread;Condiments;10;43.9;SPLIR
+1998-03-25;10975;8;Northwoods Cranberry Sauce;Condiments;16;40.0;BOTTM
+1998-03-25;10975;75;Rhönbräu Klosterbier;Beverages;10;7.75;BOTTM
+1998-03-25;10976;28;Rössle Sauerkraut;Produce;20;45.6;HILAA
+1998-03-26;10977;39;Chartreuse verte;Beverages;30;18.0;FOLKO
+1998-03-26;10977;47;Zaanse koeken;Confections;30;9.5;FOLKO
+1998-03-26;10977;51;Manjimup Dried Apples;Produce;10;53.0;FOLKO
+1998-03-26;10977;63;Vegie-spread;Condiments;20;43.9;FOLKO
+1998-03-26;10978;8;Northwoods Cranberry Sauce;Condiments;20;40.0;MAISD
+1998-03-26;10978;21;Sir Rodney's Scones;Confections;40;10.0;MAISD
+1998-03-26;10978;40;Boston Crab Meat;Seafood;10;18.4;MAISD
+1998-03-26;10978;44;Gula Malacca;Condiments;6;19.45;MAISD
+1998-03-26;10979;7;Uncle Bob's Organic Dried Pears;Produce;18;30.0;ERNSH
+1998-03-26;10979;12;Queso Manchego La Pastora;Dairy Products;20;38.0;ERNSH
+1998-03-26;10979;24;Guaraná Fantástica;Beverages;80;4.5;ERNSH
+1998-03-26;10979;27;Schoggi Schokolade;Confections;30;43.9;ERNSH
+1998-03-26;10979;31;Gorgonzola Telino;Dairy Products;24;12.5;ERNSH
+1998-03-26;10979;63;Vegie-spread;Condiments;35;43.9;ERNSH
+1998-03-27;10980;75;Rhönbräu Klosterbier;Beverages;40;7.75;FOLKO
+1998-03-27;10981;38;Côte de Blaye;Beverages;60;263.5;HANAR
+1998-03-27;10982;7;Uncle Bob's Organic Dried Pears;Produce;20;30.0;BOTTM
+1998-03-27;10982;43;Ipoh Coffee;Beverages;9;46.0;BOTTM
+1998-03-27;10983;13;Konbu;Seafood;84;6.0;SAVEA
+1998-03-27;10983;57;Ravioli Angelo;Grains/Cereals;15;19.5;SAVEA
+1998-03-30;10984;16;Pavlova;Confections;55;17.45;SAVEA
+1998-03-30;10984;24;Guaraná Fantástica;Beverages;20;4.5;SAVEA
+1998-03-30;10984;36;Inlagd Sill;Seafood;40;19.0;SAVEA
+1998-03-30;10985;16;Pavlova;Confections;36;17.45;HUNGO
+1998-03-30;10985;18;Carnarvon Tigers;Seafood;8;62.5;HUNGO
+1998-03-30;10985;32;Mascarpone Fabioli;Dairy Products;35;32.0;HUNGO
+1998-03-30;10986;11;Queso Cabrales;Dairy Products;30;21.0;OCEAN
+1998-03-30;10986;20;Sir Rodney's Marmalade;Confections;15;81.0;OCEAN
+1998-03-30;10986;76;Lakkalikööri;Beverages;10;18.0;OCEAN
+1998-03-30;10986;77;Original Frankfurter grüne Soße;Condiments;15;13.0;OCEAN
+1998-03-31;10987;7;Uncle Bob's Organic Dried Pears;Produce;60;30.0;EASTC
+1998-03-31;10987;43;Ipoh Coffee;Beverages;6;46.0;EASTC
+1998-03-31;10987;72;Mozzarella di Giovanni;Dairy Products;20;34.8;EASTC
+1998-03-31;10988;7;Uncle Bob's Organic Dried Pears;Produce;60;30.0;RATTC
+1998-03-31;10988;62;Tarte au sucre;Confections;40;49.3;RATTC
+1998-03-31;10989;6;Grandma's Boysenberry Spread;Condiments;40;25.0;QUEDE
+1998-03-31;10989;11;Queso Cabrales;Dairy Products;15;21.0;QUEDE
+1998-03-31;10989;41;Jack's New England Clam Chowder;Seafood;4;9.65;QUEDE
+1998-04-01;10990;21;Sir Rodney's Scones;Confections;65;10.0;ERNSH
+1998-04-01;10990;34;Sasquatch Ale;Beverages;60;14.0;ERNSH
+1998-04-01;10990;55;Pâté chinois;Meat/Poultry;65;24.0;ERNSH
+1998-04-01;10990;61;Sirop d'érable;Condiments;66;28.5;ERNSH
+1998-04-01;10991;2;Chang;Beverages;50;19.0;QUICK
+1998-04-01;10991;70;Outback Lager;Beverages;20;15.0;QUICK
+1998-04-01;10991;76;Lakkalikööri;Beverages;90;18.0;QUICK
+1998-04-01;10992;72;Mozzarella di Giovanni;Dairy Products;2;34.8;THEBI
+1998-04-01;10993;29;Thüringer Rostbratwurst;Meat/Poultry;50;123.79;FOLKO
+1998-04-01;10993;41;Jack's New England Clam Chowder;Seafood;35;9.65;FOLKO
+1998-04-02;10994;59;Raclette Courdavault;Dairy Products;18;55.0;VAFFE
+1998-04-02;10995;51;Manjimup Dried Apples;Produce;20;53.0;PERIC
+1998-04-02;10995;60;Camembert Pierrot;Dairy Products;4;34.0;PERIC
+1998-04-02;10996;42;Singaporean Hokkien Fried Mee;Grains/Cereals;40;14.0;QUICK
+1998-04-03;10997;32;Mascarpone Fabioli;Dairy Products;50;32.0;LILAS
+1998-04-03;10997;46;Spegesild;Seafood;20;12.0;LILAS
+1998-04-03;10997;52;Filo Mix;Grains/Cereals;20;7.0;LILAS
+1998-04-03;10998;24;Guaraná Fantástica;Beverages;12;4.5;WOLZA
+1998-04-03;10998;61;Sirop d'érable;Condiments;7;28.5;WOLZA
+1998-04-03;10998;74;Longlife Tofu;Produce;20;10.0;WOLZA
+1998-04-03;10998;75;Rhönbräu Klosterbier;Beverages;30;7.75;WOLZA
+1998-04-03;10999;41;Jack's New England Clam Chowder;Seafood;20;9.65;OTTIK
+1998-04-03;10999;51;Manjimup Dried Apples;Produce;15;53.0;OTTIK
+1998-04-03;10999;77;Original Frankfurter grüne Soße;Condiments;21;13.0;OTTIK
+1998-04-06;11000;4;Chef Anton's Cajun Seasoning;Condiments;25;22.0;RATTC
+1998-04-06;11000;24;Guaraná Fantástica;Beverages;30;4.5;RATTC
+1998-04-06;11000;77;Original Frankfurter grüne Soße;Condiments;30;13.0;RATTC
+1998-04-06;11001;7;Uncle Bob's Organic Dried Pears;Produce;60;30.0;FOLKO
+1998-04-06;11001;22;Gustaf's Knäckebröd;Grains/Cereals;25;21.0;FOLKO
+1998-04-06;11001;46;Spegesild;Seafood;25;12.0;FOLKO
+1998-04-06;11001;55;Pâté chinois;Meat/Poultry;6;24.0;FOLKO
+1998-04-06;11002;13;Konbu;Seafood;56;6.0;SAVEA
+1998-04-06;11002;35;Steeleye Stout;Beverages;15;18.0;SAVEA
+1998-04-06;11002;42;Singaporean Hokkien Fried Mee;Grains/Cereals;24;14.0;SAVEA
+1998-04-06;11002;55;Pâté chinois;Meat/Poultry;40;24.0;SAVEA
+1998-04-06;11003;1;Chai;Beverages;4;18.0;THECR
+1998-04-06;11003;40;Boston Crab Meat;Seafood;10;18.4;THECR
+1998-04-06;11003;52;Filo Mix;Grains/Cereals;10;7.0;THECR
+1998-04-07;11004;26;Gumbär Gummibärchen;Confections;6;31.23;MAISD
+1998-04-07;11004;76;Lakkalikööri;Beverages;6;18.0;MAISD
+1998-04-07;11005;1;Chai;Beverages;2;18.0;WILMK
+1998-04-07;11005;59;Raclette Courdavault;Dairy Products;10;55.0;WILMK
+1998-04-07;11006;1;Chai;Beverages;8;18.0;GREAL
+1998-04-07;11006;29;Thüringer Rostbratwurst;Meat/Poultry;2;123.79;GREAL
+1998-04-08;11007;8;Northwoods Cranberry Sauce;Condiments;30;40.0;PRINI
+1998-04-08;11007;29;Thüringer Rostbratwurst;Meat/Poultry;10;123.79;PRINI
+1998-04-08;11007;42;Singaporean Hokkien Fried Mee;Grains/Cereals;14;14.0;PRINI
+1998-04-08;11008;28;Rössle Sauerkraut;Produce;70;45.6;ERNSH
+1998-04-08;11008;34;Sasquatch Ale;Beverages;90;14.0;ERNSH
+1998-04-08;11008;71;Flotemysost;Dairy Products;21;21.5;ERNSH
+1998-04-08;11009;24;Guaraná Fantástica;Beverages;12;4.5;GODOS
+1998-04-08;11009;36;Inlagd Sill;Seafood;18;19.0;GODOS
+1998-04-08;11009;60;Camembert Pierrot;Dairy Products;9;34.0;GODOS
+1998-04-09;11010;7;Uncle Bob's Organic Dried Pears;Produce;20;30.0;REGGC
+1998-04-09;11010;24;Guaraná Fantástica;Beverages;10;4.5;REGGC
+1998-04-09;11011;58;Escargots de Bourgogne;Seafood;40;13.25;ALFKI
+1998-04-09;11011;71;Flotemysost;Dairy Products;20;21.5;ALFKI
+1998-04-09;11012;19;Teatime Chocolate Biscuits;Confections;50;9.2;FRANK
+1998-04-09;11012;60;Camembert Pierrot;Dairy Products;36;34.0;FRANK
+1998-04-09;11012;71;Flotemysost;Dairy Products;60;21.5;FRANK
+1998-04-09;11013;23;Tunnbröd;Grains/Cereals;10;9.0;ROMEY
+1998-04-09;11013;42;Singaporean Hokkien Fried Mee;Grains/Cereals;4;14.0;ROMEY
+1998-04-09;11013;45;Rogede sild;Seafood;20;9.5;ROMEY
+1998-04-09;11013;68;Scottish Longbreads;Confections;2;12.5;ROMEY
+1998-04-10;11014;41;Jack's New England Clam Chowder;Seafood;28;9.65;LINOD
+1998-04-10;11015;30;Nord-Ost Matjeshering;Seafood;15;25.89;SANTG
+1998-04-10;11015;77;Original Frankfurter grüne Soße;Condiments;18;13.0;SANTG
+1998-04-10;11016;31;Gorgonzola Telino;Dairy Products;15;12.5;AROUT
+1998-04-10;11016;36;Inlagd Sill;Seafood;16;19.0;AROUT
+1998-04-13;11017;3;Aniseed Syrup;Condiments;25;10.0;ERNSH
+1998-04-13;11017;59;Raclette Courdavault;Dairy Products;110;55.0;ERNSH
+1998-04-13;11017;70;Outback Lager;Beverages;30;15.0;ERNSH
+1998-04-13;11018;12;Queso Manchego La Pastora;Dairy Products;20;38.0;LONEP
+1998-04-13;11018;18;Carnarvon Tigers;Seafood;10;62.5;LONEP
+1998-04-13;11018;56;Gnocchi di nonna Alice;Grains/Cereals;5;38.0;LONEP
+1998-04-13;11019;46;Spegesild;Seafood;3;12.0;RANCH
+1998-04-13;11019;49;Maxilaku;Confections;2;20.0;RANCH
+1998-04-14;11020;10;Ikura;Seafood;24;31.0;OTTIK
+1998-04-14;11021;2;Chang;Beverages;11;19.0;QUICK
+1998-04-14;11021;20;Sir Rodney's Marmalade;Confections;15;81.0;QUICK
+1998-04-14;11021;26;Gumbär Gummibärchen;Confections;63;31.23;QUICK
+1998-04-14;11021;51;Manjimup Dried Apples;Produce;44;53.0;QUICK
+1998-04-14;11021;72;Mozzarella di Giovanni;Dairy Products;35;34.8;QUICK
+1998-04-14;11022;19;Teatime Chocolate Biscuits;Confections;35;9.2;HANAR
+1998-04-14;11022;69;Gudbrandsdalsost;Dairy Products;30;36.0;HANAR
+1998-04-14;11023;7;Uncle Bob's Organic Dried Pears;Produce;4;30.0;BSBEV
+1998-04-14;11023;43;Ipoh Coffee;Beverages;30;46.0;BSBEV
+1998-04-15;11024;26;Gumbär Gummibärchen;Confections;12;31.23;EASTC
+1998-04-15;11024;33;Geitost;Dairy Products;30;2.5;EASTC
+1998-04-15;11024;65;Louisiana Fiery Hot Pepper Sauce;Condiments;21;21.05;EASTC
+1998-04-15;11024;71;Flotemysost;Dairy Products;50;21.5;EASTC
+1998-04-15;11025;1;Chai;Beverages;10;18.0;WARTH
+1998-04-15;11025;13;Konbu;Seafood;20;6.0;WARTH
+1998-04-15;11026;18;Carnarvon Tigers;Seafood;8;62.5;FRANS
+1998-04-15;11026;51;Manjimup Dried Apples;Produce;10;53.0;FRANS
+1998-04-16;11027;24;Guaraná Fantástica;Beverages;30;4.5;BOTTM
+1998-04-16;11027;62;Tarte au sucre;Confections;21;49.3;BOTTM
+1998-04-16;11028;55;Pâté chinois;Meat/Poultry;35;24.0;KOENE
+1998-04-16;11028;59;Raclette Courdavault;Dairy Products;24;55.0;KOENE
+1998-04-16;11029;56;Gnocchi di nonna Alice;Grains/Cereals;20;38.0;CHOPS
+1998-04-16;11029;63;Vegie-spread;Condiments;12;43.9;CHOPS
+1998-04-17;11030;2;Chang;Beverages;100;19.0;SAVEA
+1998-04-17;11030;5;Chef Anton's Gumbo Mix;Condiments;70;21.35;SAVEA
+1998-04-17;11030;29;Thüringer Rostbratwurst;Meat/Poultry;60;123.79;SAVEA
+1998-04-17;11030;59;Raclette Courdavault;Dairy Products;100;55.0;SAVEA
+1998-04-17;11031;1;Chai;Beverages;45;18.0;SAVEA
+1998-04-17;11031;13;Konbu;Seafood;80;6.0;SAVEA
+1998-04-17;11031;24;Guaraná Fantástica;Beverages;21;4.5;SAVEA
+1998-04-17;11031;64;Wimmers gute Semmelknödel;Grains/Cereals;20;33.25;SAVEA
+1998-04-17;11031;71;Flotemysost;Dairy Products;16;21.5;SAVEA
+1998-04-17;11032;36;Inlagd Sill;Seafood;35;19.0;WHITC
+1998-04-17;11032;38;Côte de Blaye;Beverages;25;263.5;WHITC
+1998-04-17;11032;59;Raclette Courdavault;Dairy Products;30;55.0;WHITC
+1998-04-17;11033;53;Perth Pasties;Meat/Poultry;70;32.8;RICSU
+1998-04-17;11033;69;Gudbrandsdalsost;Dairy Products;36;36.0;RICSU
+1998-04-20;11034;21;Sir Rodney's Scones;Confections;15;10.0;OLDWO
+1998-04-20;11034;44;Gula Malacca;Condiments;12;19.45;OLDWO
+1998-04-20;11034;61;Sirop d'érable;Condiments;6;28.5;OLDWO
+1998-04-20;11035;1;Chai;Beverages;10;18.0;SUPRD
+1998-04-20;11035;35;Steeleye Stout;Beverages;60;18.0;SUPRD
+1998-04-20;11035;42;Singaporean Hokkien Fried Mee;Grains/Cereals;30;14.0;SUPRD
+1998-04-20;11035;54;Tourtière;Meat/Poultry;10;7.45;SUPRD
+1998-04-20;11036;13;Konbu;Seafood;7;6.0;DRACD
+1998-04-20;11036;59;Raclette Courdavault;Dairy Products;30;55.0;DRACD
+1998-04-21;11037;70;Outback Lager;Beverages;4;15.0;GODOS
+1998-04-21;11038;40;Boston Crab Meat;Seafood;5;18.4;SUPRD
+1998-04-21;11038;52;Filo Mix;Grains/Cereals;2;7.0;SUPRD
+1998-04-21;11038;71;Flotemysost;Dairy Products;30;21.5;SUPRD
+1998-04-21;11039;28;Rössle Sauerkraut;Produce;20;45.6;LINOD
+1998-04-21;11039;35;Steeleye Stout;Beverages;24;18.0;LINOD
+1998-04-21;11039;49;Maxilaku;Confections;60;20.0;LINOD
+1998-04-21;11039;57;Ravioli Angelo;Grains/Cereals;28;19.5;LINOD
+1998-04-22;11040;21;Sir Rodney's Scones;Confections;20;10.0;GREAL
+1998-04-22;11041;2;Chang;Beverages;30;19.0;CHOPS
+1998-04-22;11041;63;Vegie-spread;Condiments;30;43.9;CHOPS
+1998-04-22;11042;44;Gula Malacca;Condiments;15;19.45;COMMI
+1998-04-22;11042;61;Sirop d'érable;Condiments;4;28.5;COMMI
+1998-04-22;11043;11;Queso Cabrales;Dairy Products;10;21.0;SPECD
+1998-04-23;11044;62;Tarte au sucre;Confections;12;49.3;WOLZA
+1998-04-23;11045;33;Geitost;Dairy Products;15;2.5;BOTTM
+1998-04-23;11045;51;Manjimup Dried Apples;Produce;24;53.0;BOTTM
+1998-04-23;11046;12;Queso Manchego La Pastora;Dairy Products;20;38.0;WANDK
+1998-04-23;11046;32;Mascarpone Fabioli;Dairy Products;15;32.0;WANDK
+1998-04-23;11046;35;Steeleye Stout;Beverages;18;18.0;WANDK
+1998-04-24;11047;1;Chai;Beverages;25;18.0;EASTC
+1998-04-24;11047;5;Chef Anton's Gumbo Mix;Condiments;30;21.35;EASTC
+1998-04-24;11048;68;Scottish Longbreads;Confections;42;12.5;BOTTM
+1998-04-24;11049;2;Chang;Beverages;10;19.0;GOURL
+1998-04-24;11049;12;Queso Manchego La Pastora;Dairy Products;4;38.0;GOURL
+1998-04-27;11050;76;Lakkalikööri;Beverages;50;18.0;FOLKO
+1998-04-27;11051;24;Guaraná Fantástica;Beverages;10;4.5;LAMAI
+1998-04-27;11052;43;Ipoh Coffee;Beverages;30;46.0;HANAR
+1998-04-27;11052;61;Sirop d'érable;Condiments;10;28.5;HANAR
+1998-04-27;11053;18;Carnarvon Tigers;Seafood;35;62.5;PICCO
+1998-04-27;11053;32;Mascarpone Fabioli;Dairy Products;20;32.0;PICCO
+1998-04-27;11053;64;Wimmers gute Semmelknödel;Grains/Cereals;25;33.25;PICCO
+1998-04-28;11054;33;Geitost;Dairy Products;10;2.5;CACTU
+1998-04-28;11054;67;Laughing Lumberjack Lager;Beverages;20;14.0;CACTU
+1998-04-28;11055;24;Guaraná Fantástica;Beverages;15;4.5;HILAA
+1998-04-28;11055;25;NuNuCa Nuß-Nougat-Creme;Confections;15;14.0;HILAA
+1998-04-28;11055;51;Manjimup Dried Apples;Produce;20;53.0;HILAA
+1998-04-28;11055;57;Ravioli Angelo;Grains/Cereals;20;19.5;HILAA
+1998-04-28;11056;7;Uncle Bob's Organic Dried Pears;Produce;40;30.0;EASTC
+1998-04-28;11056;55;Pâté chinois;Meat/Poultry;35;24.0;EASTC
+1998-04-28;11056;60;Camembert Pierrot;Dairy Products;50;34.0;EASTC
+1998-04-29;11057;70;Outback Lager;Beverages;3;15.0;NORTS
+1998-04-29;11058;21;Sir Rodney's Scones;Confections;3;10.0;BLAUS
+1998-04-29;11058;60;Camembert Pierrot;Dairy Products;21;34.0;BLAUS
+1998-04-29;11058;61;Sirop d'érable;Condiments;4;28.5;BLAUS
+1998-04-29;11059;13;Konbu;Seafood;30;6.0;RICAR
+1998-04-29;11059;17;Alice Mutton;Meat/Poultry;12;39.0;RICAR
+1998-04-29;11059;60;Camembert Pierrot;Dairy Products;35;34.0;RICAR
+1998-04-30;11060;60;Camembert Pierrot;Dairy Products;4;34.0;FRANS
+1998-04-30;11060;77;Original Frankfurter grüne Soße;Condiments;10;13.0;FRANS
+1998-04-30;11061;60;Camembert Pierrot;Dairy Products;15;34.0;GREAL
+1998-04-30;11062;53;Perth Pasties;Meat/Poultry;10;32.8;REGGC
+1998-04-30;11062;70;Outback Lager;Beverages;12;15.0;REGGC
+1998-04-30;11063;34;Sasquatch Ale;Beverages;30;14.0;HUNGO
+1998-04-30;11063;40;Boston Crab Meat;Seafood;40;18.4;HUNGO
+1998-04-30;11063;41;Jack's New England Clam Chowder;Seafood;30;9.65;HUNGO
+1998-05-01;11064;17;Alice Mutton;Meat/Poultry;77;39.0;SAVEA
+1998-05-01;11064;41;Jack's New England Clam Chowder;Seafood;12;9.65;SAVEA
+1998-05-01;11064;53;Perth Pasties;Meat/Poultry;25;32.8;SAVEA
+1998-05-01;11064;55;Pâté chinois;Meat/Poultry;4;24.0;SAVEA
+1998-05-01;11064;68;Scottish Longbreads;Confections;55;12.5;SAVEA
+1998-05-01;11065;30;Nord-Ost Matjeshering;Seafood;4;25.89;LILAS
+1998-05-01;11065;54;Tourtière;Meat/Poultry;20;7.45;LILAS
+1998-05-01;11066;16;Pavlova;Confections;3;17.45;WHITC
+1998-05-01;11066;19;Teatime Chocolate Biscuits;Confections;42;9.2;WHITC
+1998-05-01;11066;34;Sasquatch Ale;Beverages;35;14.0;WHITC
+1998-05-04;11067;41;Jack's New England Clam Chowder;Seafood;9;9.65;DRACD
+1998-05-04;11068;28;Rössle Sauerkraut;Produce;8;45.6;QUEEN
+1998-05-04;11068;43;Ipoh Coffee;Beverages;36;46.0;QUEEN
+1998-05-04;11068;77;Original Frankfurter grüne Soße;Condiments;28;13.0;QUEEN
+1998-05-04;11069;39;Chartreuse verte;Beverages;20;18.0;TORTU
+1998-05-05;11070;1;Chai;Beverages;40;18.0;LEHMS
+1998-05-05;11070;2;Chang;Beverages;20;19.0;LEHMS
+1998-05-05;11070;16;Pavlova;Confections;30;17.45;LEHMS
+1998-05-05;11070;31;Gorgonzola Telino;Dairy Products;20;12.5;LEHMS
+1998-05-05;11071;7;Uncle Bob's Organic Dried Pears;Produce;15;30.0;LILAS
+1998-05-05;11071;13;Konbu;Seafood;10;6.0;LILAS
+1998-05-05;11072;2;Chang;Beverages;8;19.0;ERNSH
+1998-05-05;11072;41;Jack's New England Clam Chowder;Seafood;40;9.65;ERNSH
+1998-05-05;11072;50;Valkoinen suklaa;Confections;22;16.25;ERNSH
+1998-05-05;11072;64;Wimmers gute Semmelknödel;Grains/Cereals;130;33.25;ERNSH
+1998-05-05;11073;11;Queso Cabrales;Dairy Products;10;21.0;PERIC
+1998-05-05;11073;24;Guaraná Fantástica;Beverages;20;4.5;PERIC
+1998-05-06;11074;16;Pavlova;Confections;14;17.45;SIMOB
+1998-05-06;11075;2;Chang;Beverages;10;19.0;RICSU
+1998-05-06;11075;46;Spegesild;Seafood;30;12.0;RICSU
+1998-05-06;11075;76;Lakkalikööri;Beverages;2;18.0;RICSU
+1998-05-06;11076;6;Grandma's Boysenberry Spread;Condiments;20;25.0;BONAP
+1998-05-06;11076;14;Tofu;Produce;20;23.25;BONAP
+1998-05-06;11076;19;Teatime Chocolate Biscuits;Confections;10;9.2;BONAP
+1998-05-06;11077;2;Chang;Beverages;24;19.0;RATTC
+1998-05-06;11077;3;Aniseed Syrup;Condiments;4;10.0;RATTC
+1998-05-06;11077;4;Chef Anton's Cajun Seasoning;Condiments;1;22.0;RATTC
+1998-05-06;11077;6;Grandma's Boysenberry Spread;Condiments;1;25.0;RATTC
+1998-05-06;11077;7;Uncle Bob's Organic Dried Pears;Produce;1;30.0;RATTC
+1998-05-06;11077;8;Northwoods Cranberry Sauce;Condiments;2;40.0;RATTC
+1998-05-06;11077;10;Ikura;Seafood;1;31.0;RATTC
+1998-05-06;11077;12;Queso Manchego La Pastora;Dairy Products;2;38.0;RATTC
+1998-05-06;11077;13;Konbu;Seafood;4;6.0;RATTC
+1998-05-06;11077;14;Tofu;Produce;1;23.25;RATTC
+1998-05-06;11077;16;Pavlova;Confections;2;17.45;RATTC
+1998-05-06;11077;20;Sir Rodney's Marmalade;Confections;1;81.0;RATTC
+1998-05-06;11077;23;Tunnbröd;Grains/Cereals;2;9.0;RATTC
+1998-05-06;11077;32;Mascarpone Fabioli;Dairy Products;1;32.0;RATTC
+1998-05-06;11077;39;Chartreuse verte;Beverages;2;18.0;RATTC
+1998-05-06;11077;41;Jack's New England Clam Chowder;Seafood;3;9.65;RATTC
+1998-05-06;11077;46;Spegesild;Seafood;3;12.0;RATTC
+1998-05-06;11077;52;Filo Mix;Grains/Cereals;2;7.0;RATTC
+1998-05-06;11077;55;Pâté chinois;Meat/Poultry;2;24.0;RATTC
+1998-05-06;11077;60;Camembert Pierrot;Dairy Products;2;34.0;RATTC
+1998-05-06;11077;64;Wimmers gute Semmelknödel;Grains/Cereals;2;33.25;RATTC
+1998-05-06;11077;66;Louisiana Hot Spiced Okra;Condiments;1;17.0;RATTC
+1998-05-06;11077;73;Röd Kaviar;Seafood;2;15.0;RATTC
+1998-05-06;11077;75;Rhönbräu Klosterbier;Beverages;4;7.75;RATTC
+1998-05-06;11077;77;Original Frankfurter grüne Soße;Condiments;2;13.0;RATTC

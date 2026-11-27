@@ -1,0 +1,30 @@
+{
+ "carga_inicial_s": 1.58,
+ "app": {
+  "sin_excepciones_resumen": true,
+  "rf02_metricas": true,
+  "vistas": {
+   "Clasificaci\u00f3n": [
+    true,
+    3,
+    0
+   ],
+   "Producto y pron\u00f3stico": [
+    true,
+    1,
+    4
+   ],
+   "Modelos": [
+    true,
+    2,
+    0
+   ]
+  },
+  "rf06_productos": 2509,
+  "rf07_pronostico_filas": 5
+ },
+ "abc_suma": 2509,
+ "unid_cat": 64916.0,
+ "unid_res": 64916.0,
+ "rf_reproducible": true
+}

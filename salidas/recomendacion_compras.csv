@@ -1,0 +1,2510 @@
+producto,clase_abc,patron_demanda,ventas_ultimo_periodo,pronostico_periodo,nivel_recomendado,cantidad_a_comprar,prioridad
+P2348,A,Intermitente,5.0,9.82,21,21,1
+P2369,A,Intermitente,10.0,8.61,16,16,1
+P2490,A,Intermitente,5.0,6.84,17,17,1
+P1796,A,Intermitente,5.0,6.42,11,11,1
+P2452,A,Intermitente,13.0,6.18,16,16,1
+P2222,A,Irregular (lumpy),11.0,6.15,14,14,1
+P2578,A,Intermitente,0.0,6.0,14,14,1
+P2501,A,Intermitente,0.0,5.86,17,17,1
+P2287,A,Intermitente,4.0,5.76,15,15,1
+P2128,A,Intermitente,7.0,5.68,13,13,1
+P2553,A,Intermitente,16.0,5.66,16,16,1
+P2499,A,Intermitente,5.0,5.63,13,13,1
+P2616,A,Irregular (lumpy),12.0,5.58,18,18,1
+P2344,A,Intermitente,5.0,5.4,14,14,1
+P2661,A,Intermitente,17.0,5.28,17,17,1
+P1627,A,Intermitente,5.0,5.23,9,9,1
+P2488,A,Intermitente,18.0,5.19,17,17,1
+P1712,A,Irregular (lumpy),7.0,5.11,10,10,1
+P1820,A,Intermitente,7.0,5.09,11,11,1
+P2466,A,Irregular (lumpy),12.0,5.09,14,14,1
+P2438,A,Intermitente,10.0,4.97,15,15,1
+P2472,A,Intermitente,10.0,4.87,15,15,1
+P2630,A,Irregular (lumpy),9.0,4.87,18,18,1
+P1872,A,Irregular (lumpy),5.0,4.83,12,12,1
+P2536,A,Intermitente,6.0,4.8,14,14,1
+P2475,A,Irregular (lumpy),4.0,4.73,22,22,1
+P2398,A,Irregular (lumpy),3.0,4.72,15,15,1
+P2005,A,Irregular (lumpy),6.0,4.71,11,11,1
+P2666,A,Intermitente,4.0,4.67,16,16,1
+P1580,A,Irregular (lumpy),8.0,4.66,9,9,1
+P1791,A,Irregular (lumpy),12.0,4.6,11,11,1
+P2552,A,Intermitente,0.0,4.6,15,15,1
+P1832,A,Intermitente,5.0,4.48,9,9,1
+P2108,A,Irregular (lumpy),9.0,4.47,12,12,1
+P2653,A,Intermitente,10.0,4.45,20,20,1
+P2504,A,Intermitente,10.0,4.44,14,14,1
+P2202,A,Intermitente,8.0,4.42,11,11,1
+P2322,A,Intermitente,5.0,4.42,12,12,1
+P1919,A,Intermitente,9.0,4.41,10,10,1
+P2619,A,Irregular (lumpy),5.0,4.41,21,21,1
+P2065,A,Intermitente,10.0,4.36,11,11,1
+P2064,A,Intermitente,8.0,4.32,11,11,1
+P2027,A,Intermitente,5.0,4.31,10,10,1
+P2473,A,Intermitente,8.0,4.3,13,13,1
+P1941,A,Irregular (lumpy),7.0,4.22,10,10,1
+P2439,A,Irregular (lumpy),0.0,4.22,21,21,1
+P2336,A,Irregular (lumpy),9.0,4.2,13,13,1
+P2384,A,Irregular (lumpy),8.0,4.14,13,13,1
+P1881,A,Intermitente,4.0,4.09,9,9,1
+P2633,A,Irregular (lumpy),8.0,4.08,15,15,1
+P1672,A,Intermitente,6.0,4.07,8,8,1
+P1970,A,Irregular (lumpy),9.0,4.06,9,9,1
+P2402,A,Intermitente,8.0,4.06,12,12,1
+P2620,A,Irregular (lumpy),0.0,4.06,20,20,1
+P2257,A,Irregular (lumpy),24.0,4.05,16,16,1
+P1978,A,Irregular (lumpy),1.0,4.02,11,11,1
+P2224,A,Intermitente,4.0,4.02,11,11,1
+P1782,A,Intermitente,5.0,3.99,10,10,1
+P2413,A,Intermitente,0.0,3.99,16,16,1
+P1622,A,Intermitente,5.0,3.98,8,8,1
+P1998,A,Intermitente,6.0,3.95,8,8,1
+P2623,A,Irregular (lumpy),6.0,3.95,18,18,1
+P2104,A,Intermitente,8.0,3.93,10,10,1
+P2576,A,Intermitente,5.0,3.93,15,15,1
+P1698,A,Intermitente,6.0,3.89,8,8,1
+P2298,A,Intermitente,6.0,3.89,10,10,1
+P1889,A,Intermitente,6.0,3.88,8,8,1
+P1621,A,Intermitente,10.0,3.84,9,9,1
+P2368,A,Irregular (lumpy),7.0,3.82,18,18,1
+P1890,A,Irregular (lumpy),6.0,3.8,9,9,1
+P2032,A,Irregular (lumpy),5.0,3.78,10,10,1
+P1859,A,Intermitente,6.0,3.74,8,8,1
+P2081,A,Intermitente,10.0,3.74,11,11,1
+P2618,A,Intermitente,10.0,3.74,16,16,1
+P2434,A,Intermitente,0.0,3.71,16,16,1
+P1996,A,Irregular (lumpy),12.0,3.69,11,11,1
+P2206,A,Intermitente,2.0,3.65,12,12,1
+P2649,A,Intermitente,10.0,3.64,13,13,1
+P2028,A,Intermitente,7.0,3.62,10,10,1
+P1895,A,Irregular (lumpy),8.0,3.61,9,9,1
+P2204,A,Intermitente,5.0,3.61,12,12,1
+P1923,A,Intermitente,7.0,3.58,9,9,1
+P1863,A,Intermitente,8.0,3.57,11,11,1
+P2084,A,Intermitente,3.0,3.56,9,9,1
+P2140,A,Irregular (lumpy),20.0,3.56,13,13,1
+P2582,A,Intermitente,7.0,3.56,9,9,1
+P1920,A,Intermitente,4.0,3.55,8,8,1
+P2507,A,Intermitente,6.0,3.54,8,8,1
+P2149,A,Intermitente,9.0,3.5,8,8,1
+P2422,A,Intermitente,15.0,3.49,15,15,1
+P2638,A,Intermitente,17.0,3.49,12,12,1
+P2026,A,Intermitente,5.0,3.46,8,8,1
+P2415,A,Intermitente,0.0,3.44,11,11,1
+P1628,A,Intermitente,5.0,3.43,9,9,1
+P2141,A,Intermitente,9.0,3.43,8,8,1
+P2170,A,Irregular (lumpy),10.0,3.43,10,10,1
+P1983,A,Irregular (lumpy),2.0,3.42,10,10,1
+P2130,A,Irregular (lumpy),4.0,3.41,9,9,1
+P1774,A,Intermitente,0.0,3.4,9,9,1
+P2345,A,Intermitente,0.0,3.38,10,10,1
+P2673,A,Intermitente,7.0,3.38,10,10,1
+P2492,A,Irregular (lumpy),0.0,3.36,19,19,1
+P2629,A,Intermitente,5.0,3.36,12,12,1
+P2614,A,Intermitente,15.0,3.35,13,13,1
+P2172,A,Intermitente,5.0,3.34,9,9,1
+P2253,A,Intermitente,2.0,3.33,10,10,1
+P1744,A,Intermitente,7.0,3.3,7,7,1
+P1617,A,Intermitente,2.0,3.29,8,8,1
+P1699,A,Intermitente,3.0,3.28,8,8,1
+P1887,A,Intermitente,3.0,3.28,8,8,1
+P2048,A,Intermitente,3.0,3.28,10,10,1
+P2635,A,Intermitente,4.0,3.28,13,13,1
+P2106,A,Intermitente,6.0,3.27,8,8,1
+P1940,A,Intermitente,9.0,3.26,8,8,1
+P2244,A,Intermitente,5.0,3.26,9,9,1
+P1977,A,Intermitente,7.0,3.25,8,8,1
+P1777,A,Intermitente,6.0,3.24,10,10,1
+P1787,A,Irregular (lumpy),8.0,3.24,8,8,1
+P2174,A,Intermitente,10.0,3.23,11,11,1
+P2591,A,Irregular (lumpy),0.0,3.23,17,17,1
+P1789,A,Intermitente,1.0,3.22,9,9,1
+P1855,A,Intermitente,5.0,3.22,7,7,1
+P2235,A,Irregular (lumpy),4.0,3.18,10,10,1
+P2626,A,Intermitente,0.0,3.18,15,15,1
+P2375,A,Intermitente,2.0,3.17,9,9,1
+P2136,A,Intermitente,2.0,3.16,8,8,1
+P2417,A,Intermitente,0.0,3.15,11,11,1
+P1822,A,Intermitente,6.0,3.12,7,7,1
+P1715,A,Intermitente,4.0,3.11,7,7,1
+P1861,A,Irregular (lumpy),4.0,3.11,7,7,1
+P2419,A,Intermitente,5.0,3.11,12,12,1
+P1615,A,Intermitente,6.0,3.1,6,6,1
+P2420,A,Intermitente,10.0,3.08,11,11,1
+P1856,A,Intermitente,0.0,3.07,9,9,1
+P1948,A,Intermitente,0.0,3.06,12,12,1
+P2024,A,Irregular (lumpy),4.0,3.06,9,9,1
+P2342,A,Intermitente,2.0,3.05,9,9,1
+P2601,A,Intermitente,18.0,3.05,14,14,1
+P2652,A,Intermitente,10.0,3.05,14,14,1
+P1792,A,Intermitente,5.0,3.03,9,9,1
+P2000,A,Irregular (lumpy),3.0,3.03,9,9,1
+P2171,A,Irregular (lumpy),2.0,3.03,9,9,1
+P1922,A,Intermitente,5.0,3.01,7,7,1
+P1689,A,Intermitente,4.0,2.99,6,6,1
+P1706,A,Intermitente,2.0,2.99,7,7,1
+P1776,A,Intermitente,0.0,2.99,13,13,1
+P2599,A,Intermitente,6.0,2.99,8,8,1
+P2554,A,Intermitente,3.0,2.97,7,7,1
+P2256,A,Irregular (lumpy),8.0,2.95,10,10,1
+P1495,A,Irregular (lumpy),5.0,2.94,6,6,1
+P1790,A,Intermitente,0.0,2.93,10,10,1
+P2564,A,Intermitente,6.0,2.93,16,16,1
+P2577,A,Irregular (lumpy),4.0,2.93,11,11,1
+P2503,A,Irregular (lumpy),6.0,2.92,12,12,1
+P1608,A,Intermitente,2.0,2.91,7,7,1
+P2283,A,Intermitente,0.0,2.91,14,14,1
+P2205,A,Intermitente,5.0,2.86,11,11,1
+P2416,A,Intermitente,5.0,2.86,13,13,1
+P2668,A,Intermitente,3.0,2.85,9,9,1
+P2286,A,Intermitente,4.0,2.83,8,8,1
+P2587,A,Intermitente,0.0,2.81,17,17,1
+P1894,A,Irregular (lumpy),3.0,2.8,9,9,1
+P1618,A,Intermitente,5.0,2.79,6,6,1
+P2506,A,Intermitente,4.0,2.79,8,8,1
+P2386,A,Irregular (lumpy),2.0,2.77,16,16,1
+P2317,A,Intermitente,4.0,2.76,8,8,1
+P2644,A,Irregular (lumpy),6.0,2.74,15,15,1
+P1670,A,Intermitente,1.0,2.73,7,7,1
+P1573,A,Irregular (lumpy),0.0,2.7,8,8,1
+P2211,A,Intermitente,4.0,2.7,7,7,1
+P2560,A,Irregular (lumpy),4.0,2.69,13,13,1
+P1620,A,Intermitente,8.0,2.68,7,7,1
+P2234,A,Irregular (lumpy),0.0,2.68,10,10,1
+P1824,A,Intermitente,4.0,2.67,7,7,1
+P2650,A,Intermitente,0.0,2.66,14,14,1
+P1711,A,Irregular (lumpy),1.0,2.64,7,7,1
+P1714,A,Intermitente,7.0,2.63,7,7,1
+P2346,A,Intermitente,0.0,2.62,10,10,1
+P2470,A,Intermitente,4.0,2.62,7,7,1
+P2615,A,Intermitente,0.0,2.62,15,15,1
+P2622,A,Intermitente,0.0,2.62,15,15,1
+P2631,A,Intermitente,7.0,2.62,7,7,1
+P2237,A,Irregular (lumpy),4.0,2.61,15,15,1
+P2579,A,Intermitente,0.0,2.61,7,7,1
+P1888,A,Intermitente,5.0,2.6,7,7,1
+P1536,A,Intermitente,2.0,2.59,6,6,1
+P1623,A,Intermitente,5.0,2.59,10,10,1
+P1943,A,Intermitente,3.0,2.59,7,7,1
+P2025,A,Intermitente,0.0,2.59,9,9,1
+P2555,A,Irregular (lumpy),3.0,2.57,10,10,1
+P2281,A,Intermitente,6.0,2.56,10,10,1
+P2325,A,Intermitente,3.0,2.56,7,7,1
+P2388,A,Intermitente,2.0,2.55,6,6,1
+P2502,A,Intermitente,0.0,2.55,14,14,1
+P1862,A,Intermitente,5.0,2.54,7,7,1
+P1912,A,Intermitente,3.0,2.53,7,7,1
+P2474,A,Intermitente,2.0,2.53,10,10,1
+P2176,A,Intermitente,5.0,2.52,6,6,1
+P2337,A,Intermitente,2.0,2.52,6,6,1
+P1610,A,Intermitente,5.0,2.51,6,6,1
+P1753,A,Intermitente,1.0,2.51,7,7,1
+P1496,A,Intermitente,2.0,2.5,6,6,1
+P1976,A,Intermitente,2.0,2.5,7,7,1
+P1827,A,Intermitente,5.0,2.46,8,8,1
+P2510,A,Intermitente,3.0,2.46,7,7,1
+P1572,A,Intermitente,3.0,2.44,5,5,1
+P2421,A,Intermitente,6.0,2.44,8,8,1
+P2608,A,Intermitente,4.0,2.44,6,6,1
+P1826,A,Intermitente,4.0,2.43,5,5,1
+P1949,A,Intermitente,0.0,2.43,10,10,1
+P1566,A,Intermitente,1.0,2.42,6,6,1
+P1616,A,Intermitente,5.0,2.41,5,5,1
+P2397,A,Intermitente,1.0,2.4,14,14,1
+P2645,A,Irregular (lumpy),1.0,2.4,11,11,1
+P1668,A,Intermitente,5.0,2.39,6,6,1
+P1690,A,Intermitente,2.0,2.39,6,6,1
+P1784,A,Intermitente,3.0,2.39,9,9,1
+P2103,A,Intermitente,2.0,2.39,8,8,1
+P2324,A,Irregular (lumpy),2.0,2.39,7,7,1
+P2347,A,Intermitente,5.0,2.38,12,12,1
+P2532,A,Irregular (lumpy),4.0,2.38,13,13,1
+P2660,A,Intermitente,4.0,2.38,10,10,1
+P2241,A,Intermitente,5.0,2.37,7,7,1
+P1831,A,Intermitente,7.0,2.36,7,7,1
+P1781,A,Irregular (lumpy),0.0,2.35,8,8,1
+P2165,A,Irregular (lumpy),8.0,2.35,7,7,1
+P1778,A,Irregular (lumpy),8.0,2.34,11,11,1
+P2297,A,Irregular (lumpy),2.0,2.34,8,8,1
+P2651,A,Intermitente,10.0,2.34,13,13,1
+P2092,A,Irregular (lumpy),2.0,2.32,7,7,1
+P2543,A,Intermitente,4.0,2.32,9,9,1
+P2360,A,Intermitente,5.0,2.31,6,6,1
+P2624,A,Intermitente,1.0,2.31,8,8,1
+P2221,A,Intermitente,3.0,2.3,9,9,1
+P2362,A,Intermitente,4.0,2.3,6,6,1
+P2526,A,Intermitente,3.0,2.3,5,5,1
+P1704,A,Intermitente,2.0,2.29,7,7,1
+P2655,A,Intermitente,3.0,2.29,9,9,1
+P2659,A,Intermitente,4.0,2.29,8,8,1
+P1825,A,Intermitente,3.0,2.28,6,6,1
+P2514,A,Intermitente,8.0,2.28,6,6,1
+P2424,A,Intermitente,10.0,2.27,10,10,1
+P1823,A,Intermitente,3.0,2.26,6,6,1
+P2173,A,Intermitente,0.0,2.25,12,12,1
+P1624,A,Intermitente,1.0,2.24,8,8,1
+P2480,A,Intermitente,3.0,2.24,8,8,1
+P2634,A,Irregular (lumpy),0.0,2.24,13,13,1
+P1885,A,Intermitente,1.0,2.23,7,7,1
+P1974,A,Intermitente,2.0,2.23,7,7,1
+P2569,A,Intermitente,1.0,2.23,8,8,1
+P1612,A,Intermitente,4.0,2.22,5,5,1
+P2566,A,Intermitente,4.0,2.22,8,8,1
+P2546,A,Intermitente,2.0,2.21,8,8,1
+P2656,A,Irregular (lumpy),2.0,2.21,13,13,1
+P2046,A,Intermitente,2.0,2.2,6,6,1
+P2177,A,Intermitente,5.0,2.2,12,12,1
+P2371,A,Irregular (lumpy),7.0,2.2,9,9,1
+P2513,A,Intermitente,1.0,2.2,7,7,1
+P2533,A,Irregular (lumpy),6.0,2.2,9,9,1
+P2637,A,Intermitente,3.0,2.2,8,8,1
+P1500,A,Intermitente,3.0,2.19,6,6,1
+P1771,A,Irregular (lumpy),1.0,2.19,7,7,1
+P1921,A,Irregular (lumpy),5.0,2.19,6,6,1
+P2150,A,Intermitente,4.0,2.19,10,10,1
+P2484,A,Irregular (lumpy),1.0,2.19,8,8,1
+P2539,A,Intermitente,1.0,2.19,8,8,1
+P2625,A,Intermitente,3.0,2.19,8,8,1
+P2519,A,Irregular (lumpy),12.0,2.18,12,12,1
+P2581,A,Intermitente,2.0,2.17,7,7,1
+P2111,A,Intermitente,4.0,2.16,5,5,1
+P1499,A,Intermitente,4.0,2.15,5,5,1
+P2540,A,Intermitente,4.0,2.15,8,8,1
+P2127,A,Intermitente,3.0,2.14,9,9,1
+P2396,A,Irregular (lumpy),1.0,2.14,13,13,1
+P2496,A,Intermitente,3.0,2.14,9,9,1
+P2562,A,Irregular (lumpy),1.0,2.14,11,11,1
+P2600,A,Intermitente,2.0,2.14,8,8,1
+P1898,A,Intermitente,1.0,2.13,6,6,1
+P2195,A,Intermitente,4.0,2.13,7,7,1
+P2547,A,Intermitente,2.0,2.13,8,8,1
+P2584,A,Intermitente,2.0,2.13,8,8,1
+P2643,A,Irregular (lumpy),4.0,2.13,8,8,1
+P2393,A,Intermitente,4.0,2.12,7,7,1
+P2672,A,Irregular (lumpy),3.0,2.12,11,11,1
+P1705,A,Intermitente,2.0,2.11,6,6,1
+P2341,A,Intermitente,5.0,2.1,5,5,1
+P2495,A,Intermitente,0.0,2.1,7,7,1
+P2527,A,Intermitente,4.0,2.1,8,8,1
+P1942,A,Intermitente,4.0,2.09,6,6,1
+P2561,A,Intermitente,3.0,2.09,8,8,1
+P2047,A,Intermitente,5.0,2.08,8,8,1
+P2583,A,Irregular (lumpy),2.0,2.08,12,12,1
+P2029,A,Irregular (lumpy),1.0,2.07,12,12,1
+P2436,A,Irregular (lumpy),2.0,2.07,10,10,1
+P2444,A,Intermitente,4.0,2.07,8,8,1
+P1614,A,Intermitente,0.0,2.06,7,7,1
+P2125,A,Intermitente,5.0,2.06,7,7,1
+P2153,A,Intermitente,2.0,2.06,7,7,1
+P2203,A,Intermitente,2.0,2.06,8,8,1
+P2248,A,Irregular (lumpy),4.0,2.06,9,9,1
+P2486,A,Intermitente,0.0,2.06,7,7,1
+P2654,A,Irregular (lumpy),2.0,2.06,11,11,1
+P2648,A,Irregular (lumpy),5.0,2.04,9,9,1
+P1708,A,Intermitente,4.0,2.03,7,7,1
+P2266,A,Intermitente,5.0,2.03,6,6,1
+P1574,A,Intermitente,4.0,2.02,5,5,1
+P1860,A,Irregular (lumpy),0.0,2.01,9,9,1
+P2334,A,Intermitente,1.0,2.01,8,8,1
+P2411,A,Intermitente,0.0,2.01,7,7,1
+P2642,A,Intermitente,1.0,2.01,10,10,1
+P1851,A,Intermitente,4.0,2.0,5,5,1
+P1969,A,Intermitente,3.0,2.0,6,6,1
+P2134,A,Intermitente,3.0,2.0,6,6,1
+P2151,A,Irregular (lumpy),3.0,2.0,9,9,1
+P2331,A,Intermitente,3.0,2.0,7,7,1
+P1613,A,Intermitente,3.0,1.99,5,5,1
+P2238,A,Intermitente,0.0,1.99,10,10,1
+P2404,A,Intermitente,5.0,1.99,8,8,1
+P2304,A,Intermitente,3.0,1.98,5,5,1
+P2667,A,Intermitente,1.0,1.98,10,10,1
+P1878,A,Intermitente,2.0,1.97,5,5,1
+P2390,A,Intermitente,1.0,1.97,5,5,1
+P1858,A,Intermitente,1.0,1.96,7,7,1
+P2394,A,Intermitente,5.0,1.96,7,7,1
+P1931,A,Intermitente,2.0,1.95,6,6,1
+P2098,A,Intermitente,2.0,1.95,5,5,1
+P1979,A,Intermitente,0.0,1.94,7,7,1
+P2184,A,Irregular (lumpy),2.0,1.94,10,10,1
+P2442,A,Intermitente,3.0,1.94,6,6,1
+P2565,A,Irregular (lumpy),8.0,1.94,12,12,1
+P1687,A,Intermitente,3.0,1.93,7,7,1
+P2135,A,Irregular (lumpy),4.0,1.93,9,9,1
+P2129,A,Irregular (lumpy),2.0,1.92,8,8,1
+P2132,A,Intermitente,3.0,1.92,6,6,1
+P2448,A,Intermitente,0.0,1.92,7,7,1
+P2628,A,Intermitente,4.0,1.92,9,9,1
+P1702,A,Intermitente,2.0,1.91,5,5,1
+P2254,A,Irregular (lumpy),2.0,1.91,6,6,1
+P1968,A,Intermitente,3.0,1.89,4,4,1
+P2109,A,Intermitente,2.0,1.89,6,6,1
+P2364,A,Irregular (lumpy),4.0,1.89,8,8,1
+P2517,A,Intermitente,1.0,1.89,10,10,1
+P2021,A,Intermitente,4.0,1.88,6,6,1
+P2182,A,Intermitente,0.0,1.88,6,6,1
+P2665,A,Intermitente,0.0,1.87,10,10,1
+P2147,A,Intermitente,2.0,1.86,5,5,1
+P2407,A,Irregular (lumpy),3.0,1.86,10,10,1
+P2647,A,Intermitente,2.0,1.86,9,9,1
+P1779,A,Intermitente,0.0,1.85,9,9,1
+P2262,A,Intermitente,2.0,1.85,5,5,1
+P2376,A,Intermitente,2.0,1.85,6,6,1
+P2603,A,Irregular (lumpy),4.0,1.85,11,11,1
+P2646,A,Intermitente,0.0,1.85,9,9,1
+P1871,A,Irregular (lumpy),4.0,1.84,5,5,1
+P2079,A,Intermitente,3.0,1.84,6,6,1
+P2602,A,Intermitente,2.0,1.84,8,8,1
+P2662,A,Intermitente,0.0,1.84,10,10,1
+P2674,A,Intermitente,2.0,1.84,9,9,1
+P2180,A,Intermitente,5.0,1.83,5,5,1
+P1743,A,Irregular (lumpy),2.0,1.82,6,6,1
+P1891,A,Irregular (lumpy),2.0,1.82,7,7,1
+P2004,A,Intermitente,1.0,1.82,6,6,1
+P2188,A,Irregular (lumpy),2.0,1.82,8,8,1
+P2247,A,Intermitente,1.0,1.82,5,5,1
+P2589,A,Intermitente,0.0,1.82,8,8,1
+P1788,A,Intermitente,3.0,1.81,4,4,1
+P2441,A,Intermitente,0.0,1.81,7,7,1
+P2491,A,Intermitente,6.0,1.81,7,7,1
+P2610,A,Intermitente,0.0,1.81,9,9,1
+P2537,A,Irregular (lumpy),3.0,1.8,10,10,1
+P2658,A,Intermitente,3.0,1.8,9,9,1
+P1870,A,Intermitente,5.0,1.79,6,6,1
+P2118,A,Irregular (lumpy),3.0,1.79,7,7,1
+P2305,A,Intermitente,0.0,1.79,7,7,1
+P2612,A,Intermitente,3.0,1.79,9,9,1
+P1630,A,Intermitente,0.0,1.78,8,8,1
+P1681,A,Intermitente,4.0,1.78,4,4,1
+P2232,A,Intermitente,2.0,1.78,5,5,1
+P2255,A,Intermitente,0.0,1.78,6,6,1
+P1537,A,Intermitente,3.0,1.77,5,5,1
+P2585,A,Intermitente,4.0,1.77,7,7,1
+P2093,A,Intermitente,0.0,1.76,7,7,1
+P2483,A,Intermitente,0.0,1.76,10,10,1
+P2169,A,Intermitente,0.0,1.75,5,5,1
+P2528,A,Intermitente,2.0,1.75,7,7,1
+P2113,A,Intermitente,0.0,1.74,8,8,1
+P2335,A,Intermitente,0.0,1.74,9,9,1
+P2485,A,Irregular (lumpy),2.0,1.74,9,9,1
+P2606,A,Irregular (lumpy),1.0,1.74,8,8,1
+P2083,A,Intermitente,3.0,1.73,7,7,1
+P2146,A,Intermitente,1.0,1.73,5,5,1
+P2521,A,Irregular (lumpy),2.0,1.73,9,9,1
+P2573,A,Irregular (lumpy),2.0,1.73,9,9,1
+P2314,A,Intermitente,5.0,1.72,5,5,1
+P2426,A,Intermitente,4.0,1.72,8,8,1
+P2558,A,Intermitente,0.0,1.72,8,8,1
+P2363,A,Intermitente,4.0,1.71,7,7,1
+P2551,A,Intermitente,3.0,1.71,8,8,1
+P2609,A,Intermitente,0.0,1.71,8,8,1
+P1538,A,Intermitente,1.0,1.7,5,5,1
+P2054,A,Intermitente,1.0,1.7,6,6,1
+P1783,A,Intermitente,0.0,1.69,9,9,1
+P2119,A,Intermitente,2.0,1.69,5,5,1
+P2126,A,Intermitente,2.0,1.69,6,6,1
+P2183,A,Intermitente,0.0,1.69,9,9,1
+P2571,A,Irregular (lumpy),2.0,1.69,9,9,1
+P2670,A,Intermitente,3.0,1.69,10,10,1
+P2070,A,Intermitente,3.0,1.68,5,5,1
+P2181,A,Intermitente,1.0,1.68,5,5,1
+P2431,A,Intermitente,3.0,1.68,8,8,1
+P2595,A,Irregular (lumpy),2.0,1.68,10,10,1
+P2636,A,Irregular (lumpy),0.0,1.68,10,10,1
+P2518,A,Irregular (lumpy),1.0,1.67,8,8,1
+P2343,A,Irregular (lumpy),2.0,1.66,9,9,1
+P2479,A,Intermitente,3.0,1.66,7,7,1
+P2605,A,Irregular (lumpy),0.0,1.66,9,9,1
+P2226,A,Intermitente,0.0,1.65,6,6,1
+P2500,A,Intermitente,0.0,1.65,5,5,1
+P1686,A,Intermitente,3.0,1.64,4,4,1
+P2535,A,Irregular (lumpy),1.0,1.64,9,9,1
+P2639,A,Intermitente,2.0,1.63,9,9,1
+P2640,A,Irregular (lumpy),5.0,1.63,10,10,1
+P1939,A,Intermitente,4.0,1.62,6,6,1
+P1951,A,Intermitente,3.0,1.62,4,4,1
+P2268,A,Irregular (lumpy),0.0,1.62,7,7,1
+P2378,A,Irregular (lumpy),0.0,1.62,8,8,1
+P2389,A,Intermitente,3.0,1.62,8,8,1
+P1810,A,Intermitente,0.0,1.61,9,9,1
+P1915,A,Intermitente,4.0,1.61,6,6,1
+P2023,A,Intermitente,2.0,1.61,5,5,1
+P2068,A,Intermitente,2.0,1.61,6,6,1
+P2086,A,Intermitente,0.0,1.61,6,6,1
+P2116,A,Irregular (lumpy),2.0,1.61,6,6,1
+P2138,A,Intermitente,2.0,1.61,5,5,1
+P2511,A,Intermitente,3.0,1.61,8,8,1
+P2525,A,Intermitente,0.0,1.61,8,8,1
+P1818,A,Intermitente,3.0,1.6,5,5,1
+P1925,A,Irregular (lumpy),0.0,1.6,8,8,1
+P2193,A,Intermitente,2.0,1.6,6,6,1
+P2220,A,Irregular (lumpy),4.0,1.6,8,8,1
+P2550,A,Intermitente,2.0,1.6,8,8,1
+P2664,A,Intermitente,3.0,1.6,9,9,1
+P1795,A,Intermitente,4.0,1.59,5,5,1
+P2279,A,Intermitente,2.0,1.59,7,7,1
+P2292,A,Irregular (lumpy),0.0,1.59,7,7,1
+P2313,A,Intermitente,3.0,1.59,5,5,1
+P2418,A,Intermitente,0.0,1.59,9,9,1
+P2435,A,Intermitente,2.0,1.59,5,5,1
+P1821,A,Intermitente,3.0,1.58,5,5,1
+P1982,A,Intermitente,3.0,1.58,5,5,1
+P2230,A,Intermitente,2.0,1.58,6,6,1
+P1598,A,Intermitente,3.0,1.57,4,4,1
+P2450,A,Intermitente,1.0,1.57,8,8,1
+P2545,A,Irregular (lumpy),2.0,1.57,8,8,1
+P2574,A,Intermitente,3.0,1.57,9,9,1
+P2641,A,Irregular (lumpy),1.0,1.57,8,8,1
+P1854,A,Irregular (lumpy),1.0,1.56,8,8,1
+P1914,A,Intermitente,3.0,1.56,5,5,1
+P2007,A,Intermitente,2.0,1.56,4,4,1
+P2107,A,Irregular (lumpy),0.0,1.56,7,7,1
+P2351,A,Intermitente,2.0,1.56,6,6,1
+P2366,A,Intermitente,2.0,1.56,7,7,1
+P2381,A,Intermitente,1.0,1.56,7,7,1
+P1864,A,Intermitente,0.0,1.55,9,9,1
+P1967,A,Irregular (lumpy),1.0,1.55,6,6,1
+P2379,A,Irregular (lumpy),3.0,1.55,7,7,1
+P2105,A,Irregular (lumpy),0.0,1.54,9,9,1
+P2340,A,Intermitente,2.0,1.54,7,7,1
+P2449,A,Irregular (lumpy),2.0,1.54,9,9,1
+P2538,A,Intermitente,1.0,1.54,6,6,1
+P2541,A,Intermitente,4.0,1.54,7,7,1
+P2568,A,Irregular (lumpy),2.0,1.54,9,9,1
+P2593,A,Intermitente,0.0,1.54,9,9,1
+P1501,A,Irregular (lumpy),2.0,1.53,4,4,1
+P1564,A,Intermitente,1.0,1.53,4,4,1
+P1999,A,Irregular (lumpy),2.0,1.53,8,8,1
+P2361,A,Intermitente,2.0,1.53,8,8,1
+P2493,A,Intermitente,1.0,1.53,7,7,1
+P2425,A,Intermitente,0.0,1.52,5,5,1
+P2611,A,Irregular (lumpy),2.0,1.52,8,8,1
+P1602,A,Intermitente,4.0,1.51,4,4,1
+P1768,A,Irregular (lumpy),2.0,1.51,6,6,1
+P1981,A,Irregular (lumpy),0.0,1.51,7,7,1
+P2387,A,Irregular (lumpy),1.0,1.51,8,8,1
+P2391,A,Intermitente,1.0,1.51,7,7,1
+P2598,A,Irregular (lumpy),0.0,1.51,8,8,1
+P2088,A,Intermitente,0.0,1.5,6,6,1
+P2271,A,Intermitente,1.0,1.5,7,7,1
+P2300,A,Intermitente,1.0,1.5,6,6,1
+P2352,A,Intermitente,3.0,1.5,7,7,1
+P2358,A,Intermitente,3.0,1.5,7,7,1
+P2455,A,Intermitente,2.0,1.5,6,6,1
+P2522,A,Irregular (lumpy),3.0,1.5,9,9,1
+P2557,A,Intermitente,0.0,1.5,8,8,1
+P2100,A,Intermitente,5.0,1.49,6,6,1
+P2159,A,Irregular (lumpy),2.0,1.49,7,7,1
+P2392,A,Irregular (lumpy),1.0,1.49,7,7,1
+P1658,A,Intermitente,1.0,1.48,4,4,1
+P2045,A,Intermitente,2.0,1.48,6,6,1
+P2154,A,Intermitente,0.0,1.48,6,6,1
+P2290,A,Irregular (lumpy),3.0,1.48,8,8,1
+P2467,A,Irregular (lumpy),1.0,1.48,9,9,1
+P1793,A,Intermitente,4.0,1.47,4,4,1
+P2258,A,Intermitente,3.0,1.47,6,6,1
+P2260,A,Intermitente,0.0,1.47,6,6,1
+P1625,A,Intermitente,0.0,1.46,5,5,1
+P2142,A,Irregular (lumpy),0.0,1.46,7,7,1
+P2284,A,Intermitente,1.0,1.46,7,7,1
+P2306,A,Intermitente,3.0,1.46,7,7,1
+P2309,A,Intermitente,0.0,1.46,8,8,1
+P2353,A,Intermitente,1.0,1.46,7,7,1
+P2410,A,Intermitente,1.0,1.46,7,7,1
+P1752,A,Intermitente,3.0,1.45,4,4,1
+P1944,A,Irregular (lumpy),1.0,1.45,7,7,1
+P2209,A,Irregular (lumpy),2.0,1.45,5,5,1
+P2263,A,Intermitente,1.0,1.45,6,6,1
+P2373,A,Intermitente,2.0,1.45,7,7,1
+P2405,A,Intermitente,2.0,1.45,7,7,1
+P2567,A,Intermitente,0.0,1.45,8,8,1
+P1813,A,Intermitente,2.0,1.44,4,4,1
+P2102,A,Intermitente,2.0,1.44,5,5,1
+P2303,A,Irregular (lumpy),3.0,1.44,7,7,1
+P2039,A,Irregular (lumpy),2.0,1.43,5,5,1
+P2117,A,Intermitente,2.0,1.43,6,6,1
+P2239,A,Irregular (lumpy),0.0,1.43,8,8,1
+P2294,A,Intermitente,0.0,1.43,7,7,1
+P2299,A,Intermitente,3.0,1.43,6,6,1
+P2321,A,Intermitente,0.0,1.43,6,6,1
+P2355,A,Intermitente,0.0,1.43,6,6,1
+P2478,A,Irregular (lumpy),1.0,1.43,9,9,1
+P1740,A,Intermitente,0.0,1.42,8,8,1
+P2190,A,Intermitente,3.0,1.42,6,6,1
+P2210,A,Intermitente,2.0,1.42,5,5,1
+P2613,A,Irregular (lumpy),0.0,1.42,8,8,1
+P1770,A,Intermitente,1.0,1.41,4,4,1
+P1956,A,Intermitente,1.0,1.41,4,4,1
+P2017,A,Irregular (lumpy),0.0,1.41,7,7,1
+P2231,A,Intermitente,3.0,1.41,7,7,1
+P2285,A,Intermitente,0.0,1.41,8,8,1
+P2548,A,Intermitente,2.0,1.41,7,7,1
+P2596,A,Intermitente,1.0,1.41,8,8,1
+P1607,A,Intermitente,2.0,1.4,5,5,1
+P1755,A,Intermitente,4.0,1.4,4,4,1
+P1769,A,Intermitente,1.0,1.4,5,5,1
+P2041,A,Intermitente,3.0,1.4,5,5,1
+P2123,A,Intermitente,2.0,1.4,5,5,1
+P2289,A,Intermitente,0.0,1.4,6,6,1
+P2316,A,Intermitente,1.0,1.4,7,7,1
+P2481,A,Intermitente,1.0,1.4,7,7,1
+P2497,A,Irregular (lumpy),0.0,1.4,8,8,1
+P1973,A,Intermitente,4.0,1.39,5,5,1
+P1989,A,Intermitente,2.0,1.39,6,6,1
+P2319,A,Intermitente,1.0,1.39,5,5,1
+P2531,A,Intermitente,0.0,1.39,7,7,1
+P1701,A,Irregular (lumpy),0.0,1.38,7,7,1
+P1748,A,Irregular (lumpy),1.0,1.38,5,5,1
+P2160,A,Irregular (lumpy),1.0,1.38,5,5,1
+P2208,A,Intermitente,1.0,1.38,4,4,1
+P2471,A,Intermitente,1.0,1.38,7,7,1
+P2588,A,Irregular (lumpy),2.0,1.38,7,7,1
+P1673,A,Intermitente,2.0,1.37,4,4,1
+P1692,A,Intermitente,1.0,1.37,5,5,1
+P1900,A,Intermitente,0.0,1.37,5,5,1
+P1957,A,Intermitente,1.0,1.37,5,5,1
+P1975,A,Intermitente,2.0,1.37,5,5,1
+P2194,A,Intermitente,2.0,1.37,6,6,1
+P2409,A,Intermitente,1.0,1.37,7,7,1
+P2549,A,Intermitente,2.0,1.37,7,7,1
+P1765,A,Intermitente,4.0,1.36,5,5,1
+P1830,A,Intermitente,2.0,1.36,6,6,1
+P1971,A,Intermitente,1.0,1.36,7,7,1
+P2274,A,Intermitente,1.0,1.36,7,7,1
+P2315,A,Intermitente,0.0,1.36,5,5,1
+P2663,A,Intermitente,0.0,1.36,8,8,1
+P2468,A,Intermitente,1.0,1.35,7,7,1
+P2523,A,Intermitente,1.0,1.35,7,7,1
+P2572,A,Intermitente,1.0,1.35,8,8,1
+P1577,A,Irregular (lumpy),2.0,1.34,8,8,1
+P1636,A,Intermitente,2.0,1.34,4,4,1
+P2094,A,Intermitente,1.0,1.34,6,6,1
+P2213,A,Intermitente,2.0,1.34,6,6,1
+P2301,A,Intermitente,1.0,1.34,6,6,1
+P2311,A,Irregular (lumpy),0.0,1.34,7,7,1
+P2332,A,Intermitente,2.0,1.34,6,6,1
+P2430,A,Intermitente,0.0,1.34,7,7,1
+P2505,A,Irregular (lumpy),1.0,1.34,8,8,1
+P2570,A,Intermitente,1.0,1.34,8,8,1
+P1696,A,Intermitente,1.0,1.33,4,4,1
+P2399,A,Irregular (lumpy),1.0,1.33,7,7,1
+P2580,A,Irregular (lumpy),0.0,1.33,8,8,1
+P1576,A,Irregular (lumpy),0.0,1.32,7,7,1
+P1886,A,Intermitente,1.0,1.32,5,5,1
+P2259,A,Irregular (lumpy),1.0,1.32,7,7,1
+P2403,A,Irregular (lumpy),2.0,1.32,7,7,1
+P2509,A,Intermitente,0.0,1.32,7,7,1
+P1867,A,Intermitente,2.0,1.31,6,6,1
+P1905,A,Intermitente,2.0,1.31,5,5,1
+P2161,A,Intermitente,2.0,1.31,5,5,1
+P2199,A,Intermitente,2.0,1.31,6,6,1
+P2308,A,Intermitente,0.0,1.31,6,6,1
+P2529,A,Intermitente,0.0,1.31,7,7,1
+P1695,A,Intermitente,4.0,1.3,4,4,1
+P1700,A,Irregular (lumpy),1.0,1.3,6,6,1
+P1772,A,Intermitente,0.0,1.3,7,7,1
+P2196,A,Intermitente,0.0,1.3,8,8,1
+P2214,A,Intermitente,3.0,1.3,7,7,1
+P2250,A,Intermitente,0.0,1.3,7,7,1
+P2482,A,Intermitente,1.0,1.3,6,6,1
+P1746,A,Intermitente,2.0,1.29,4,4,1
+P2148,A,Intermitente,0.0,1.29,5,5,1
+P2236,A,Intermitente,0.0,1.29,7,7,1
+P2246,A,Intermitente,0.0,1.29,6,6,1
+P2356,A,Intermitente,3.0,1.29,7,7,1
+P2464,A,Intermitente,1.0,1.29,7,7,1
+P2534,A,Irregular (lumpy),0.0,1.29,8,8,1
+P2607,A,Irregular (lumpy),1.0,1.29,7,7,1
+P1542,A,Intermitente,3.0,1.28,3,3,1
+P1785,A,Intermitente,0.0,1.28,7,7,1
+P2252,A,Intermitente,0.0,1.28,6,6,1
+P2288,A,Intermitente,2.0,1.28,6,6,1
+P2333,A,Intermitente,1.0,1.28,6,6,1
+P2477,A,Intermitente,0.0,1.28,7,7,1
+P1902,A,Intermitente,0.0,1.27,6,6,1
+P1917,A,Intermitente,1.0,1.27,5,5,1
+P1959,A,Intermitente,1.0,1.27,4,4,1
+P1990,A,Intermitente,1.0,1.27,4,4,1
+P1543,A,Intermitente,1.0,1.26,4,4,1
+P1653,A,Intermitente,1.0,1.26,6,6,1
+P1688,A,Intermitente,2.0,1.26,4,4,1
+P2143,A,Irregular (lumpy),0.0,1.26,7,7,1
+P2465,A,Irregular (lumpy),0.0,1.26,4,4,1
+P1713,A,Intermitente,0.0,1.25,5,5,1
+P1726,A,Intermitente,3.0,1.25,4,4,1
+P1995,A,Intermitente,2.0,1.25,4,4,1
+P2240,A,Intermitente,0.0,1.25,6,6,1
+P2406,A,Intermitente,0.0,1.25,6,6,1
+P2556,A,Intermitente,1.0,1.25,7,7,1
+P2330,A,Intermitente,2.0,1.24,7,7,1
+P2462,A,Irregular (lumpy),0.0,1.24,7,7,1
+P2476,A,Intermitente,1.0,1.24,6,6,1
+P1534,A,Intermitente,0.0,1.23,5,5,1
+P1644,A,Intermitente,3.0,1.23,5,5,1
+P1659,A,Intermitente,2.0,1.23,5,5,1
+P1807,A,Intermitente,2.0,1.23,5,5,1
+P2133,A,Irregular (lumpy),0.0,1.23,7,7,1
+P2186,A,Irregular (lumpy),0.0,1.23,7,7,1
+P2245,A,Irregular (lumpy),0.0,1.23,4,4,1
+P2291,A,Intermitente,1.0,1.23,6,6,1
+P2293,A,Intermitente,0.0,1.23,7,7,1
+P2295,A,Intermitente,1.0,1.23,6,6,1
+P2326,A,Intermitente,2.0,1.23,6,6,1
+P2365,A,Intermitente,0.0,1.23,7,7,1
+P2432,A,Intermitente,2.0,1.23,7,7,1
+P2515,A,Intermitente,0.0,1.23,7,7,1
+P2563,A,Irregular (lumpy),2.0,1.23,7,7,1
+P1587,A,Intermitente,0.0,1.22,4,4,1
+P2090,A,Intermitente,0.0,1.22,6,6,1
+P2459,A,Irregular (lumpy),2.0,1.22,7,7,1
+P2542,A,Irregular (lumpy),1.0,1.22,7,7,1
+P1583,A,Intermitente,0.0,1.21,5,5,1
+P1619,A,Irregular (lumpy),0.0,1.21,6,6,1
+P1955,A,Intermitente,1.0,1.21,5,5,1
+P1962,A,Intermitente,2.0,1.21,4,4,1
+P2069,A,Irregular (lumpy),0.0,1.21,6,6,1
+P2273,A,Intermitente,1.0,1.21,6,6,1
+P2374,A,Irregular (lumpy),0.0,1.21,6,6,1
+P2469,A,Intermitente,1.0,1.21,7,7,1
+P1678,A,Intermitente,2.0,1.2,4,4,1
+P1882,A,Irregular (lumpy),1.0,1.2,6,6,1
+P1907,A,Intermitente,1.0,1.2,4,4,1
+P2112,A,Intermitente,0.0,1.2,6,6,1
+P2189,A,Irregular (lumpy),0.0,1.2,7,7,1
+P2401,A,Intermitente,1.0,1.2,7,7,1
+P2034,A,Intermitente,2.0,1.19,5,5,1
+P2087,A,Intermitente,2.0,1.19,5,5,1
+P2131,A,Irregular (lumpy),0.0,1.19,6,6,1
+P2139,A,Intermitente,3.0,1.19,6,6,1
+P2350,A,Intermitente,0.0,1.19,5,5,1
+P2453,A,Irregular (lumpy),0.0,1.19,7,7,1
+P1582,A,Intermitente,2.0,1.18,4,4,1
+P1798,A,Intermitente,1.0,1.18,5,5,1
+P1873,A,Intermitente,1.0,1.18,5,5,1
+P1953,A,Intermitente,1.0,1.18,5,5,1
+P1984,A,Intermitente,1.0,1.18,5,5,1
+P2451,A,Intermitente,1.0,1.18,7,7,1
+P1520,A,Intermitente,0.0,1.17,4,4,1
+P1553,A,Intermitente,0.0,1.17,5,5,1
+P2033,A,Intermitente,0.0,1.17,5,5,1
+P2264,A,Intermitente,0.0,1.17,6,6,1
+P1703,A,Intermitente,1.0,1.16,5,5,1
+P1729,A,Intermitente,0.0,1.16,4,4,1
+P1994,A,Intermitente,2.0,1.16,4,4,1
+P2187,A,Intermitente,0.0,1.16,7,7,1
+P2207,A,Intermitente,0.0,1.16,6,6,1
+P2267,A,Intermitente,0.0,1.16,6,6,1
+P2590,A,Irregular (lumpy),0.0,1.16,7,7,1
+P1560,A,Intermitente,2.0,1.15,5,5,1
+P1593,A,Intermitente,3.0,1.15,4,4,1
+P1710,A,Intermitente,2.0,1.15,4,4,1
+P1739,A,Intermitente,1.0,1.15,5,5,1
+P1805,A,Intermitente,2.0,1.15,4,4,1
+P2019,A,Intermitente,0.0,1.15,6,6,1
+P2383,A,Intermitente,1.0,1.15,7,7,1
+P1669,A,Intermitente,0.0,1.14,5,5,1
+P1934,A,Intermitente,0.0,1.14,5,5,1
+P2359,A,Intermitente,1.0,1.14,7,7,1
+P2372,A,Irregular (lumpy),0.0,1.14,2,2,1
+P2429,A,Intermitente,0.0,1.14,7,7,1
+P2443,A,Intermitente,1.0,1.14,7,7,1
+P2632,A,Irregular (lumpy),0.0,1.14,6,6,1
+P1533,A,Irregular (lumpy),3.0,1.13,6,6,1
+P1750,A,Intermitente,1.0,1.13,4,4,1
+P1763,A,Intermitente,3.0,1.13,4,4,1
+P1850,A,Intermitente,0.0,1.13,7,7,1
+P2016,A,Intermitente,0.0,1.13,5,5,1
+P2447,A,Intermitente,0.0,1.13,7,7,1
+P2489,A,Intermitente,0.0,1.13,6,6,1
+P1720,A,Intermitente,1.0,1.12,3,3,1
+P1972,A,Intermitente,0.0,1.12,5,5,1
+P2327,A,Irregular (lumpy),1.0,1.12,6,6,1
+P2437,A,Intermitente,1.0,1.12,7,7,1
+P2657,A,Intermitente,0.0,1.12,6,6,1
+P1609,A,Intermitente,1.0,1.11,4,4,1
+P1611,A,Intermitente,0.0,1.11,5,5,1
+P1794,A,Intermitente,2.0,1.11,5,5,1
+P1815,A,Intermitente,0.0,1.11,5,5,1
+P2095,A,Irregular (lumpy),1.0,1.11,6,6,1
+P2367,A,Irregular (lumpy),0.0,1.11,7,7,1
+P2400,A,Intermitente,1.0,1.11,6,6,1
+P2530,A,Intermitente,1.0,1.11,7,7,1
+P2009,A,Intermitente,2.0,1.1,5,5,1
+P2013,A,Intermitente,1.0,1.1,4,4,1
+P2251,A,Irregular (lumpy),1.0,1.1,6,6,1
+P1568,A,Irregular (lumpy),0.0,1.09,6,6,1
+P1901,A,Irregular (lumpy),0.0,1.09,6,6,1
+P1906,A,Intermitente,1.0,1.09,4,4,1
+P2067,A,Irregular (lumpy),2.0,1.09,6,6,1
+P2597,A,Irregular (lumpy),0.0,1.09,4,4,1
+P1916,A,Intermitente,2.0,1.08,4,4,1
+P2228,A,Irregular (lumpy),0.0,1.08,6,6,1
+P2310,A,Irregular (lumpy),0.0,1.08,6,6,1
+P2380,A,Intermitente,0.0,1.08,6,6,1
+P2498,A,Intermitente,0.0,1.08,6,6,1
+P2014,A,Irregular (lumpy),0.0,1.07,6,6,1
+P2121,A,Intermitente,0.0,1.07,6,6,1
+P2152,A,Intermitente,0.0,1.07,6,6,1
+P2200,A,Irregular (lumpy),0.0,1.07,6,6,1
+P2277,A,Intermitente,0.0,1.07,6,6,1
+P1550,A,Intermitente,0.0,1.06,4,4,1
+P2191,A,Irregular (lumpy),1.0,1.06,6,6,1
+P1597,A,Intermitente,1.0,1.05,4,4,1
+P2018,A,Intermitente,0.0,1.05,4,4,1
+P2049,A,Intermitente,0.0,1.05,5,5,1
+P2059,A,Intermitente,2.0,1.05,5,5,1
+P2075,A,Intermitente,1.0,1.05,5,5,1
+P2144,A,Intermitente,1.0,1.05,4,4,1
+P2323,A,Irregular (lumpy),2.0,1.05,6,6,1
+P2671,A,Intermitente,1.0,1.05,6,6,1
+P1586,A,Intermitente,0.0,1.04,4,4,1
+P1639,A,Intermitente,3.0,1.04,4,4,1
+P1841,A,Intermitente,0.0,1.04,4,4,1
+P2163,A,Irregular (lumpy),0.0,1.04,6,6,1
+P2218,A,Irregular (lumpy),2.0,1.04,6,6,1
+P2428,A,Irregular (lumpy),0.0,1.04,6,6,1
+P2460,A,Irregular (lumpy),0.0,1.04,6,6,1
+P2494,A,Irregular (lumpy),2.0,1.04,6,6,1
+P1535,A,Intermitente,0.0,1.03,5,5,1
+P1664,A,Intermitente,1.0,1.03,3,3,1
+P1800,A,Intermitente,1.0,1.03,4,4,1
+P1845,A,Intermitente,2.0,1.03,5,5,1
+P1928,A,Irregular (lumpy),1.0,1.03,6,6,1
+P2038,A,Intermitente,1.0,1.03,5,5,1
+P2158,A,Intermitente,2.0,1.03,5,5,1
+P2249,A,Irregular (lumpy),0.0,1.03,6,6,1
+P2516,A,Irregular (lumpy),0.0,1.03,6,6,1
+P1838,A,Intermitente,1.0,1.02,4,4,1
+P1988,A,Irregular (lumpy),0.0,1.02,6,6,1
+P2022,A,Intermitente,0.0,1.02,5,5,1
+P2043,A,Intermitente,1.0,1.02,5,5,1
+P2073,A,Intermitente,0.0,1.02,6,6,1
+P2212,A,Intermitente,1.0,1.02,6,6,1
+P1849,A,Intermitente,0.0,1.01,5,5,1
+P2461,A,Intermitente,0.0,1.01,6,6,1
+P1741,A,Intermitente,1.0,1.0,5,5,1
+P1837,A,Intermitente,1.0,1.0,4,4,1
+P1904,A,Intermitente,0.0,1.0,5,5,1
+P1963,A,Intermitente,2.0,1.0,5,5,1
+P2057,A,Irregular (lumpy),0.0,1.0,5,5,1
+P2063,A,Intermitente,2.0,1.0,5,5,1
+P2225,A,Intermitente,0.0,1.0,5,5,1
+P2243,A,Intermitente,1.0,1.0,6,6,1
+P1875,A,Intermitente,0.0,0.99,4,4,1
+P1892,A,Irregular (lumpy),3.0,0.99,4,4,1
+P1935,A,Intermitente,2.0,0.99,5,5,1
+P2056,A,Irregular (lumpy),1.0,0.99,4,4,1
+P2445,A,Irregular (lumpy),0.0,0.99,6,6,1
+P1756,A,Intermitente,0.0,0.98,4,4,1
+P1865,A,Intermitente,0.0,0.98,5,5,1
+P1876,A,Intermitente,0.0,0.98,5,5,1
+P1893,A,Intermitente,0.0,0.98,6,6,1
+P1926,A,Intermitente,0.0,0.98,5,5,1
+P1938,A,Intermitente,1.0,0.98,4,4,1
+P2037,A,Irregular (lumpy),0.0,0.98,5,5,1
+P2077,A,Intermitente,0.0,0.98,5,5,1
+P2157,A,Intermitente,1.0,0.98,5,5,1
+P2272,A,Intermitente,0.0,0.98,5,5,1
+P1526,A,Intermitente,1.0,0.97,3,3,1
+P1747,A,Intermitente,0.0,0.97,4,4,1
+P2030,A,Intermitente,3.0,0.97,6,6,1
+P2035,A,Intermitente,0.0,0.97,5,5,1
+P2072,A,Intermitente,0.0,0.97,6,6,1
+P2122,A,Intermitente,0.0,0.97,6,6,1
+P2166,A,Intermitente,0.0,0.97,6,6,1
+P1817,A,Intermitente,2.0,0.96,5,5,1
+P1924,A,Intermitente,0.0,0.96,4,4,1
+P1937,A,Intermitente,0.0,0.96,4,4,1
+P2162,A,Intermitente,0.0,0.96,6,6,1
+P2223,A,Irregular (lumpy),0.0,0.96,5,5,1
+P1767,A,Intermitente,1.0,0.95,5,5,1
+P1819,A,Intermitente,1.0,0.95,4,4,1
+P1853,A,Intermitente,1.0,0.95,5,5,1
+P1927,A,Intermitente,0.0,0.95,5,5,1
+P2096,A,Intermitente,0.0,0.95,6,6,1
+P2115,A,Intermitente,0.0,0.95,5,5,1
+P2168,A,Intermitente,0.0,0.95,5,5,1
+P1766,A,Intermitente,1.0,0.94,3,3,1
+P1797,A,Intermitente,2.0,0.94,4,4,1
+P1839,A,Intermitente,1.0,0.94,4,4,1
+P1884,A,Intermitente,2.0,0.94,5,5,1
+P2002,A,Intermitente,0.0,0.94,5,5,1
+P2192,A,Intermitente,1.0,0.94,5,5,1
+P2302,A,Irregular (lumpy),1.0,0.94,6,6,1
+P1868,A,Intermitente,0.0,0.93,5,5,1
+P2036,A,Irregular (lumpy),0.0,0.93,5,5,1
+P2101,A,Intermitente,2.0,0.93,5,5,1
+P2155,A,Intermitente,1.0,0.93,5,5,1
+P1724,A,Intermitente,0.0,0.92,3,3,1
+P1833,A,Intermitente,0.0,0.92,4,4,1
+P2031,A,Intermitente,0.0,0.92,5,5,1
+P2164,A,Intermitente,1.0,0.92,5,5,1
+P2329,A,Intermitente,0.0,0.92,5,5,1
+P1651,A,Intermitente,1.0,0.91,4,4,1
+P1694,A,Intermitente,1.0,0.91,4,4,1
+P1760,A,Intermitente,1.0,0.91,4,4,1
+P1991,A,Intermitente,0.0,0.91,5,5,1
+P2003,A,Intermitente,1.0,0.91,5,5,1
+P2233,A,Intermitente,0.0,0.91,5,5,1
+P2457,A,Irregular (lumpy),0.0,0.91,5,5,1
+P1661,A,Intermitente,0.0,0.9,4,4,1
+P1869,A,Intermitente,0.0,0.9,5,5,1
+P1932,A,Intermitente,1.0,0.9,5,5,1
+P2008,A,Intermitente,1.0,0.9,5,5,1
+P1680,A,Intermitente,0.0,0.89,4,4,1
+P1761,A,Intermitente,1.0,0.89,4,4,1
+P1835,A,Intermitente,1.0,0.89,4,4,1
+P1929,A,Intermitente,0.0,0.89,4,4,1
+P1964,A,Intermitente,1.0,0.89,5,5,1
+P2261,A,Irregular (lumpy),0.0,0.89,5,5,1
+P1579,A,Intermitente,0.0,0.88,4,4,1
+P1727,A,Intermitente,0.0,0.88,4,4,1
+P1814,A,Intermitente,1.0,0.88,5,5,1
+P2042,A,Intermitente,0.0,0.88,5,5,1
+P2307,A,Irregular (lumpy),0.0,0.88,5,5,1
+P1717,A,Intermitente,0.0,0.87,5,5,1
+P1738,A,Intermitente,1.0,0.87,5,5,1
+P2156,A,Intermitente,0.0,0.87,5,5,1
+P1631,A,Irregular (lumpy),0.0,0.86,5,5,1
+P1697,A,Intermitente,0.0,0.86,4,4,1
+P1559,A,Intermitente,1.0,0.85,4,4,1
+P1575,A,Intermitente,2.0,0.85,4,4,1
+P1745,A,Intermitente,1.0,0.85,4,4,1
+P1799,A,Intermitente,1.0,0.85,4,4,1
+P1877,A,Intermitente,0.0,0.85,5,5,1
+P1554,A,Intermitente,0.0,0.84,4,4,1
+P1562,A,Intermitente,1.0,0.84,4,4,1
+P1836,A,Intermitente,0.0,0.84,4,4,1
+P1961,A,Intermitente,0.0,0.84,5,5,1
+P2015,A,Intermitente,0.0,0.84,5,5,1
+P1548,A,Intermitente,1.0,0.83,4,4,1
+P1637,A,Intermitente,0.0,0.83,4,4,1
+P1666,A,Intermitente,0.0,0.83,4,4,1
+P1716,A,Intermitente,1.0,0.83,3,3,1
+P1742,A,Intermitente,0.0,0.83,4,4,1
+P1896,A,Intermitente,0.0,0.83,4,4,1
+P2412,A,Intermitente,0.0,0.83,5,5,1
+P1569,A,Irregular (lumpy),0.0,0.82,4,4,1
+P1654,A,Intermitente,1.0,0.82,4,4,1
+P1802,A,Irregular (lumpy),0.0,0.82,5,5,1
+P2089,A,Irregular (lumpy),0.0,0.82,3,3,1
+P2669,A,Intermitente,2.0,0.82,3,3,1
+P1531,A,Intermitente,1.0,0.81,3,3,1
+P1671,A,Intermitente,0.0,0.81,4,4,1
+P1758,A,Intermitente,0.0,0.81,4,4,1
+P2080,A,Intermitente,0.0,0.81,4,4,1
+P2229,A,Intermitente,2.0,0.81,5,5,1
+P2454,A,Irregular (lumpy),2.0,0.81,4,4,1
+P2463,A,Irregular (lumpy),0.0,0.81,4,4,1
+P2586,A,Intermitente,0.0,0.81,4,4,1
+P2592,A,Intermitente,0.0,0.81,4,4,1
+P1604,A,Intermitente,0.0,0.8,4,4,1
+P1829,A,Intermitente,0.0,0.8,4,4,1
+P1930,A,Intermitente,0.0,0.8,4,4,1
+P1945,A,Intermitente,0.0,0.8,5,5,1
+P1958,A,Intermitente,0.0,0.8,4,4,1
+P2010,A,Irregular (lumpy),0.0,0.8,5,5,1
+P1645,A,Intermitente,0.0,0.79,3,3,1
+P1667,A,Intermitente,0.0,0.79,4,4,1
+P1786,A,Irregular (lumpy),0.0,0.79,3,3,1
+P2011,A,Intermitente,0.0,0.79,4,4,1
+P2508,A,Irregular (lumpy),0.0,0.79,1,1,1
+P1852,A,Intermitente,1.0,0.78,4,4,1
+P2185,A,Intermitente,0.0,0.78,5,5,1
+P2280,A,Irregular (lumpy),1.0,0.78,3,3,1
+P2382,A,Intermitente,0.0,0.78,5,5,1
+P1606,A,Intermitente,0.0,0.77,4,4,1
+P1997,A,Intermitente,0.0,0.77,4,4,1
+P2339,A,Intermitente,1.0,0.77,4,4,1
+P2524,A,Intermitente,0.0,0.77,4,4,1
+P1558,A,Intermitente,0.0,0.76,4,4,1
+P1751,A,Intermitente,0.0,0.76,4,4,1
+P1806,A,Intermitente,0.0,0.76,4,4,1
+P2097,A,Intermitente,1.0,0.76,5,5,1
+P1728,A,Intermitente,0.0,0.75,4,4,1
+P1808,A,Intermitente,0.0,0.75,4,4,1
+P1809,A,Intermitente,0.0,0.75,4,4,1
+P1910,A,Intermitente,0.0,0.75,4,4,1
+P1960,A,Intermitente,2.0,0.75,4,4,1
+P2219,A,Intermitente,0.0,0.75,4,4,1
+P2370,A,Irregular (lumpy),0.0,0.75,0,0,1
+P1507,A,Intermitente,0.0,0.74,3,3,1
+P1557,A,Intermitente,1.0,0.74,3,3,1
+P1584,A,Irregular (lumpy),0.0,0.74,4,4,1
+P1682,A,Intermitente,0.0,0.74,4,4,1
+P2217,A,Intermitente,1.0,0.74,4,4,1
+P2282,A,Intermitente,1.0,0.74,4,4,1
+P2433,A,Intermitente,0.0,0.74,4,4,1
+P2575,A,Intermitente,0.0,0.74,0,0,1
+P1544,A,Intermitente,0.0,0.73,4,4,1
+P2044,A,Intermitente,0.0,0.73,4,4,1
+P2099,A,Intermitente,0.0,0.73,4,4,1
+P2278,A,Intermitente,1.0,0.73,4,4,1
+P1718,A,Intermitente,0.0,0.72,2,2,1
+P1883,A,Irregular (lumpy),1.0,0.72,4,4,1
+P1952,A,Intermitente,2.0,0.72,4,4,1
+P1985,A,Intermitente,0.0,0.72,4,4,1
+P2242,A,Intermitente,0.0,0.72,4,4,1
+P2269,A,Intermitente,0.0,0.72,4,4,1
+P2408,A,Irregular (lumpy),1.0,0.72,3,3,1
+P2456,A,Intermitente,0.0,0.72,4,4,1
+P1552,A,Intermitente,1.0,0.71,3,3,1
+P2312,A,Intermitente,0.0,0.71,4,4,1
+P1592,A,Intermitente,0.0,0.7,3,3,1
+P1641,A,Intermitente,0.0,0.7,3,3,1
+P1684,A,Irregular (lumpy),1.0,0.7,4,4,1
+P1834,A,Intermitente,0.0,0.7,4,4,1
+P1980,A,Irregular (lumpy),0.0,0.7,1,1,1
+P2082,A,Irregular (lumpy),0.0,0.7,4,4,1
+P2091,A,Irregular (lumpy),0.0,0.7,4,4,1
+P2275,A,Irregular (lumpy),0.0,0.7,4,4,1
+P1549,A,Intermitente,1.0,0.69,3,3,1
+P1674,A,Intermitente,0.0,0.69,4,4,1
+P1911,A,Intermitente,0.0,0.69,4,4,1
+P2446,A,Irregular (lumpy),1.0,0.69,1,1,1
+P2594,A,Irregular (lumpy),0.0,0.69,0,0,1
+P2179,A,Intermitente,0.0,0.68,4,4,1
+P2198,A,Intermitente,0.0,0.68,4,4,1
+P2227,A,Intermitente,0.0,0.68,4,4,1
+P2627,A,Irregular (lumpy),0.0,0.68,0,0,1
+P1508,A,Intermitente,0.0,0.67,3,3,1
+P1657,A,Intermitente,0.0,0.67,4,4,1
+P1780,A,Intermitente,0.0,0.67,2,2,1
+P1879,A,Intermitente,0.0,0.67,4,4,1
+P2120,A,Intermitente,0.0,0.67,4,4,1
+P2145,A,Intermitente,0.0,0.67,4,4,1
+P2357,A,Intermitente,1.0,0.67,2,2,1
+P2377,A,Irregular (lumpy),1.0,0.67,1,1,1
+P1497,A,Intermitente,0.0,0.66,3,3,1
+P1722,A,Intermitente,1.0,0.66,3,3,1
+P2062,A,Intermitente,0.0,0.66,4,4,1
+P2265,A,Irregular (lumpy),1.0,0.66,2,2,1
+P2487,A,Intermitente,0.0,0.66,3,3,1
+P1510,A,Intermitente,0.0,0.65,3,3,1
+P1643,A,Intermitente,1.0,0.65,4,4,1
+P1816,A,Intermitente,1.0,0.65,4,4,1
+P1933,A,Intermitente,0.0,0.65,4,4,1
+P1936,A,Irregular (lumpy),1.0,0.65,4,4,1
+P2040,A,Intermitente,1.0,0.65,4,4,1
+P2053,A,Intermitente,0.0,0.65,4,4,1
+P2055,A,Irregular (lumpy),0.0,0.65,4,4,1
+P2058,A,Intermitente,0.0,0.65,4,4,1
+P2078,A,Intermitente,0.0,0.65,3,3,1
+P2110,A,Intermitente,0.0,0.65,4,4,1
+P2216,A,Irregular (lumpy),0.0,0.65,2,2,1
+P2354,A,Irregular (lumpy),0.0,0.65,1,1,1
+P2427,A,Intermitente,0.0,0.65,0,0,1
+P1551,A,Irregular (lumpy),0.0,0.64,4,4,1
+P1647,A,Intermitente,0.0,0.64,3,3,1
+P1731,A,Intermitente,0.0,0.64,4,4,1
+P1950,A,Irregular (lumpy),0.0,0.64,4,4,1
+P1954,A,Irregular (lumpy),0.0,0.64,3,3,1
+P2385,A,Irregular (lumpy),0.0,0.64,0,0,1
+P2423,A,Intermitente,0.0,0.64,0,0,1
+P1640,A,Intermitente,1.0,0.63,3,3,1
+P1848,A,Irregular (lumpy),0.0,0.63,3,3,1
+P1857,A,Intermitente,0.0,0.63,4,4,1
+P1947,A,Intermitente,0.0,0.63,3,3,1
+P1992,A,Intermitente,1.0,0.63,4,4,1
+P2175,A,Intermitente,0.0,0.63,0,0,1
+P2318,A,Intermitente,0.0,0.63,3,3,1
+P2440,A,Irregular (lumpy),0.0,0.63,1,1,1
+P2544,A,Intermitente,0.0,0.63,1,1,1
+P1966,A,Intermitente,0.0,0.62,4,4,1
+P2167,A,Irregular (lumpy),0.0,0.62,3,3,1
+P2512,A,Irregular (lumpy),0.0,0.62,0,0,1
+P1629,A,Intermitente,0.0,0.61,3,3,1
+P1812,A,Intermitente,0.0,0.61,4,4,1
+P2215,A,Intermitente,0.0,0.61,4,4,1
+P1541,A,Intermitente,0.0,0.6,4,4,1
+P1652,A,Intermitente,1.0,0.6,3,3,1
+P1662,A,Irregular (lumpy),0.0,0.6,4,4,1
+P1723,A,Intermitente,0.0,0.6,4,4,1
+P2050,A,Intermitente,0.0,0.6,3,3,1
+P2071,A,Intermitente,0.0,0.6,3,3,1
+P2349,A,Irregular (lumpy),0.0,0.6,0,0,1
+P2414,A,Intermitente,0.0,0.6,2,2,1
+P1522,A,Irregular (lumpy),0.0,0.59,4,4,1
+P1528,A,Irregular (lumpy),0.0,0.59,4,4,1
+P1529,A,Intermitente,0.0,0.59,3,3,1
+P1626,A,Irregular (lumpy),0.0,0.59,4,4,1
+P1993,A,Intermitente,1.0,0.59,4,4,1
+P2006,A,Intermitente,0.0,0.59,4,4,1
+P1521,A,Intermitente,0.0,0.58,4,4,1
+P1679,A,Intermitente,0.0,0.58,3,3,1
+P1828,A,Irregular (lumpy),1.0,0.58,3,3,1
+P1946,A,Intermitente,0.0,0.58,3,3,1
+P2012,A,Intermitente,0.0,0.58,4,4,1
+P2559,A,Irregular (lumpy),0.0,0.58,0,0,1
+P2621,A,Intermitente,0.0,0.58,0,0,1
+P1801,A,Intermitente,0.0,0.57,3,3,1
+P1811,A,Intermitente,0.0,0.57,1,1,1
+P1635,A,Intermitente,1.0,0.56,3,3,1
+P1707,A,Intermitente,0.0,0.56,3,3,1
+P1719,A,Intermitente,0.0,0.56,3,3,1
+P1736,A,Irregular (lumpy),0.0,0.56,3,3,1
+P1757,A,Intermitente,1.0,0.56,3,3,1
+P1804,A,Intermitente,0.0,0.56,3,3,1
+P1846,A,Intermitente,0.0,0.56,3,3,1
+P1903,A,Intermitente,1.0,0.56,3,3,1
+P2074,A,Irregular (lumpy),0.0,0.56,2,2,1
+P2458,A,Irregular (lumpy),0.0,0.56,1,1,1
+P1642,A,Intermitente,0.0,0.55,3,3,1
+P1648,A,Irregular (lumpy),0.0,0.55,3,3,1
+P1656,A,Intermitente,0.0,0.55,3,3,1
+P1685,A,Intermitente,0.0,0.55,3,3,1
+P1709,A,Intermitente,0.0,0.55,2,2,1
+P1578,A,Intermitente,0.0,0.54,3,3,1
+P1599,A,Intermitente,0.0,0.54,3,3,1
+P1721,A,Intermitente,0.0,0.54,3,3,1
+P1764,A,Intermitente,0.0,0.54,3,3,1
+P1874,A,Intermitente,0.0,0.54,3,3,1
+P1546,A,Intermitente,0.0,0.53,3,3,1
+P1565,A,Intermitente,0.0,0.53,3,3,1
+P1585,A,Intermitente,0.0,0.53,3,3,1
+P1603,A,Intermitente,0.0,0.53,3,3,1
+P1633,A,Intermitente,0.0,0.53,3,3,1
+P1683,A,Intermitente,0.0,0.53,3,3,1
+P1725,A,Intermitente,0.0,0.53,3,3,1
+P1843,A,Intermitente,0.0,0.53,3,3,1
+P1502,A,Intermitente,0.0,0.52,3,3,1
+P1515,A,Intermitente,1.0,0.52,3,3,1
+P1561,A,Intermitente,0.0,0.52,3,3,1
+P1594,A,Intermitente,0.0,0.52,3,3,1
+P1691,A,Intermitente,0.0,0.52,3,3,1
+P1844,A,Intermitente,0.0,0.52,2,2,1
+P1847,A,Intermitente,0.0,0.52,3,3,1
+P1899,A,Intermitente,0.0,0.52,3,3,1
+P1909,A,Intermitente,0.0,0.52,3,3,1
+P2114,A,Intermitente,0.0,0.52,1,1,1
+P2328,A,Intermitente,0.0,0.52,2,2,1
+P2001,A,Irregular (lumpy),0.0,0.51,1,1,1
+P2338,A,Irregular (lumpy),0.0,0.51,0,0,1
+P1498,A,Irregular (lumpy),0.0,0.5,2,2,1
+P1506,A,Intermitente,0.0,0.5,3,3,1
+P1532,A,Intermitente,0.0,0.5,3,3,1
+P1655,A,Irregular (lumpy),0.0,0.5,3,3,1
+P1754,A,Intermitente,0.0,0.5,3,3,1
+P2197,A,Irregular (lumpy),0.0,0.5,2,2,1
+P1650,A,Intermitente,0.0,0.49,3,3,1
+P1663,A,Intermitente,0.0,0.49,3,3,1
+P1759,A,Intermitente,0.0,0.49,3,3,1
+P1504,A,Intermitente,0.0,0.48,3,3,1
+P1519,A,Intermitente,0.0,0.48,3,3,1
+P1527,A,Intermitente,0.0,0.48,3,3,1
+P1555,A,Intermitente,0.0,0.48,3,3,1
+P1634,A,Irregular (lumpy),0.0,0.48,2,2,1
+P2076,A,Intermitente,0.0,0.48,1,1,1
+P2270,A,Intermitente,0.0,0.48,1,1,1
+P2395,A,Intermitente,0.0,0.48,1,1,1
+P1588,A,Intermitente,0.0,0.47,3,3,1
+P1595,A,Irregular (lumpy),0.0,0.47,3,3,1
+P1646,A,Intermitente,0.0,0.47,3,3,1
+P1733,A,Intermitente,0.0,0.47,3,3,1
+P1762,A,Intermitente,0.0,0.47,2,2,1
+P1518,A,Irregular (lumpy),0.0,0.46,3,3,1
+P1677,A,Intermitente,0.0,0.46,3,3,1
+P1986,A,Irregular (lumpy),0.0,0.46,0,0,1
+P2066,A,Intermitente,0.0,0.46,0,0,1
+P1591,A,Intermitente,0.0,0.45,3,3,1
+P1632,A,Intermitente,1.0,0.45,2,2,1
+P1649,A,Intermitente,0.0,0.45,3,3,1
+P1660,A,Intermitente,0.0,0.45,3,3,1
+P1693,A,Intermitente,0.0,0.45,3,3,1
+P1737,A,Intermitente,0.0,0.45,3,3,1
+P1803,A,Intermitente,0.0,0.45,3,3,1
+P1596,A,Intermitente,0.0,0.44,3,3,1
+P1734,A,Intermitente,0.0,0.44,1,1,1
+P1866,A,Intermitente,0.0,0.44,2,2,1
+P1908,A,Intermitente,0.0,0.44,0,0,1
+P2020,A,Intermitente,0.0,0.44,2,2,1
+P2520,A,Intermitente,0.0,0.44,0,0,1
+P1842,A,Intermitente,0.0,0.43,2,2,1
+P1987,A,Irregular (lumpy),0.0,0.43,0,0,1
+P2060,A,Intermitente,0.0,0.43,2,2,1
+P2061,A,Irregular (lumpy),0.0,0.43,0,0,1
+P2085,A,Intermitente,0.0,0.43,0,0,1
+P2124,A,Irregular (lumpy),0.0,0.43,0,0,1
+P1570,A,Intermitente,0.0,0.42,3,3,1
+P1775,A,Intermitente,0.0,0.42,0,0,1
+P1880,A,Intermitente,0.0,0.42,2,2,1
+P1965,A,Intermitente,0.0,0.42,2,2,1
+P2296,A,Irregular (lumpy),0.0,0.42,0,0,1
+P1571,A,Intermitente,0.0,0.41,2,2,1
+P1589,A,Intermitente,0.0,0.41,3,3,1
+P1605,A,Intermitente,0.0,0.41,2,2,1
+P1913,A,Irregular (lumpy),0.0,0.41,1,1,1
+P1523,A,Intermitente,0.0,0.4,3,3,1
+P2051,A,Intermitente,0.0,0.4,2,2,1
+P2320,A,Irregular (lumpy),0.0,0.4,0,0,1
+P1590,A,Intermitente,0.0,0.39,2,2,1
+P1732,A,Intermitente,0.0,0.39,2,2,1
+P1505,A,Intermitente,0.0,0.38,1,1,1
+P1567,A,Intermitente,0.0,0.38,2,2,1
+P1600,A,Irregular (lumpy),0.0,0.38,0,0,1
+P1730,A,Intermitente,0.0,0.38,2,2,1
+P1840,A,Intermitente,0.0,0.38,2,2,1
+P1897,A,Intermitente,0.0,0.38,2,2,1
+P2276,A,Irregular (lumpy),0.0,0.38,0,0,1
+P1503,A,Intermitente,0.0,0.36,2,2,1
+P2604,A,Intermitente,0.0,0.36,0,0,1
+P1563,A,Intermitente,0.0,0.34,2,2,1
+P1675,A,Intermitente,0.0,0.34,2,2,1
+P1676,A,Intermitente,0.0,0.34,1,1,1
+P1735,A,Intermitente,0.0,0.34,1,1,1
+P1509,A,Intermitente,0.0,0.32,1,1,1
+P1511,A,Irregular (lumpy),0.0,0.32,2,2,1
+P1547,A,Intermitente,0.0,0.32,1,1,1
+P1638,A,Intermitente,0.0,0.32,1,1,1
+P1665,A,Intermitente,0.0,0.32,1,1,1
+P2178,A,Intermitente,0.0,0.32,0,0,1
+P1545,A,Intermitente,0.0,0.31,1,1,1
+P1556,A,Intermitente,0.0,0.31,1,1,1
+P1581,A,Intermitente,0.0,0.3,2,2,1
+P1601,A,Irregular (lumpy),0.0,0.3,0,0,1
+P2201,A,Intermitente,0.0,0.26,0,0,1
+P2617,A,Intermitente,0.0,0.25,0,0,1
+P2052,A,Irregular (lumpy),0.0,0.21,0,0,1
+P1389,B,Irregular (lumpy),12.0,4.99,10,10,2
+P1314,B,Intermitente,8.0,4.92,9,9,2
+P1328,B,Intermitente,9.0,4.84,9,9,2
+P1486,B,Irregular (lumpy),0.0,3.92,10,10,2
+P1444,B,Intermitente,4.0,3.65,8,8,2
+P1182,B,Intermitente,5.0,3.64,7,7,2
+P1250,B,Irregular (lumpy),1.0,3.53,8,8,2
+P1335,B,Intermitente,4.0,3.44,7,7,2
+P1237,B,Intermitente,2.0,3.39,7,7,2
+P1183,B,Irregular (lumpy),12.0,3.32,9,9,2
+P1106,B,Intermitente,6.0,3.27,6,6,2
+P1372,B,Intermitente,3.0,3.27,7,7,2
+P1358,B,Intermitente,5.0,3.2,6,6,2
+P1333,B,Intermitente,5.0,3.19,6,6,2
+P1255,B,Intermitente,9.0,3.16,8,8,2
+P1017,B,Intermitente,6.0,3.02,6,6,2
+P1197,B,Intermitente,4.0,3.01,6,6,2
+P1271,B,Intermitente,2.0,2.96,6,6,2
+P1104,B,Intermitente,1.0,2.95,6,6,2
+P1377,B,Intermitente,5.0,2.94,7,7,2
+P1364,B,Intermitente,3.0,2.92,6,6,2
+P1492,B,Intermitente,8.0,2.91,7,7,2
+P1341,B,Intermitente,5.0,2.85,6,6,2
+P1436,B,Intermitente,6.0,2.85,6,6,2
+P1315,B,Intermitente,6.0,2.81,6,6,2
+P1373,B,Intermitente,4.0,2.75,6,6,2
+P1540,B,Intermitente,3.0,2.72,6,6,2
+P0816,B,Intermitente,6.0,2.7,6,6,2
+P1265,B,Intermitente,2.0,2.7,6,6,2
+P1428,B,Intermitente,4.0,2.66,6,6,2
+P1311,B,Irregular (lumpy),2.0,2.65,6,6,2
+P1322,B,Intermitente,4.0,2.64,6,6,2
+P1485,B,Intermitente,5.0,2.56,6,6,2
+P1488,B,Intermitente,2.0,2.54,5,5,2
+P1193,B,Intermitente,5.0,2.52,6,6,2
+P1242,B,Intermitente,3.0,2.52,5,5,2
+P1249,B,Intermitente,5.0,2.45,5,5,2
+P1241,B,Intermitente,3.0,2.42,5,5,2
+P1037,B,Intermitente,2.0,2.35,5,5,2
+P1251,B,Intermitente,0.0,2.35,5,5,2
+P1427,B,Irregular (lumpy),5.0,2.34,7,7,2
+P1491,B,Intermitente,1.0,2.32,6,6,2
+P1324,B,Intermitente,2.0,2.25,5,5,2
+P0930,B,Irregular (lumpy),1.0,2.17,5,5,2
+P1312,B,Intermitente,2.0,2.17,5,5,2
+P1263,B,Intermitente,6.0,2.16,5,5,2
+P1431,B,Intermitente,5.0,2.12,5,5,2
+P1494,B,Intermitente,4.0,2.12,6,6,2
+P1266,B,Intermitente,4.0,2.11,5,5,2
+P1196,B,Intermitente,1.0,2.07,5,5,2
+P0946,B,Intermitente,4.0,2.05,5,5,2
+P1295,B,Intermitente,3.0,2.05,5,5,2
+P1435,B,Intermitente,4.0,2.05,5,5,2
+P1108,B,Intermitente,3.0,2.04,5,5,2
+P1267,B,Intermitente,3.0,2.03,5,5,2
+P1306,B,Intermitente,1.0,2.03,5,5,2
+P1362,B,Intermitente,4.0,2.03,5,5,2
+P1425,B,Intermitente,2.0,2.03,5,5,2
+P1114,B,Intermitente,3.0,2.01,5,5,2
+P1371,B,Intermitente,4.0,2.0,5,5,2
+P1097,B,Intermitente,4.0,1.97,5,5,2
+P1487,B,Intermitente,4.0,1.97,5,5,2
+P1244,B,Intermitente,2.0,1.96,4,4,2
+P1254,B,Irregular (lumpy),5.0,1.96,5,5,2
+P1313,B,Intermitente,3.0,1.95,5,5,2
+P1121,B,Intermitente,2.0,1.89,4,4,2
+P1268,B,Intermitente,1.0,1.82,4,4,2
+P1031,B,Irregular (lumpy),10.0,1.8,7,7,2
+P0722,B,Intermitente,4.0,1.78,4,4,2
+P1374,B,Intermitente,2.0,1.78,4,4,2
+P1234,B,Intermitente,3.0,1.77,5,5,2
+P1307,B,Intermitente,2.0,1.77,4,4,2
+P1326,B,Irregular (lumpy),3.0,1.77,8,8,2
+P1443,B,Intermitente,2.0,1.77,4,4,2
+P1101,B,Intermitente,1.0,1.75,4,4,2
+P1203,B,Intermitente,3.0,1.73,4,4,2
+P1432,B,Intermitente,2.0,1.71,5,5,2
+P1130,B,Intermitente,2.0,1.69,4,4,2
+P1334,B,Intermitente,2.0,1.69,5,5,2
+P1260,B,Intermitente,4.0,1.68,5,5,2
+P1386,B,Intermitente,1.0,1.68,4,4,2
+P1088,B,Intermitente,2.0,1.66,4,4,2
+P1483,B,Irregular (lumpy),0.0,1.65,5,5,2
+P1236,B,Intermitente,0.0,1.63,4,4,2
+P1320,B,Intermitente,2.0,1.63,4,4,2
+P1300,B,Intermitente,0.0,1.6,5,5,2
+P1327,B,Irregular (lumpy),2.0,1.59,6,6,2
+P1384,B,Intermitente,1.0,1.59,4,4,2
+P1493,B,Intermitente,1.0,1.59,5,5,2
+P1430,B,Intermitente,2.0,1.58,5,5,2
+P1256,B,Intermitente,0.0,1.56,4,4,2
+P1317,B,Intermitente,1.0,1.56,4,4,2
+P1206,B,Intermitente,1.0,1.54,4,4,2
+P1129,B,Intermitente,4.0,1.53,4,4,2
+P1359,B,Intermitente,1.0,1.53,4,4,2
+P1366,B,Irregular (lumpy),0.0,1.53,6,6,2
+P1321,B,Intermitente,2.0,1.52,4,4,2
+P1484,B,Irregular (lumpy),5.0,1.52,4,4,2
+P1426,B,Intermitente,0.0,1.51,5,5,2
+P1365,B,Intermitente,2.0,1.5,4,4,2
+P0825,B,Intermitente,1.0,1.48,4,4,2
+P1248,B,Intermitente,0.0,1.48,4,4,2
+P1409,B,Intermitente,3.0,1.48,4,4,2
+P1038,B,Intermitente,2.0,1.45,4,4,2
+P1396,B,Intermitente,1.0,1.45,5,5,2
+P1243,B,Intermitente,2.0,1.43,4,4,2
+P1319,B,Intermitente,0.0,1.43,4,4,2
+P0921,B,Intermitente,3.0,1.42,4,4,2
+P0803,B,Intermitente,1.0,1.41,4,4,2
+P1036,B,Intermitente,2.0,1.41,4,4,2
+P1200,B,Intermitente,3.0,1.41,4,4,2
+P1332,B,Intermitente,0.0,1.4,4,4,2
+P1024,B,Intermitente,1.0,1.39,4,4,2
+P1184,B,Intermitente,2.0,1.36,4,4,2
+P1240,B,Intermitente,1.0,1.36,4,4,2
+P1215,B,Intermitente,1.0,1.35,3,3,2
+P1264,B,Irregular (lumpy),0.0,1.35,5,5,2
+P1380,B,Intermitente,2.0,1.34,4,4,2
+P0916,B,Intermitente,2.0,1.33,3,3,2
+P0917,B,Intermitente,2.0,1.33,3,3,2
+P1471,B,Intermitente,0.0,1.33,5,5,2
+P1489,B,Intermitente,0.0,1.32,4,4,2
+P1378,B,Intermitente,0.0,1.31,5,5,2
+P1448,B,Intermitente,0.0,1.31,6,6,2
+P1525,B,Intermitente,2.0,1.31,4,4,2
+P0927,B,Intermitente,5.0,1.29,5,5,2
+P1231,B,Intermitente,0.0,1.29,4,4,2
+P1517,B,Intermitente,1.0,1.29,4,4,2
+P1279,B,Intermitente,4.0,1.28,3,3,2
+P1304,B,Intermitente,1.0,1.28,4,4,2
+P1355,B,Intermitente,0.0,1.28,4,4,2
+P1292,B,Intermitente,3.0,1.27,3,3,2
+P1441,B,Intermitente,0.0,1.27,4,4,2
+P0964,B,Intermitente,4.0,1.25,3,3,2
+P1006,B,Intermitente,2.0,1.25,3,3,2
+P1098,B,Intermitente,1.0,1.25,3,3,2
+P1356,B,Intermitente,2.0,1.25,3,3,2
+P0817,B,Intermitente,0.0,1.24,3,3,2
+P1091,B,Intermitente,1.0,1.23,3,3,2
+P1110,B,Intermitente,0.0,1.23,3,3,2
+P1325,B,Intermitente,0.0,1.23,4,4,2
+P1221,B,Intermitente,0.0,1.22,4,4,2
+P1252,B,Intermitente,0.0,1.22,4,4,2
+P1259,B,Intermitente,0.0,1.22,4,4,2
+P1392,B,Intermitente,0.0,1.22,7,7,2
+P1406,B,Intermitente,0.0,1.22,4,4,2
+P1439,B,Intermitente,1.0,1.22,3,3,2
+P1224,B,Intermitente,0.0,1.19,5,5,2
+P1303,B,Intermitente,0.0,1.19,4,4,2
+P1403,B,Irregular (lumpy),0.0,1.19,4,4,2
+P1424,B,Intermitente,0.0,1.19,4,4,2
+P1177,B,Intermitente,1.0,1.18,3,3,2
+P1195,B,Intermitente,1.0,1.17,3,3,2
+P0957,B,Intermitente,0.0,1.16,3,3,2
+P0732,B,Intermitente,1.0,1.15,3,3,2
+P0823,B,Intermitente,0.0,1.15,3,3,2
+P1202,B,Intermitente,2.0,1.15,5,5,2
+P0926,B,Intermitente,0.0,1.14,4,4,2
+P1442,B,Intermitente,0.0,1.14,5,5,2
+P0831,B,Intermitente,1.0,1.13,3,3,2
+P0815,B,Intermitente,0.0,1.12,3,3,2
+P0828,B,Irregular (lumpy),0.0,1.12,5,5,2
+P1016,B,Intermitente,2.0,1.12,3,3,2
+P1390,B,Intermitente,0.0,1.12,5,5,2
+P1411,B,Intermitente,0.0,1.12,4,4,2
+P1423,B,Intermitente,1.0,1.12,5,5,2
+P1449,B,Intermitente,0.0,1.12,4,4,2
+P1219,B,Intermitente,1.0,1.1,3,3,2
+P1070,B,Irregular (lumpy),1.0,1.09,4,4,2
+P1458,B,Intermitente,1.0,1.09,4,4,2
+P1194,B,Intermitente,0.0,1.08,4,4,2
+P1229,B,Intermitente,1.0,1.08,3,3,2
+P1280,B,Intermitente,1.0,1.08,3,3,2
+P1382,B,Intermitente,1.0,1.07,3,3,2
+P0913,B,Intermitente,1.0,1.06,3,3,2
+P1383,B,Intermitente,2.0,1.05,4,4,2
+P1524,B,Intermitente,2.0,1.05,4,4,2
+P1310,B,Intermitente,1.0,1.04,3,3,2
+P1257,B,Intermitente,0.0,1.02,3,3,2
+P1290,B,Intermitente,2.0,1.02,3,3,2
+P1302,B,Intermitente,3.0,1.02,4,4,2
+P1189,B,Intermitente,0.0,1.0,3,3,2
+P1308,B,Intermitente,0.0,1.0,4,4,2
+P0739,B,Intermitente,1.0,0.99,3,3,2
+P1270,B,Intermitente,0.0,0.99,4,4,2
+P1408,B,Intermitente,1.0,0.99,5,5,2
+P0919,B,Intermitente,3.0,0.98,3,3,2
+P1013,B,Intermitente,1.0,0.98,3,3,2
+P1050,B,Intermitente,0.0,0.98,3,3,2
+P1191,B,Irregular (lumpy),0.0,0.97,4,4,2
+P1239,B,Intermitente,3.0,0.97,3,3,2
+P1284,B,Intermitente,2.0,0.96,4,4,2
+P1316,B,Intermitente,0.0,0.96,4,4,2
+P1060,B,Intermitente,0.0,0.94,3,3,2
+P1283,B,Intermitente,1.0,0.94,3,3,2
+P1465,B,Intermitente,0.0,0.94,4,4,2
+P0892,B,Intermitente,0.0,0.93,3,3,2
+P1481,B,Irregular (lumpy),1.0,0.93,5,5,2
+P0920,B,Intermitente,1.0,0.92,4,4,2
+P0944,B,Intermitente,0.0,0.92,4,4,2
+P0945,B,Intermitente,0.0,0.92,4,4,2
+P1188,B,Intermitente,1.0,0.92,4,4,2
+P1388,B,Intermitente,0.0,0.92,5,5,2
+P1019,B,Intermitente,0.0,0.91,3,3,2
+P1261,B,Intermitente,0.0,0.91,4,4,2
+P1490,B,Intermitente,0.0,0.91,5,5,2
+P1061,B,Intermitente,0.0,0.9,3,3,2
+P1192,B,Intermitente,1.0,0.9,3,3,2
+P1247,B,Intermitente,0.0,0.9,3,3,2
+P1262,B,Intermitente,1.0,0.9,5,5,2
+P1293,B,Intermitente,3.0,0.9,3,3,2
+P1111,B,Intermitente,3.0,0.89,3,3,2
+P1330,B,Intermitente,1.0,0.86,4,4,2
+P1393,B,Intermitente,1.0,0.86,4,4,2
+P0730,B,Intermitente,0.0,0.85,3,3,2
+P1451,B,Intermitente,0.0,0.85,4,4,2
+P1163,B,Intermitente,0.0,0.84,3,3,2
+P1285,B,Intermitente,3.0,0.84,3,3,2
+P1297,B,Intermitente,2.0,0.84,3,3,2
+P1401,B,Intermitente,2.0,0.84,4,4,2
+P1470,B,Intermitente,0.0,0.84,4,4,2
+P1027,B,Intermitente,0.0,0.83,3,3,2
+P1291,B,Intermitente,0.0,0.83,4,4,2
+P0731,B,Intermitente,0.0,0.82,3,3,2
+P1198,B,Intermitente,1.0,0.82,4,4,2
+P1329,B,Intermitente,0.0,0.82,4,4,2
+P1361,B,Intermitente,1.0,0.82,4,4,2
+P1474,B,Intermitente,2.0,0.82,3,3,2
+P1039,B,Intermitente,1.0,0.81,3,3,2
+P1209,B,Intermitente,0.0,0.81,3,3,2
+P1381,B,Intermitente,0.0,0.81,4,4,2
+P0911,B,Intermitente,2.0,0.8,3,3,2
+P1340,B,Irregular (lumpy),0.0,0.79,5,5,2
+P1438,B,Intermitente,0.0,0.79,3,3,2
+P1445,B,Intermitente,1.0,0.79,3,3,2
+P0843,B,Intermitente,2.0,0.78,2,2,2
+P1123,B,Intermitente,0.0,0.78,3,3,2
+P1398,B,Intermitente,0.0,0.78,4,4,2
+P1232,B,Intermitente,1.0,0.77,4,4,2
+P1418,B,Intermitente,1.0,0.77,4,4,2
+P0811,B,Intermitente,2.0,0.76,2,2,2
+P0874,B,Intermitente,2.0,0.76,2,2,2
+P1199,B,Intermitente,1.0,0.76,4,4,2
+P1225,B,Intermitente,0.0,0.76,3,3,2
+P1391,B,Intermitente,0.0,0.76,2,2,2
+P1077,B,Intermitente,2.0,0.75,3,3,2
+P1360,B,Intermitente,0.0,0.75,4,4,2
+P1397,B,Intermitente,0.0,0.75,3,3,2
+P1414,B,Intermitente,1.0,0.75,3,3,2
+P1347,B,Intermitente,0.0,0.74,3,3,2
+P1447,B,Intermitente,0.0,0.74,4,4,2
+P1294,B,Irregular (lumpy),1.0,0.73,4,4,2
+P1323,B,Irregular (lumpy),0.0,0.73,4,4,2
+P0747,B,Intermitente,1.0,0.72,2,2,2
+P0914,B,Intermitente,1.0,0.72,2,2,2
+P1120,B,Intermitente,1.0,0.71,3,3,2
+P1516,B,Intermitente,0.0,0.71,3,3,2
+P1094,B,Intermitente,2.0,0.7,3,3,2
+P1201,B,Intermitente,0.0,0.7,3,3,2
+P1212,B,Intermitente,1.0,0.7,3,3,2
+P1352,B,Intermitente,2.0,0.7,4,4,2
+P1368,B,Intermitente,0.0,0.7,4,4,2
+P1375,B,Intermitente,0.0,0.7,4,4,2
+P1475,B,Intermitente,1.0,0.7,3,3,2
+P1210,B,Intermitente,1.0,0.69,3,3,2
+P1269,B,Intermitente,1.0,0.69,3,3,2
+P1339,B,Intermitente,0.0,0.69,3,3,2
+P1376,B,Intermitente,0.0,0.69,2,2,2
+P0728,B,Intermitente,1.0,0.68,3,3,2
+P1238,B,Intermitente,0.0,0.68,3,3,2
+P1367,B,Irregular (lumpy),1.0,0.68,4,4,2
+P0744,B,Intermitente,0.0,0.66,3,3,2
+P0894,B,Intermitente,0.0,0.66,2,2,2
+P1119,B,Intermitente,1.0,0.66,3,3,2
+P1286,B,Intermitente,0.0,0.66,4,4,2
+P1387,B,Intermitente,0.0,0.66,4,4,2
+P1419,B,Irregular (lumpy),0.0,0.66,4,4,2
+P1216,B,Intermitente,0.0,0.65,3,3,2
+P1278,B,Intermitente,0.0,0.65,3,3,2
+P1416,B,Intermitente,0.0,0.65,3,3,2
+P1480,B,Intermitente,0.0,0.65,3,3,2
+P0819,B,Intermitente,2.0,0.64,2,2,2
+P1217,B,Intermitente,0.0,0.64,3,3,2
+P0751,B,Intermitente,1.0,0.63,2,2,2
+P0807,B,Intermitente,1.0,0.63,2,2,2
+P1033,B,Intermitente,0.0,0.63,3,3,2
+P1092,B,Intermitente,1.0,0.63,2,2,2
+P1331,B,Intermitente,1.0,0.63,3,3,2
+P1433,B,Intermitente,1.0,0.63,4,4,2
+P1213,B,Intermitente,0.0,0.62,4,4,2
+P1399,B,Intermitente,0.0,0.62,3,3,2
+P1400,B,Intermitente,0.0,0.62,3,3,2
+P1450,B,Intermitente,0.0,0.62,3,3,2
+P1095,B,Intermitente,1.0,0.61,3,3,2
+P1140,B,Intermitente,0.0,0.61,3,3,2
+P1145,B,Intermitente,0.0,0.61,4,4,2
+P1351,B,Intermitente,0.0,0.61,3,3,2
+P1461,B,Intermitente,0.0,0.61,3,3,2
+P1218,B,Intermitente,0.0,0.6,3,3,2
+P0741,B,Irregular (lumpy),0.0,0.59,3,3,2
+P0838,B,Intermitente,1.0,0.59,2,2,2
+P0933,B,Intermitente,0.0,0.59,4,4,2
+P1007,B,Intermitente,0.0,0.59,4,4,2
+P1096,B,Intermitente,1.0,0.59,2,2,2
+P1235,B,Intermitente,1.0,0.59,2,2,2
+P1350,B,Intermitente,1.0,0.59,3,3,2
+P1455,B,Intermitente,0.0,0.59,3,3,2
+P1469,B,Intermitente,0.0,0.59,4,4,2
+P1479,B,Intermitente,0.0,0.59,3,3,2
+P0738,B,Intermitente,0.0,0.58,2,2,2
+P1023,B,Intermitente,3.0,0.58,3,3,2
+P1168,B,Intermitente,1.0,0.58,2,2,2
+P1205,B,Intermitente,0.0,0.58,3,3,2
+P1477,B,Intermitente,1.0,0.58,3,3,2
+P0912,B,Intermitente,1.0,0.57,3,3,2
+P1223,B,Intermitente,0.0,0.57,3,3,2
+P1230,B,Intermitente,0.0,0.57,3,3,2
+P1276,B,Intermitente,1.0,0.57,3,3,2
+P1299,B,Intermitente,0.0,0.57,3,3,2
+P1282,B,Intermitente,1.0,0.56,3,3,2
+P1413,B,Intermitente,1.0,0.56,3,3,2
+P0733,B,Intermitente,0.0,0.55,2,2,2
+P1011,B,Intermitente,0.0,0.55,2,2,2
+P0898,B,Intermitente,0.0,0.54,2,2,2
+P1165,B,Intermitente,1.0,0.54,3,3,2
+P1274,B,Intermitente,0.0,0.54,3,3,2
+P1472,B,Intermitente,0.0,0.54,3,3,2
+P0901,B,Intermitente,0.0,0.53,2,2,2
+P1042,B,Intermitente,0.0,0.53,3,3,2
+P1253,B,Intermitente,0.0,0.53,2,2,2
+P1287,B,Intermitente,0.0,0.53,3,3,2
+P1301,B,Intermitente,0.0,0.53,3,3,2
+P1348,B,Intermitente,0.0,0.53,3,3,2
+P1363,B,Intermitente,0.0,0.53,3,3,2
+P0813,B,Intermitente,0.0,0.52,2,2,2
+P1175,B,Intermitente,1.0,0.52,2,2,2
+P1228,B,Intermitente,0.0,0.52,3,3,2
+P0723,B,Intermitente,0.0,0.51,3,3,2
+P0976,B,Intermitente,1.0,0.51,2,2,2
+P1087,B,Intermitente,0.0,0.51,3,3,2
+P1412,B,Irregular (lumpy),0.0,0.51,3,3,2
+P1440,B,Irregular (lumpy),1.0,0.51,3,3,2
+P1456,B,Intermitente,0.0,0.51,3,3,2
+P1473,B,Intermitente,0.0,0.51,3,3,2
+P1379,B,Intermitente,0.0,0.5,1,1,2
+P1385,B,Intermitente,0.0,0.5,3,3,2
+P1395,B,Intermitente,1.0,0.5,3,3,2
+P1405,B,Intermitente,0.0,0.5,3,3,2
+P0902,B,Intermitente,0.0,0.49,2,2,2
+P1086,B,Intermitente,2.0,0.49,2,2,2
+P1338,B,Intermitente,0.0,0.49,3,3,2
+P1417,B,Intermitente,0.0,0.49,3,3,2
+P0955,B,Intermitente,0.0,0.48,2,2,2
+P1020,B,Intermitente,1.0,0.48,2,2,2
+P0814,B,Intermitente,0.0,0.47,2,2,2
+P1208,B,Intermitente,0.0,0.47,3,3,2
+P1220,B,Intermitente,0.0,0.47,3,3,2
+P1222,B,Intermitente,0.0,0.47,3,3,2
+P1233,B,Intermitente,0.0,0.47,3,3,2
+P1402,B,Intermitente,0.0,0.47,3,3,2
+P1407,B,Intermitente,0.0,0.47,3,3,2
+P1454,B,Intermitente,1.0,0.47,3,3,2
+P1459,B,Intermitente,1.0,0.47,3,3,2
+P1149,B,Intermitente,1.0,0.46,2,2,2
+P1277,B,Intermitente,0.0,0.46,3,3,2
+P1357,B,Intermitente,0.0,0.46,3,3,2
+P0749,B,Intermitente,0.0,0.45,2,2,2
+P1146,B,Intermitente,2.0,0.45,2,2,2
+P1309,B,Intermitente,0.0,0.45,3,3,2
+P1318,B,Irregular (lumpy),0.0,0.45,3,3,2
+P1466,B,Intermitente,0.0,0.45,3,3,2
+P1468,B,Intermitente,0.0,0.45,3,3,2
+P0753,B,Intermitente,1.0,0.44,2,2,2
+P0939,B,Intermitente,0.0,0.44,3,3,2
+P1226,B,Intermitente,0.0,0.44,3,3,2
+P1345,B,Intermitente,0.0,0.44,2,2,2
+P1404,B,Intermitente,0.0,0.44,3,3,2
+P1452,B,Intermitente,0.0,0.44,3,3,2
+P1476,B,Intermitente,0.0,0.44,3,3,2
+P1513,B,Intermitente,0.0,0.44,3,3,2
+P0810,B,Intermitente,0.0,0.43,2,2,2
+P1457,B,Intermitente,0.0,0.43,3,3,2
+P1463,B,Irregular (lumpy),0.0,0.43,3,3,2
+P0754,B,Intermitente,0.0,0.42,2,2,2
+P1281,B,Intermitente,0.0,0.42,3,3,2
+P1289,B,Intermitente,0.0,0.42,3,3,2
+P1434,B,Irregular (lumpy),0.0,0.42,1,1,2
+P1462,B,Intermitente,0.0,0.42,3,3,2
+P0748,B,Intermitente,0.0,0.41,2,2,2
+P0757,B,Intermitente,1.0,0.41,2,2,2
+P0759,B,Intermitente,1.0,0.41,2,2,2
+P0841,B,Intermitente,0.0,0.41,3,3,2
+P0851,B,Intermitente,1.0,0.41,2,2,2
+P1109,B,Intermitente,0.0,0.41,3,3,2
+P1298,B,Intermitente,0.0,0.41,3,3,2
+P0801,B,Intermitente,1.0,0.4,2,2,2
+P0826,B,Intermitente,0.0,0.4,2,2,2
+P1043,B,Intermitente,0.0,0.4,3,3,2
+P1207,B,Intermitente,0.0,0.4,2,2,2
+P0907,B,Intermitente,0.0,0.39,2,2,2
+P0984,B,Intermitente,0.0,0.39,2,2,2
+P1008,B,Intermitente,0.0,0.39,2,2,2
+P1047,B,Intermitente,1.0,0.39,2,2,2
+P1349,B,Intermitente,0.0,0.39,2,2,2
+P1512,B,Intermitente,0.0,0.39,2,2,2
+P1514,B,Intermitente,0.0,0.39,2,2,2
+P1055,B,Intermitente,0.0,0.38,2,2,2
+P1143,B,Intermitente,2.0,0.38,2,2,2
+P1157,B,Intermitente,1.0,0.38,2,2,2
+P1214,B,Intermitente,0.0,0.38,2,2,2
+P1273,B,Intermitente,0.0,0.38,2,2,2
+P1296,B,Intermitente,0.0,0.38,2,2,2
+P1539,B,Irregular (lumpy),0.0,0.38,0,0,2
+P0743,B,Intermitente,1.0,0.37,2,2,2
+P0858,B,Intermitente,2.0,0.37,2,2,2
+P0895,B,Intermitente,1.0,0.37,2,2,2
+P0959,B,Intermitente,0.0,0.37,2,2,2
+P0972,B,Intermitente,0.0,0.37,2,2,2
+P0822,B,Intermitente,0.0,0.36,2,2,2
+P0836,B,Intermitente,0.0,0.36,2,2,2
+P0988,B,Intermitente,0.0,0.36,2,2,2
+P1160,B,Intermitente,1.0,0.36,2,2,2
+P1421,B,Intermitente,0.0,0.36,2,2,2
+P1453,B,Intermitente,0.0,0.36,2,2,2
+P0868,B,Intermitente,1.0,0.35,2,2,2
+P1040,B,Intermitente,1.0,0.35,2,2,2
+P1162,B,Intermitente,1.0,0.35,2,2,2
+P1343,B,Intermitente,0.0,0.35,2,2,2
+P1394,B,Intermitente,0.0,0.35,2,2,2
+P1437,B,Intermitente,0.0,0.35,2,2,2
+P1446,B,Intermitente,0.0,0.35,2,2,2
+P0725,B,Irregular (lumpy),1.0,0.34,2,2,2
+P1179,B,Intermitente,0.0,0.34,2,2,2
+P1346,B,Intermitente,0.0,0.34,2,2,2
+P1420,B,Intermitente,0.0,0.34,2,2,2
+P0776,B,Intermitente,0.0,0.33,2,2,2
+P0847,B,Irregular (lumpy),1.0,0.33,2,2,2
+P0975,B,Intermitente,0.0,0.33,2,2,2
+P0977,B,Intermitente,2.0,0.33,2,2,2
+P0998,B,Intermitente,0.0,0.33,2,2,2
+P1078,B,Intermitente,0.0,0.33,2,2,2
+P1460,B,Intermitente,0.0,0.33,2,2,2
+P1464,B,Intermitente,0.0,0.33,2,2,2
+P0793,B,Intermitente,0.0,0.32,2,2,2
+P0859,B,Intermitente,1.0,0.32,2,2,2
+P0910,B,Intermitente,0.0,0.32,2,2,2
+P1051,B,Intermitente,1.0,0.32,2,2,2
+P1115,B,Intermitente,0.0,0.32,2,2,2
+P1131,B,Intermitente,1.0,0.32,2,2,2
+P1337,B,Intermitente,0.0,0.32,1,1,2
+P1353,B,Intermitente,0.0,0.32,2,2,2
+P1354,B,Intermitente,0.0,0.32,2,2,2
+P1410,B,Intermitente,0.0,0.32,2,2,2
+P1467,B,Irregular (lumpy),0.0,0.32,1,1,2
+P0829,B,Intermitente,0.0,0.31,2,2,2
+P0938,B,Intermitente,1.0,0.31,2,2,2
+P0967,B,Intermitente,0.0,0.31,2,2,2
+P1126,B,Intermitente,0.0,0.31,2,2,2
+P1026,B,Intermitente,0.0,0.3,2,2,2
+P1099,B,Intermitente,0.0,0.3,2,2,2
+P1138,B,Intermitente,0.0,0.3,2,2,2
+P1166,B,Intermitente,0.0,0.3,2,2,2
+P1415,B,Intermitente,0.0,0.3,1,1,2
+P1530,B,Intermitente,0.0,0.3,2,2,2
+P0953,B,Intermitente,0.0,0.29,0,0,2
+P1032,B,Intermitente,1.0,0.29,2,2,2
+P1064,B,Intermitente,1.0,0.29,2,2,2
+P1073,B,Intermitente,1.0,0.29,2,2,2
+P1083,B,Intermitente,0.0,0.29,2,2,2
+P1144,B,Intermitente,0.0,0.29,2,2,2
+P1147,B,Intermitente,0.0,0.29,2,2,2
+P1211,B,Intermitente,0.0,0.29,2,2,2
+P1272,B,Intermitente,0.0,0.29,1,1,2
+P1275,B,Intermitente,0.0,0.29,1,1,2
+P0729,B,Intermitente,0.0,0.28,2,2,2
+P1068,B,Intermitente,0.0,0.28,2,2,2
+P1139,B,Intermitente,0.0,0.28,2,2,2
+P1148,B,Intermitente,0.0,0.28,2,2,2
+P1174,B,Intermitente,0.0,0.28,0,0,2
+P0758,B,Intermitente,0.0,0.27,2,2,2
+P0835,B,Intermitente,0.0,0.27,2,2,2
+P0856,B,Intermitente,0.0,0.27,2,2,2
+P0857,B,Intermitente,0.0,0.27,2,2,2
+P0867,B,Intermitente,0.0,0.27,2,2,2
+P0904,B,Intermitente,0.0,0.27,2,2,2
+P0935,B,Intermitente,0.0,0.27,2,2,2
+P0992,B,Intermitente,0.0,0.27,1,1,2
+P1057,B,Intermitente,0.0,0.27,2,2,2
+P1065,B,Intermitente,0.0,0.27,2,2,2
+P1084,B,Intermitente,0.0,0.27,1,1,2
+P1153,B,Intermitente,0.0,0.27,2,2,2
+P1164,B,Intermitente,0.0,0.27,1,1,2
+P1258,B,Intermitente,0.0,0.27,1,1,2
+P1305,B,Intermitente,0.0,0.27,0,0,2
+P1336,B,Intermitente,0.0,0.27,1,1,2
+P0745,B,Intermitente,0.0,0.26,2,2,2
+P0802,B,Intermitente,0.0,0.26,2,2,2
+P0806,B,Intermitente,0.0,0.26,2,2,2
+P0842,B,Intermitente,0.0,0.26,2,2,2
+P0853,B,Intermitente,0.0,0.26,2,2,2
+P0878,B,Intermitente,0.0,0.26,1,1,2
+P0886,B,Intermitente,0.0,0.26,1,1,2
+P1134,B,Intermitente,0.0,0.26,1,1,2
+P1344,B,Intermitente,0.0,0.26,0,0,2
+P0827,B,Irregular (lumpy),0.0,0.25,2,2,2
+P0839,B,Intermitente,0.0,0.25,2,2,2
+P0848,B,Intermitente,0.0,0.25,1,1,2
+P0852,B,Intermitente,0.0,0.25,2,2,2
+P0863,B,Intermitente,0.0,0.25,2,2,2
+P0903,B,Intermitente,0.0,0.25,2,2,2
+P1044,B,Intermitente,0.0,0.25,2,2,2
+P1204,B,Irregular (lumpy),0.0,0.25,0,0,2
+P1227,B,Irregular (lumpy),0.0,0.25,0,0,2
+P1288,B,Intermitente,0.0,0.25,1,1,2
+P0869,B,Intermitente,0.0,0.24,2,2,2
+P0873,B,Intermitente,0.0,0.24,2,2,2
+P0883,B,Intermitente,0.0,0.24,2,2,2
+P0890,B,Intermitente,0.0,0.24,2,2,2
+P0934,B,Intermitente,0.0,0.24,2,2,2
+P0958,B,Intermitente,0.0,0.24,2,2,2
+P0968,B,Intermitente,0.0,0.24,2,2,2
+P0990,B,Intermitente,0.0,0.24,1,1,2
+P0994,B,Intermitente,0.0,0.24,2,2,2
+P1079,B,Intermitente,0.0,0.24,1,1,2
+P1116,B,Intermitente,0.0,0.24,2,2,2
+P0854,B,Intermitente,0.0,0.23,2,2,2
+P0980,B,Irregular (lumpy),0.0,0.23,1,1,2
+P1018,B,Irregular (lumpy),0.0,0.23,1,1,2
+P1074,B,Intermitente,0.0,0.23,1,1,2
+P1075,B,Intermitente,0.0,0.23,1,1,2
+P1190,B,Intermitente,0.0,0.23,1,1,2
+P0735,B,Intermitente,0.0,0.22,1,1,2
+P0864,B,Intermitente,0.0,0.22,1,1,2
+P0870,B,Intermitente,0.0,0.22,1,1,2
+P0922,B,Intermitente,0.0,0.22,1,1,2
+P0952,B,Intermitente,0.0,0.22,1,1,2
+P0956,B,Intermitente,0.0,0.22,1,1,2
+P0989,B,Intermitente,0.0,0.22,1,1,2
+P1022,B,Intermitente,0.0,0.22,1,1,2
+P1071,B,Intermitente,0.0,0.22,1,1,2
+P1117,B,Intermitente,0.0,0.22,1,1,2
+P1133,B,Irregular (lumpy),0.0,0.22,0,0,2
+P1342,B,Intermitente,0.0,0.22,0,0,2
+P0850,B,Intermitente,0.0,0.21,1,1,2
+P0865,B,Intermitente,0.0,0.21,1,1,2
+P0877,B,Intermitente,0.0,0.21,1,1,2
+P0885,B,Intermitente,0.0,0.21,1,1,2
+P1045,B,Intermitente,0.0,0.21,1,1,2
+P1113,B,Intermitente,0.0,0.21,1,1,2
+P1136,B,Intermitente,0.0,0.21,1,1,2
+P1161,B,Intermitente,0.0,0.21,1,1,2
+P1169,B,Irregular (lumpy),0.0,0.21,0,0,2
+P0792,B,Intermitente,0.0,0.2,1,1,2
+P0804,B,Intermitente,0.0,0.2,1,1,2
+P0808,B,Intermitente,0.0,0.2,1,1,2
+P0824,B,Intermitente,0.0,0.2,1,1,2
+P0844,B,Intermitente,0.0,0.2,1,1,2
+P0860,B,Intermitente,0.0,0.2,1,1,2
+P0862,B,Intermitente,0.0,0.2,1,1,2
+P0871,B,Intermitente,0.0,0.2,1,1,2
+P0875,B,Intermitente,0.0,0.2,1,1,2
+P1028,B,Intermitente,0.0,0.2,1,1,2
+P1052,B,Irregular (lumpy),0.0,0.2,0,0,2
+P1056,B,Intermitente,0.0,0.2,1,1,2
+P1058,B,Intermitente,0.0,0.2,1,1,2
+P1158,B,Intermitente,0.0,0.2,1,1,2
+P0879,B,Intermitente,0.0,0.19,1,1,2
+P0887,B,Intermitente,0.0,0.19,1,1,2
+P0889,B,Intermitente,0.0,0.19,1,1,2
+P0937,B,Intermitente,0.0,0.19,1,1,2
+P0962,B,Intermitente,0.0,0.19,1,1,2
+P1054,B,Intermitente,0.0,0.19,1,1,2
+P0932,B,Intermitente,0.0,0.18,0,0,2
+P0954,B,Intermitente,0.0,0.18,1,1,2
+P0997,B,Intermitente,0.0,0.18,1,1,2
+P1067,B,Intermitente,0.0,0.18,1,1,2
+P1082,B,Intermitente,0.0,0.18,1,1,2
+P0755,B,Intermitente,0.0,0.17,1,1,2
+P0784,B,Intermitente,0.0,0.17,1,1,2
+P0963,B,Intermitente,0.0,0.17,0,0,2
+P0970,B,Intermitente,0.0,0.17,1,1,2
+P0979,B,Intermitente,0.0,0.17,1,1,2
+P0995,B,Intermitente,0.0,0.17,1,1,2
+P0996,B,Intermitente,0.0,0.17,1,1,2
+P1001,B,Intermitente,0.0,0.17,0,0,2
+P1046,B,Intermitente,0.0,0.17,1,1,2
+P1062,B,Intermitente,0.0,0.17,0,0,2
+P1085,B,Intermitente,0.0,0.17,1,1,2
+P0721,B,Intermitente,0.0,0.16,1,1,2
+P0734,B,Intermitente,0.0,0.16,1,1,2
+P0736,B,Intermitente,0.0,0.16,1,1,2
+P0740,B,Intermitente,0.0,0.16,1,1,2
+P0746,B,Intermitente,0.0,0.16,1,1,2
+P0756,B,Intermitente,0.0,0.16,1,1,2
+P0761,B,Intermitente,0.0,0.16,1,1,2
+P0785,B,Intermitente,0.0,0.16,1,1,2
+P0786,B,Intermitente,0.0,0.16,1,1,2
+P0788,B,Intermitente,0.0,0.16,1,1,2
+P0795,B,Intermitente,0.0,0.16,1,1,2
+P0818,B,Intermitente,0.0,0.16,1,1,2
+P0840,B,Intermitente,0.0,0.16,1,1,2
+P0845,B,Intermitente,0.0,0.16,0,0,2
+P0866,B,Intermitente,0.0,0.16,0,0,2
+P0881,B,Intermitente,0.0,0.16,1,1,2
+P0884,B,Intermitente,0.0,0.16,0,0,2
+P0893,B,Intermitente,0.0,0.16,0,0,2
+P0960,B,Intermitente,0.0,0.16,1,1,2
+P0982,B,Intermitente,0.0,0.16,1,1,2
+P1063,B,Intermitente,0.0,0.16,0,0,2
+P1122,B,Intermitente,0.0,0.16,0,0,2
+P1127,B,Intermitente,0.0,0.16,0,0,2
+P1167,B,Intermitente,0.0,0.16,1,1,2
+P1173,B,Intermitente,0.0,0.16,1,1,2
+P0787,B,Intermitente,0.0,0.15,0,0,2
+P0790,B,Intermitente,0.0,0.15,1,1,2
+P0794,B,Intermitente,0.0,0.15,0,0,2
+P0837,B,Irregular (lumpy),0.0,0.15,0,0,2
+P0849,B,Intermitente,0.0,0.15,1,1,2
+P0880,B,Intermitente,0.0,0.15,0,0,2
+P0882,B,Intermitente,0.0,0.15,1,1,2
+P0888,B,Intermitente,0.0,0.15,1,1,2
+P0891,B,Intermitente,0.0,0.15,0,0,2
+P0897,B,Intermitente,0.0,0.15,1,1,2
+P0936,B,Irregular (lumpy),0.0,0.15,0,0,2
+P0971,B,Intermitente,0.0,0.15,1,1,2
+P0981,B,Intermitente,0.0,0.15,0,0,2
+P1066,B,Intermitente,0.0,0.15,1,1,2
+P1128,B,Intermitente,0.0,0.15,0,0,2
+P1141,B,Intermitente,0.0,0.15,0,0,2
+P1150,B,Intermitente,0.0,0.15,0,0,2
+P0742,B,Intermitente,0.0,0.14,0,0,2
+P0789,B,Intermitente,0.0,0.14,0,0,2
+P0791,B,Intermitente,0.0,0.14,0,0,2
+P0846,B,Intermitente,0.0,0.14,0,0,2
+P0855,B,Intermitente,0.0,0.14,0,0,2
+P0861,B,Intermitente,0.0,0.14,1,1,2
+P0872,B,Intermitente,0.0,0.14,0,0,2
+P0876,B,Intermitente,0.0,0.14,0,0,2
+P0900,B,Intermitente,0.0,0.14,0,0,2
+P0923,B,Intermitente,0.0,0.14,0,0,2
+P0924,B,Intermitente,0.0,0.14,0,0,2
+P0950,B,Intermitente,0.0,0.14,0,0,2
+P0951,B,Intermitente,0.0,0.14,1,1,2
+P0961,B,Intermitente,0.0,0.14,0,0,2
+P0973,B,Irregular (lumpy),0.0,0.14,0,0,2
+P0974,B,Intermitente,0.0,0.14,0,0,2
+P0983,B,Intermitente,0.0,0.14,0,0,2
+P0985,B,Intermitente,0.0,0.14,0,0,2
+P0987,B,Intermitente,0.0,0.14,0,0,2
+P0991,B,Intermitente,0.0,0.14,0,0,2
+P0993,B,Intermitente,0.0,0.14,0,0,2
+P0999,B,Intermitente,0.0,0.14,0,0,2
+P1004,B,Intermitente,0.0,0.14,0,0,2
+P1005,B,Intermitente,0.0,0.14,0,0,2
+P1009,B,Intermitente,0.0,0.14,0,0,2
+P1059,B,Intermitente,0.0,0.14,0,0,2
+P1069,B,Irregular (lumpy),0.0,0.14,0,0,2
+P1093,B,Intermitente,0.0,0.14,0,0,2
+P1151,B,Irregular (lumpy),0.0,0.14,0,0,2
+P0965,B,Intermitente,0.0,0.13,0,0,2
+P1003,B,Intermitente,0.0,0.13,1,1,2
+P1010,B,Intermitente,0.0,0.13,0,0,2
+P1025,B,Intermitente,0.0,0.13,0,0,2
+P1041,B,Intermitente,0.0,0.13,1,1,2
+P1048,B,Intermitente,0.0,0.13,0,0,2
+P1076,B,Intermitente,0.0,0.13,0,0,2
+P1080,B,Intermitente,0.0,0.13,0,0,2
+P1081,B,Intermitente,0.0,0.13,0,0,2
+P1090,B,Intermitente,0.0,0.13,0,0,2
+P1185,B,Intermitente,0.0,0.13,0,0,2
+P0966,B,Intermitente,0.0,0.12,0,0,2
+P0969,B,Intermitente,0.0,0.12,0,0,2
+P0978,B,Intermitente,0.0,0.12,0,0,2
+P0986,B,Intermitente,0.0,0.12,0,0,2
+P1000,B,Intermitente,0.0,0.12,0,0,2
+P1002,B,Intermitente,0.0,0.12,0,0,2
+P1029,B,Intermitente,0.0,0.12,0,0,2
+P1072,B,Intermitente,0.0,0.12,0,0,2
+P1089,B,Intermitente,0.0,0.12,0,0,2
+P1125,B,Intermitente,0.0,0.12,0,0,2
+P1132,B,Intermitente,0.0,0.12,0,0,2
+P1135,B,Intermitente,0.0,0.12,0,0,2
+P1137,B,Intermitente,0.0,0.12,0,0,2
+P1152,B,Intermitente,0.0,0.12,0,0,2
+P1154,B,Intermitente,0.0,0.12,0,0,2
+P1171,B,Irregular (lumpy),0.0,0.12,0,0,2
+P1180,B,Intermitente,0.0,0.12,0,0,2
+P0925,B,Intermitente,0.0,0.11,0,0,2
+P0928,B,Intermitente,0.0,0.11,0,0,2
+P0929,B,Intermitente,0.0,0.11,0,0,2
+P0931,B,Intermitente,0.0,0.11,0,0,2
+P0943,B,Intermitente,0.0,0.11,0,0,2
+P1053,B,Intermitente,0.0,0.11,0,0,2
+P1142,B,Intermitente,0.0,0.1,0,0,2
+P1155,B,Intermitente,0.0,0.1,0,0,2
+P1156,B,Intermitente,0.0,0.1,0,0,2
+P1159,B,Intermitente,0.0,0.1,0,0,2
+P0570,C,Intermitente,6.0,2.73,6,6,3
+P0596,C,Intermitente,5.0,2.01,5,5,3
+P0709,C,Intermitente,2.0,1.75,4,4,3
+P0713,C,Intermitente,2.0,1.65,4,4,3
+P0631,C,Intermitente,2.0,1.4,4,4,3
+P0450,C,Intermitente,1.0,1.39,4,4,3
+P0627,C,Intermitente,1.0,1.22,4,4,3
+P0678,C,Intermitente,1.0,1.18,3,3,3
+P0508,C,Intermitente,3.0,1.15,3,3,3
+P0619,C,Intermitente,3.0,1.15,3,3,3
+P0459,C,Intermitente,2.0,1.09,3,3,3
+P0703,C,Intermitente,1.0,1.04,3,3,3
+P0646,C,Intermitente,3.0,1.01,3,3,3
+P0435,C,Intermitente,2.0,0.96,3,3,3
+P0592,C,Intermitente,0.0,0.92,3,3,3
+P0122,C,Intermitente,1.0,0.91,3,3,3
+P0710,C,Intermitente,0.0,0.9,3,3,3
+P0152,C,Intermitente,2.0,0.89,3,3,3
+P0688,C,Intermitente,3.0,0.89,3,3,3
+P0477,C,Intermitente,1.0,0.88,3,3,3
+P0771,C,Intermitente,1.0,0.88,3,3,3
+P0330,C,Intermitente,2.0,0.87,3,3,3
+P0318,C,Intermitente,2.0,0.85,3,3,3
+P0485,C,Intermitente,3.0,0.83,3,3,3
+P0719,C,Intermitente,2.0,0.79,3,3,3
+P0765,C,Intermitente,1.0,0.78,2,2,3
+P0100,C,Intermitente,0.0,0.74,2,2,3
+P0393,C,Intermitente,2.0,0.74,2,2,3
+P0374,C,Intermitente,2.0,0.73,2,2,3
+P0451,C,Intermitente,0.0,0.73,3,3,3
+P0482,C,Intermitente,1.0,0.72,2,2,3
+P0519,C,Intermitente,3.0,0.71,2,2,3
+P0066,C,Intermitente,1.0,0.7,2,2,3
+P0602,C,Intermitente,1.0,0.7,2,2,3
+P0716,C,Intermitente,2.0,0.7,3,3,3
+P0762,C,Intermitente,0.0,0.7,2,2,3
+P0172,C,Intermitente,2.0,0.69,2,2,3
+P0467,C,Intermitente,1.0,0.69,2,2,3
+P0704,C,Intermitente,1.0,0.69,2,2,3
+P0369,C,Intermitente,0.0,0.68,2,2,3
+P0711,C,Intermitente,1.0,0.68,2,2,3
+P0055,C,Intermitente,1.0,0.67,2,2,3
+P0107,C,Intermitente,1.0,0.66,2,2,3
+P0480,C,Intermitente,0.0,0.66,2,2,3
+P0604,C,Intermitente,2.0,0.65,2,2,3
+P0456,C,Intermitente,1.0,0.64,2,2,3
+P0476,C,Intermitente,1.0,0.64,2,2,3
+P0526,C,Intermitente,1.0,0.64,2,2,3
+P0636,C,Intermitente,1.0,0.64,2,2,3
+P0600,C,Intermitente,1.0,0.63,2,2,3
+P0323,C,Intermitente,2.0,0.62,2,2,3
+P0472,C,Intermitente,1.0,0.62,2,2,3
+P0559,C,Intermitente,1.0,0.62,2,2,3
+P0091,C,Intermitente,1.0,0.61,2,2,3
+P0487,C,Intermitente,1.0,0.61,2,2,3
+P0613,C,Intermitente,2.0,0.61,3,3,3
+P0050,C,Intermitente,1.0,0.6,2,2,3
+P0070,C,Intermitente,0.0,0.6,2,2,3
+P0161,C,Intermitente,0.0,0.6,2,2,3
+P0017,C,Intermitente,0.0,0.58,2,2,3
+P0030,C,Intermitente,1.0,0.56,2,2,3
+P0044,C,Intermitente,1.0,0.56,2,2,3
+P0177,C,Intermitente,2.0,0.56,2,2,3
+P0534,C,Intermitente,0.0,0.56,2,2,3
+P0569,C,Intermitente,0.0,0.56,2,2,3
+P0617,C,Intermitente,0.0,0.55,2,2,3
+P0724,C,Intermitente,1.0,0.55,2,2,3
+P0069,C,Intermitente,1.0,0.54,2,2,3
+P0110,C,Intermitente,1.0,0.54,2,2,3
+P0484,C,Intermitente,0.0,0.54,2,2,3
+P0470,C,Intermitente,0.0,0.52,2,2,3
+P0593,C,Intermitente,0.0,0.51,2,2,3
+P0377,C,Intermitente,0.0,0.5,2,2,3
+P0407,C,Intermitente,1.0,0.5,2,2,3
+P0461,C,Intermitente,0.0,0.5,3,3,3
+P0694,C,Intermitente,2.0,0.5,2,2,3
+P0727,C,Intermitente,0.0,0.5,2,2,3
+P0609,C,Intermitente,0.0,0.49,2,2,3
+P0717,C,Intermitente,1.0,0.49,2,2,3
+P0024,C,Intermitente,0.0,0.48,2,2,3
+P0034,C,Intermitente,0.0,0.48,2,2,3
+P0035,C,Intermitente,0.0,0.48,2,2,3
+P0039,C,Intermitente,0.0,0.48,2,2,3
+P0126,C,Intermitente,0.0,0.48,2,2,3
+P0259,C,Intermitente,1.0,0.48,2,2,3
+P0338,C,Intermitente,0.0,0.48,2,2,3
+P0504,C,Intermitente,1.0,0.48,2,2,3
+P0542,C,Intermitente,0.0,0.48,2,2,3
+P0319,C,Intermitente,1.0,0.47,2,2,3
+P0452,C,Intermitente,0.0,0.47,2,2,3
+P0453,C,Intermitente,0.0,0.47,2,2,3
+P0702,C,Intermitente,0.0,0.47,2,2,3
+P0021,C,Intermitente,0.0,0.46,2,2,3
+P0052,C,Intermitente,0.0,0.46,2,2,3
+P0101,C,Intermitente,0.0,0.46,2,2,3
+P0143,C,Intermitente,0.0,0.46,2,2,3
+P0360,C,Intermitente,0.0,0.46,2,2,3
+P0149,C,Intermitente,0.0,0.45,2,2,3
+P0662,C,Intermitente,1.0,0.45,2,2,3
+P0362,C,Intermitente,1.0,0.44,2,2,3
+P0380,C,Intermitente,1.0,0.44,2,2,3
+P0402,C,Intermitente,1.0,0.44,2,2,3
+P0615,C,Intermitente,0.0,0.44,2,2,3
+P0634,C,Intermitente,0.0,0.44,2,2,3
+P0090,C,Intermitente,0.0,0.43,2,2,3
+P0127,C,Intermitente,0.0,0.43,2,2,3
+P0351,C,Intermitente,2.0,0.43,2,2,3
+P0473,C,Intermitente,1.0,0.43,2,2,3
+P0572,C,Intermitente,1.0,0.43,2,2,3
+P0008,C,Intermitente,0.0,0.42,2,2,3
+P0020,C,Intermitente,0.0,0.42,2,2,3
+P0025,C,Intermitente,0.0,0.42,2,2,3
+P0029,C,Intermitente,0.0,0.42,2,2,3
+P0058,C,Intermitente,0.0,0.42,2,2,3
+P0074,C,Intermitente,0.0,0.42,2,2,3
+P0085,C,Intermitente,0.0,0.42,2,2,3
+P0088,C,Intermitente,0.0,0.42,2,2,3
+P0096,C,Intermitente,0.0,0.42,2,2,3
+P0104,C,Intermitente,0.0,0.42,2,2,3
+P0130,C,Intermitente,0.0,0.42,2,2,3
+P0136,C,Intermitente,0.0,0.42,2,2,3
+P0366,C,Intermitente,0.0,0.42,2,2,3
+P0495,C,Intermitente,1.0,0.42,2,2,3
+P0525,C,Intermitente,0.0,0.42,2,2,3
+P0539,C,Intermitente,1.0,0.42,2,2,3
+P0638,C,Intermitente,0.0,0.42,2,2,3
+P0680,C,Intermitente,0.0,0.42,2,2,3
+P0018,C,Intermitente,0.0,0.41,2,2,3
+P0041,C,Intermitente,0.0,0.41,2,2,3
+P0054,C,Intermitente,0.0,0.41,2,2,3
+P0061,C,Intermitente,0.0,0.41,2,2,3
+P0064,C,Intermitente,0.0,0.41,2,2,3
+P0075,C,Intermitente,0.0,0.41,2,2,3
+P0078,C,Intermitente,0.0,0.41,2,2,3
+P0105,C,Intermitente,0.0,0.41,2,2,3
+P0111,C,Intermitente,0.0,0.41,2,2,3
+P0120,C,Intermitente,0.0,0.41,2,2,3
+P0123,C,Intermitente,0.0,0.41,2,2,3
+P0135,C,Intermitente,0.0,0.41,2,2,3
+P0505,C,Intermitente,2.0,0.41,2,2,3
+P0531,C,Intermitente,2.0,0.41,2,2,3
+P0544,C,Intermitente,0.0,0.41,2,2,3
+P0231,C,Intermitente,1.0,0.4,2,2,3
+P0611,C,Intermitente,2.0,0.4,2,2,3
+P0690,C,Intermitente,1.0,0.4,2,2,3
+P0106,C,Intermitente,0.0,0.39,2,2,3
+P0140,C,Intermitente,0.0,0.39,2,2,3
+P0141,C,Intermitente,0.0,0.39,2,2,3
+P0197,C,Intermitente,0.0,0.39,2,2,3
+P0209,C,Intermitente,1.0,0.39,2,2,3
+P0642,C,Intermitente,2.0,0.39,2,2,3
+P0783,C,Irregular (lumpy),1.0,0.39,2,2,3
+P0268,C,Intermitente,0.0,0.38,2,2,3
+P0460,C,Intermitente,0.0,0.38,2,2,3
+P0494,C,Intermitente,0.0,0.38,2,2,3
+P0567,C,Intermitente,1.0,0.38,2,2,3
+P0674,C,Intermitente,0.0,0.38,2,2,3
+P0695,C,Intermitente,0.0,0.38,2,2,3
+P0157,C,Intermitente,1.0,0.37,2,2,3
+P0414,C,Intermitente,1.0,0.37,2,2,3
+P0503,C,Intermitente,1.0,0.37,2,2,3
+P0606,C,Intermitente,0.0,0.37,2,2,3
+P0607,C,Intermitente,1.0,0.37,2,2,3
+P0012,C,Intermitente,0.0,0.36,2,2,3
+P0014,C,Intermitente,0.0,0.36,2,2,3
+P0026,C,Intermitente,0.0,0.36,2,2,3
+P0040,C,Intermitente,0.0,0.36,2,2,3
+P0138,C,Intermitente,0.0,0.36,2,2,3
+P0348,C,Intermitente,1.0,0.36,2,2,3
+P0401,C,Intermitente,0.0,0.36,2,2,3
+P0346,C,Intermitente,1.0,0.35,2,2,3
+P0524,C,Intermitente,0.0,0.35,2,2,3
+P0550,C,Intermitente,0.0,0.35,2,2,3
+P0628,C,Intermitente,0.0,0.35,2,2,3
+P0651,C,Intermitente,1.0,0.35,2,2,3
+P0779,C,Intermitente,0.0,0.35,2,2,3
+P0027,C,Intermitente,0.0,0.34,1,1,3
+P0042,C,Intermitente,0.0,0.34,1,1,3
+P0043,C,Intermitente,0.0,0.34,1,1,3
+P0045,C,Intermitente,0.0,0.34,1,1,3
+P0048,C,Intermitente,0.0,0.34,1,1,3
+P0049,C,Intermitente,0.0,0.34,1,1,3
+P0051,C,Intermitente,0.0,0.34,1,1,3
+P0053,C,Intermitente,0.0,0.34,1,1,3
+P0057,C,Intermitente,0.0,0.34,1,1,3
+P0062,C,Intermitente,0.0,0.34,1,1,3
+P0067,C,Intermitente,0.0,0.34,1,1,3
+P0072,C,Intermitente,0.0,0.34,1,1,3
+P0073,C,Intermitente,0.0,0.34,1,1,3
+P0081,C,Intermitente,0.0,0.34,1,1,3
+P0082,C,Intermitente,0.0,0.34,1,1,3
+P0086,C,Intermitente,0.0,0.34,1,1,3
+P0097,C,Intermitente,0.0,0.34,1,1,3
+P0099,C,Intermitente,0.0,0.34,1,1,3
+P0491,C,Intermitente,0.0,0.34,2,2,3
+P0527,C,Intermitente,1.0,0.34,2,2,3
+P0647,C,Intermitente,1.0,0.34,2,2,3
+P0663,C,Intermitente,0.0,0.34,2,2,3
+P0664,C,Intermitente,1.0,0.34,2,2,3
+P0343,C,Intermitente,0.0,0.33,1,1,3
+P0423,C,Intermitente,1.0,0.33,1,1,3
+P0437,C,Intermitente,1.0,0.33,2,2,3
+P0509,C,Intermitente,1.0,0.33,2,2,3
+P0543,C,Intermitente,1.0,0.33,2,2,3
+P0162,C,Intermitente,0.0,0.32,1,1,3
+P0165,C,Intermitente,0.0,0.32,1,1,3
+P0381,C,Intermitente,0.0,0.32,1,1,3
+P0400,C,Intermitente,1.0,0.32,1,1,3
+P0653,C,Intermitente,1.0,0.32,2,2,3
+P0665,C,Intermitente,1.0,0.32,2,2,3
+P0720,C,Intermitente,0.0,0.32,2,2,3
+P0013,C,Intermitente,0.0,0.31,1,1,3
+P0016,C,Intermitente,0.0,0.31,1,1,3
+P0022,C,Intermitente,0.0,0.31,1,1,3
+P0031,C,Intermitente,0.0,0.31,1,1,3
+P0033,C,Intermitente,0.0,0.31,1,1,3
+P0046,C,Intermitente,0.0,0.31,1,1,3
+P0047,C,Intermitente,0.0,0.31,1,1,3
+P0056,C,Intermitente,0.0,0.31,1,1,3
+P0060,C,Intermitente,0.0,0.31,1,1,3
+P0065,C,Intermitente,0.0,0.31,1,1,3
+P0071,C,Intermitente,0.0,0.31,1,1,3
+P0077,C,Intermitente,0.0,0.31,1,1,3
+P0079,C,Intermitente,0.0,0.31,1,1,3
+P0083,C,Intermitente,0.0,0.31,1,1,3
+P0084,C,Intermitente,0.0,0.31,1,1,3
+P0092,C,Intermitente,0.0,0.31,1,1,3
+P0094,C,Intermitente,0.0,0.31,1,1,3
+P0098,C,Intermitente,0.0,0.31,1,1,3
+P0102,C,Intermitente,0.0,0.31,1,1,3
+P0103,C,Intermitente,0.0,0.31,1,1,3
+P0109,C,Intermitente,0.0,0.31,1,1,3
+P0117,C,Intermitente,0.0,0.31,1,1,3
+P0129,C,Intermitente,0.0,0.31,1,1,3
+P0147,C,Intermitente,0.0,0.31,1,1,3
+P0297,C,Intermitente,1.0,0.31,1,1,3
+P0342,C,Intermitente,0.0,0.31,1,1,3
+P0076,C,Intermitente,0.0,0.3,2,2,3
+P0093,C,Intermitente,0.0,0.3,2,2,3
+P0114,C,Intermitente,0.0,0.3,2,2,3
+P0144,C,Intermitente,0.0,0.3,2,2,3
+P0379,C,Intermitente,1.0,0.3,1,1,3
+P0420,C,Intermitente,1.0,0.3,1,1,3
+P0421,C,Intermitente,1.0,0.3,1,1,3
+P0430,C,Intermitente,1.0,0.3,1,1,3
+P0760,C,Intermitente,0.0,0.3,2,2,3
+P0203,C,Intermitente,1.0,0.29,1,1,3
+P0327,C,Intermitente,0.0,0.29,1,1,3
+P0455,C,Intermitente,0.0,0.29,1,1,3
+P0493,C,Intermitente,0.0,0.29,2,2,3
+P0499,C,Intermitente,0.0,0.29,2,2,3
+P0512,C,Intermitente,0.0,0.29,2,2,3
+P0555,C,Intermitente,1.0,0.29,2,2,3
+P0657,C,Intermitente,0.0,0.29,1,1,3
+P0672,C,Intermitente,0.0,0.29,2,2,3
+P0349,C,Intermitente,1.0,0.28,2,2,3
+P0796,C,Intermitente,0.0,0.28,2,2,3
+P0169,C,Intermitente,0.0,0.27,1,1,3
+P0221,C,Intermitente,0.0,0.27,2,2,3
+P0463,C,Intermitente,0.0,0.27,2,2,3
+P0629,C,Intermitente,0.0,0.27,2,2,3
+P0668,C,Intermitente,1.0,0.27,2,2,3
+P0681,C,Intermitente,0.0,0.27,2,2,3
+P0167,C,Intermitente,0.0,0.26,1,1,3
+P0173,C,Intermitente,0.0,0.26,1,1,3
+P0184,C,Intermitente,0.0,0.26,1,1,3
+P0198,C,Intermitente,0.0,0.26,1,1,3
+P0204,C,Intermitente,0.0,0.26,1,1,3
+P0205,C,Intermitente,0.0,0.26,1,1,3
+P0244,C,Intermitente,0.0,0.26,1,1,3
+P0475,C,Intermitente,0.0,0.26,2,2,3
+P0576,C,Intermitente,0.0,0.26,2,2,3
+P0597,C,Intermitente,0.0,0.26,1,1,3
+P0632,C,Intermitente,0.0,0.26,2,2,3
+P0778,C,Intermitente,0.0,0.26,2,2,3
+P0780,C,Intermitente,0.0,0.26,2,2,3
+P0015,C,Intermitente,0.0,0.25,1,1,3
+P0023,C,Intermitente,0.0,0.25,1,1,3
+P0028,C,Intermitente,0.0,0.25,1,1,3
+P0032,C,Intermitente,0.0,0.25,1,1,3
+P0036,C,Intermitente,0.0,0.25,1,1,3
+P0037,C,Intermitente,0.0,0.25,1,1,3
+P0038,C,Intermitente,0.0,0.25,1,1,3
+P0059,C,Intermitente,0.0,0.25,1,1,3
+P0063,C,Intermitente,0.0,0.25,1,1,3
+P0068,C,Intermitente,0.0,0.25,1,1,3
+P0089,C,Intermitente,0.0,0.25,1,1,3
+P0108,C,Intermitente,0.0,0.25,1,1,3
+P0112,C,Intermitente,0.0,0.25,1,1,3
+P0119,C,Intermitente,0.0,0.25,1,1,3
+P0137,C,Intermitente,0.0,0.25,1,1,3
+P0479,C,Intermitente,0.0,0.25,2,2,3
+P0693,C,Intermitente,0.0,0.25,1,1,3
+P0770,C,Intermitente,0.0,0.25,2,2,3
+P0781,C,Intermitente,0.0,0.25,2,2,3
+P0171,C,Intermitente,0.0,0.24,2,2,3
+P0183,C,Intermitente,0.0,0.24,1,1,3
+P0212,C,Intermitente,0.0,0.24,2,2,3
+P0227,C,Intermitente,0.0,0.24,1,1,3
+P0235,C,Intermitente,0.0,0.24,1,1,3
+P0236,C,Intermitente,0.0,0.24,2,2,3
+P0270,C,Intermitente,0.0,0.24,2,2,3
+P0279,C,Intermitente,0.0,0.24,2,2,3
+P0305,C,Intermitente,0.0,0.24,1,1,3
+P0306,C,Intermitente,0.0,0.24,2,2,3
+P0332,C,Intermitente,0.0,0.24,1,1,3
+P0340,C,Intermitente,0.0,0.24,2,2,3
+P0341,C,Intermitente,0.0,0.24,1,1,3
+P0352,C,Intermitente,0.0,0.24,1,1,3
+P0353,C,Intermitente,0.0,0.24,1,1,3
+P0354,C,Intermitente,0.0,0.24,1,1,3
+P0355,C,Intermitente,0.0,0.24,1,1,3
+P0356,C,Intermitente,0.0,0.24,1,1,3
+P0358,C,Intermitente,0.0,0.24,1,1,3
+P0359,C,Intermitente,0.0,0.24,1,1,3
+P0385,C,Intermitente,0.0,0.24,1,1,3
+P0443,C,Intermitente,0.0,0.24,2,2,3
+P0454,C,Intermitente,0.0,0.24,2,2,3
+P0644,C,Intermitente,0.0,0.24,2,2,3
+P0689,C,Intermitente,0.0,0.24,2,2,3
+P0223,C,Intermitente,0.0,0.23,1,1,3
+P0230,C,Intermitente,0.0,0.23,1,1,3
+P0238,C,Intermitente,0.0,0.23,1,1,3
+P0239,C,Intermitente,0.0,0.23,1,1,3
+P0264,C,Intermitente,0.0,0.23,1,1,3
+P0285,C,Intermitente,0.0,0.23,1,1,3
+P0307,C,Intermitente,0.0,0.23,1,1,3
+P0316,C,Intermitente,0.0,0.23,1,1,3
+P0320,C,Intermitente,0.0,0.23,1,1,3
+P0433,C,Intermitente,0.0,0.23,1,1,3
+P0481,C,Intermitente,0.0,0.23,1,1,3
+P0490,C,Intermitente,0.0,0.23,1,1,3
+P0506,C,Intermitente,0.0,0.23,2,2,3
+P0513,C,Intermitente,0.0,0.23,1,1,3
+P0536,C,Intermitente,0.0,0.23,2,2,3
+P0581,C,Intermitente,0.0,0.23,2,2,3
+P0640,C,Intermitente,0.0,0.23,2,2,3
+P0656,C,Irregular (lumpy),0.0,0.23,1,1,3
+P0658,C,Intermitente,0.0,0.23,1,1,3
+P0667,C,Intermitente,0.0,0.23,2,2,3
+P0228,C,Intermitente,0.0,0.22,1,1,3
+P0446,C,Intermitente,0.0,0.22,1,1,3
+P0692,C,Intermitente,0.0,0.22,2,2,3
+P0773,C,Intermitente,0.0,0.22,1,1,3
+P0151,C,Intermitente,0.0,0.21,1,1,3
+P0153,C,Intermitente,0.0,0.21,1,1,3
+P0154,C,Intermitente,0.0,0.21,1,1,3
+P0155,C,Intermitente,0.0,0.21,1,1,3
+P0187,C,Intermitente,0.0,0.21,1,1,3
+P0215,C,Intermitente,0.0,0.21,1,1,3
+P0225,C,Intermitente,0.0,0.21,1,1,3
+P0283,C,Intermitente,0.0,0.21,1,1,3
+P0315,C,Intermitente,0.0,0.21,1,1,3
+P0325,C,Intermitente,0.0,0.21,1,1,3
+P0373,C,Intermitente,0.0,0.21,1,1,3
+P0388,C,Intermitente,0.0,0.21,1,1,3
+P0409,C,Intermitente,0.0,0.21,1,1,3
+P0425,C,Intermitente,0.0,0.21,1,1,3
+P0516,C,Intermitente,0.0,0.21,1,1,3
+P0683,C,Intermitente,0.0,0.21,1,1,3
+P0768,C,Intermitente,0.0,0.21,1,1,3
+P0622,C,Intermitente,0.0,0.2,1,1,3
+P0630,C,Intermitente,0.0,0.2,1,1,3
+P0666,C,Intermitente,0.0,0.2,1,1,3
+P0777,C,Intermitente,0.0,0.2,1,1,3
+P0782,C,Intermitente,0.0,0.2,1,1,3
+P0800,C,Intermitente,0.0,0.2,1,1,3
+P0175,C,Intermitente,0.0,0.19,1,1,3
+P0312,C,Intermitente,0.0,0.19,1,1,3
+P0502,C,Intermitente,0.0,0.19,1,1,3
+P0517,C,Intermitente,0.0,0.19,1,1,3
+P0520,C,Intermitente,0.0,0.19,1,1,3
+P0522,C,Intermitente,0.0,0.19,1,1,3
+P0533,C,Intermitente,0.0,0.19,1,1,3
+P0541,C,Intermitente,0.0,0.19,1,1,3
+P0546,C,Intermitente,0.0,0.19,1,1,3
+P0578,C,Intermitente,0.0,0.19,1,1,3
+P0625,C,Irregular (lumpy),0.0,0.19,1,1,3
+P0633,C,Intermitente,0.0,0.19,1,1,3
+P0670,C,Intermitente,0.0,0.19,1,1,3
+P0677,C,Intermitente,0.0,0.19,1,1,3
+P0701,C,Intermitente,0.0,0.19,1,1,3
+P0767,C,Intermitente,0.0,0.19,1,1,3
+P0181,C,Intermitente,0.0,0.18,1,1,3
+P0241,C,Intermitente,0.0,0.18,1,1,3
+P0271,C,Intermitente,0.0,0.18,1,1,3
+P0311,C,Intermitente,0.0,0.18,1,1,3
+P0336,C,Intermitente,0.0,0.18,1,1,3
+P0370,C,Intermitente,0.0,0.18,1,1,3
+P0371,C,Intermitente,0.0,0.18,1,1,3
+P0390,C,Intermitente,0.0,0.18,1,1,3
+P0410,C,Intermitente,0.0,0.18,1,1,3
+P0426,C,Intermitente,0.0,0.18,1,1,3
+P0439,C,Intermitente,0.0,0.18,1,1,3
+P0529,C,Intermitente,0.0,0.18,1,1,3
+P0561,C,Intermitente,0.0,0.18,1,1,3
+P0579,C,Intermitente,0.0,0.18,1,1,3
+P0582,C,Intermitente,0.0,0.18,1,1,3
+P0584,C,Intermitente,0.0,0.18,1,1,3
+P0588,C,Intermitente,0.0,0.18,1,1,3
+P0612,C,Intermitente,0.0,0.18,1,1,3
+P0671,C,Intermitente,0.0,0.18,1,1,3
+P0675,C,Intermitente,0.0,0.18,1,1,3
+P0684,C,Intermitente,0.0,0.18,1,1,3
+P0178,C,Intermitente,0.0,0.17,1,1,3
+P0210,C,Intermitente,0.0,0.17,1,1,3
+P0219,C,Intermitente,0.0,0.17,1,1,3
+P0243,C,Intermitente,0.0,0.17,1,1,3
+P0248,C,Intermitente,0.0,0.17,1,1,3
+P0249,C,Intermitente,0.0,0.17,1,1,3
+P0284,C,Intermitente,0.0,0.17,1,1,3
+P0300,C,Intermitente,0.0,0.17,1,1,3
+P0308,C,Intermitente,0.0,0.17,1,1,3
+P0313,C,Intermitente,0.0,0.17,1,1,3
+P0329,C,Intermitente,0.0,0.17,1,1,3
+P0378,C,Intermitente,0.0,0.17,1,1,3
+P0382,C,Intermitente,0.0,0.17,1,1,3
+P0386,C,Intermitente,0.0,0.17,1,1,3
+P0399,C,Intermitente,0.0,0.17,1,1,3
+P0448,C,Intermitente,0.0,0.17,1,1,3
+P0458,C,Intermitente,0.0,0.17,1,1,3
+P0174,C,Intermitente,0.0,0.16,1,1,3
+P0192,C,Intermitente,0.0,0.16,1,1,3
+P0195,C,Intermitente,0.0,0.16,1,1,3
+P0199,C,Intermitente,0.0,0.16,1,1,3
+P0200,C,Intermitente,0.0,0.16,1,1,3
+P0208,C,Intermitente,0.0,0.16,1,1,3
+P0214,C,Intermitente,0.0,0.16,1,1,3
+P0232,C,Intermitente,0.0,0.16,1,1,3
+P0245,C,Intermitente,0.0,0.16,1,1,3
+P0252,C,Intermitente,0.0,0.16,1,1,3
+P0254,C,Intermitente,0.0,0.16,1,1,3
+P0263,C,Intermitente,0.0,0.16,1,1,3
+P0273,C,Intermitente,0.0,0.16,1,1,3
+P0274,C,Intermitente,0.0,0.16,1,1,3
+P0281,C,Intermitente,0.0,0.16,1,1,3
+P0288,C,Intermitente,0.0,0.16,1,1,3
+P0304,C,Intermitente,0.0,0.16,1,1,3
+P0462,C,Intermitente,0.0,0.16,1,1,3
+P0601,C,Intermitente,0.0,0.16,1,1,3
+P0698,C,Irregular (lumpy),0.0,0.16,0,0,3
+P0752,C,Intermitente,0.0,0.16,1,1,3
+P0763,C,Intermitente,0.0,0.16,0,0,3
+P0764,C,Intermitente,0.0,0.16,1,1,3
+P0769,C,Intermitente,0.0,0.16,1,1,3
+P0772,C,Intermitente,0.0,0.16,1,1,3
+P0774,C,Intermitente,0.0,0.16,1,1,3
+P0150,C,Intermitente,0.0,0.15,1,1,3
+P0166,C,Intermitente,0.0,0.15,1,1,3
+P0170,C,Intermitente,0.0,0.15,1,1,3
+P0179,C,Intermitente,0.0,0.15,1,1,3
+P0224,C,Intermitente,0.0,0.15,1,1,3
+P0247,C,Intermitente,0.0,0.15,1,1,3
+P0290,C,Intermitente,0.0,0.15,1,1,3
+P0292,C,Intermitente,0.0,0.15,1,1,3
+P0347,C,Intermitente,0.0,0.15,1,1,3
+P0511,C,Intermitente,0.0,0.15,1,1,3
+P0528,C,Intermitente,0.0,0.15,1,1,3
+P0545,C,Intermitente,0.0,0.15,1,1,3
+P0583,C,Intermitente,0.0,0.15,1,1,3
+P0586,C,Intermitente,0.0,0.15,1,1,3
+P0587,C,Intermitente,0.0,0.15,1,1,3
+P0610,C,Intermitente,0.0,0.15,1,1,3
+P0643,C,Intermitente,0.0,0.15,1,1,3
+P0673,C,Intermitente,0.0,0.15,1,1,3
+P0682,C,Intermitente,0.0,0.15,1,1,3
+P0687,C,Intermitente,0.0,0.15,1,1,3
+P0696,C,Irregular (lumpy),0.0,0.15,0,0,3
+P0697,C,Irregular (lumpy),0.0,0.15,0,0,3
+P0326,C,Intermitente,0.0,0.14,1,1,3
+P0331,C,Intermitente,0.0,0.14,0,0,3
+P0345,C,Intermitente,0.0,0.14,0,0,3
+P0368,C,Intermitente,0.0,0.14,1,1,3
+P0432,C,Intermitente,0.0,0.14,0,0,3
+P0440,C,Intermitente,0.0,0.14,0,0,3
+P0464,C,Intermitente,0.0,0.14,0,0,3
+P0469,C,Intermitente,0.0,0.14,1,1,3
+P0471,C,Intermitente,0.0,0.14,1,1,3
+P0486,C,Intermitente,0.0,0.14,1,1,3
+P0496,C,Intermitente,0.0,0.14,1,1,3
+P0497,C,Intermitente,0.0,0.14,1,1,3
+P0500,C,Intermitente,0.0,0.14,1,1,3
+P0510,C,Intermitente,0.0,0.14,1,1,3
+P0514,C,Intermitente,0.0,0.14,1,1,3
+P0515,C,Intermitente,0.0,0.14,1,1,3
+P0521,C,Intermitente,0.0,0.14,1,1,3
+P0523,C,Intermitente,0.0,0.14,1,1,3
+P0530,C,Intermitente,0.0,0.14,1,1,3
+P0535,C,Intermitente,0.0,0.14,1,1,3
+P0537,C,Intermitente,0.0,0.14,1,1,3
+P0547,C,Intermitente,0.0,0.14,1,1,3
+P0548,C,Intermitente,0.0,0.14,1,1,3
+P0549,C,Intermitente,0.0,0.14,1,1,3
+P0551,C,Intermitente,0.0,0.14,1,1,3
+P0552,C,Intermitente,0.0,0.14,0,0,3
+P0553,C,Intermitente,0.0,0.14,1,1,3
+P0554,C,Intermitente,0.0,0.14,1,1,3
+P0557,C,Intermitente,0.0,0.14,1,1,3
+P0560,C,Intermitente,0.0,0.14,1,1,3
+P0564,C,Intermitente,0.0,0.14,1,1,3
+P0565,C,Intermitente,0.0,0.14,1,1,3
+P0568,C,Intermitente,0.0,0.14,0,0,3
+P0571,C,Intermitente,0.0,0.14,1,1,3
+P0573,C,Intermitente,0.0,0.14,1,1,3
+P0574,C,Intermitente,0.0,0.14,1,1,3
+P0575,C,Intermitente,0.0,0.14,1,1,3
+P0599,C,Intermitente,0.0,0.14,1,1,3
+P0603,C,Intermitente,0.0,0.14,1,1,3
+P0618,C,Irregular (lumpy),0.0,0.14,0,0,3
+P0623,C,Intermitente,0.0,0.14,1,1,3
+P0624,C,Intermitente,0.0,0.14,1,1,3
+P0639,C,Intermitente,0.0,0.14,1,1,3
+P0641,C,Intermitente,0.0,0.14,0,0,3
+P0645,C,Intermitente,0.0,0.14,1,1,3
+P0648,C,Intermitente,0.0,0.14,1,1,3
+P0649,C,Intermitente,0.0,0.14,1,1,3
+P0650,C,Intermitente,0.0,0.14,1,1,3
+P0652,C,Intermitente,0.0,0.14,1,1,3
+P0654,C,Intermitente,0.0,0.14,1,1,3
+P0655,C,Intermitente,0.0,0.14,1,1,3
+P0659,C,Intermitente,0.0,0.14,1,1,3
+P0660,C,Intermitente,0.0,0.14,1,1,3
+P0661,C,Intermitente,0.0,0.14,1,1,3
+P0669,C,Intermitente,0.0,0.14,1,1,3
+P0676,C,Intermitente,0.0,0.14,0,0,3
+P0679,C,Intermitente,0.0,0.14,1,1,3
+P0686,C,Intermitente,0.0,0.14,1,1,3
+P0699,C,Intermitente,0.0,0.14,1,1,3
+P0700,C,Intermitente,0.0,0.14,0,0,3
+P0707,C,Intermitente,0.0,0.14,0,0,3
+P0766,C,Intermitente,0.0,0.14,0,0,3
+P0775,C,Intermitente,0.0,0.14,0,0,3
+P0797,C,Intermitente,0.0,0.14,0,0,3
+P0148,C,Intermitente,0.0,0.13,1,1,3
+P0158,C,Intermitente,0.0,0.13,1,1,3
+P0168,C,Intermitente,0.0,0.13,1,1,3
+P0176,C,Intermitente,0.0,0.13,1,1,3
+P0180,C,Intermitente,0.0,0.13,1,1,3
+P0182,C,Intermitente,0.0,0.13,1,1,3
+P0185,C,Intermitente,0.0,0.13,1,1,3
+P0186,C,Intermitente,0.0,0.13,1,1,3
+P0188,C,Intermitente,0.0,0.13,1,1,3
+P0189,C,Intermitente,0.0,0.13,1,1,3
+P0190,C,Intermitente,0.0,0.13,1,1,3
+P0191,C,Intermitente,0.0,0.13,1,1,3
+P0193,C,Intermitente,0.0,0.13,1,1,3
+P0194,C,Intermitente,0.0,0.13,1,1,3
+P0201,C,Intermitente,0.0,0.13,1,1,3
+P0202,C,Intermitente,0.0,0.13,1,1,3
+P0206,C,Intermitente,0.0,0.13,1,1,3
+P0207,C,Intermitente,0.0,0.13,1,1,3
+P0211,C,Intermitente,0.0,0.13,1,1,3
+P0213,C,Intermitente,0.0,0.13,1,1,3
+P0216,C,Intermitente,0.0,0.13,1,1,3
+P0217,C,Intermitente,0.0,0.13,1,1,3
+P0218,C,Intermitente,0.0,0.13,1,1,3
+P0220,C,Intermitente,0.0,0.13,1,1,3
+P0222,C,Intermitente,0.0,0.13,1,1,3
+P0226,C,Intermitente,0.0,0.13,1,1,3
+P0229,C,Intermitente,0.0,0.13,1,1,3
+P0233,C,Intermitente,0.0,0.13,1,1,3
+P0234,C,Intermitente,0.0,0.13,1,1,3
+P0237,C,Intermitente,0.0,0.13,1,1,3
+P0240,C,Intermitente,0.0,0.13,1,1,3
+P0242,C,Intermitente,0.0,0.13,1,1,3
+P0246,C,Intermitente,0.0,0.13,1,1,3
+P0250,C,Intermitente,0.0,0.13,1,1,3
+P0251,C,Intermitente,0.0,0.13,1,1,3
+P0253,C,Intermitente,0.0,0.13,1,1,3
+P0255,C,Intermitente,0.0,0.13,1,1,3
+P0256,C,Intermitente,0.0,0.13,1,1,3
+P0257,C,Intermitente,0.0,0.13,1,1,3
+P0258,C,Intermitente,0.0,0.13,1,1,3
+P0260,C,Intermitente,0.0,0.13,1,1,3
+P0261,C,Intermitente,0.0,0.13,1,1,3
+P0262,C,Intermitente,0.0,0.13,1,1,3
+P0265,C,Intermitente,0.0,0.13,1,1,3
+P0266,C,Intermitente,0.0,0.13,1,1,3
+P0267,C,Intermitente,0.0,0.13,1,1,3
+P0269,C,Intermitente,0.0,0.13,1,1,3
+P0275,C,Intermitente,0.0,0.13,1,1,3
+P0276,C,Intermitente,0.0,0.13,1,1,3
+P0277,C,Intermitente,0.0,0.13,1,1,3
+P0278,C,Intermitente,0.0,0.13,1,1,3
+P0280,C,Intermitente,0.0,0.13,1,1,3
+P0282,C,Intermitente,0.0,0.13,1,1,3
+P0286,C,Intermitente,0.0,0.13,1,1,3
+P0289,C,Intermitente,0.0,0.13,1,1,3
+P0291,C,Intermitente,0.0,0.13,1,1,3
+P0294,C,Intermitente,0.0,0.13,1,1,3
+P0295,C,Intermitente,0.0,0.13,1,1,3
+P0299,C,Intermitente,0.0,0.13,1,1,3
+P0324,C,Intermitente,0.0,0.13,1,1,3
+P0328,C,Intermitente,0.0,0.13,1,1,3
+P0334,C,Intermitente,0.0,0.13,1,1,3
+P0350,C,Intermitente,0.0,0.13,1,1,3
+P0363,C,Intermitente,0.0,0.13,1,1,3
+P0364,C,Intermitente,0.0,0.13,1,1,3
+P0365,C,Intermitente,0.0,0.13,1,1,3
+P0367,C,Intermitente,0.0,0.13,1,1,3
+P0372,C,Intermitente,0.0,0.13,1,1,3
+P0375,C,Intermitente,0.0,0.13,1,1,3
+P0376,C,Intermitente,0.0,0.13,1,1,3
+P0387,C,Intermitente,0.0,0.13,1,1,3
+P0389,C,Intermitente,0.0,0.13,1,1,3
+P0392,C,Intermitente,0.0,0.13,1,1,3
+P0394,C,Intermitente,0.0,0.13,1,1,3
+P0395,C,Intermitente,0.0,0.13,1,1,3
+P0397,C,Intermitente,0.0,0.13,1,1,3
+P0398,C,Intermitente,0.0,0.13,1,1,3
+P0403,C,Intermitente,0.0,0.13,1,1,3
+P0404,C,Intermitente,0.0,0.13,1,1,3
+P0406,C,Intermitente,0.0,0.13,1,1,3
+P0408,C,Intermitente,0.0,0.13,1,1,3
+P0411,C,Intermitente,0.0,0.13,1,1,3
+P0412,C,Intermitente,0.0,0.13,1,1,3
+P0415,C,Intermitente,0.0,0.13,1,1,3
+P0416,C,Intermitente,0.0,0.13,1,1,3
+P0417,C,Intermitente,0.0,0.13,1,1,3
+P0418,C,Intermitente,0.0,0.13,1,1,3
+P0419,C,Intermitente,0.0,0.13,1,1,3
+P0427,C,Intermitente,0.0,0.13,1,1,3
+P0429,C,Intermitente,0.0,0.13,1,1,3
+P0431,C,Intermitente,0.0,0.13,1,1,3
+P0438,C,Intermitente,0.0,0.13,1,1,3
+P0488,C,Intermitente,0.0,0.13,0,0,3
+P0498,C,Intermitente,0.0,0.13,0,0,3
+P0501,C,Intermitente,0.0,0.13,0,0,3
+P0518,C,Intermitente,0.0,0.13,0,0,3
+P0532,C,Intermitente,0.0,0.13,0,0,3
+P0538,C,Intermitente,0.0,0.13,0,0,3
+P0540,C,Intermitente,0.0,0.13,0,0,3
+P0556,C,Intermitente,0.0,0.13,0,0,3
+P0558,C,Intermitente,0.0,0.13,0,0,3
+P0580,C,Intermitente,0.0,0.13,0,0,3
+P0616,C,Irregular (lumpy),0.0,0.13,0,0,3
+P0626,C,Intermitente,0.0,0.13,0,0,3
+P0691,C,Intermitente,0.0,0.13,0,0,3
+P0333,C,Intermitente,0.0,0.12,0,0,3
+P0391,C,Intermitente,0.0,0.12,0,0,3
+P0396,C,Intermitente,0.0,0.12,0,0,3
+P0413,C,Intermitente,0.0,0.12,0,0,3
+P0422,C,Intermitente,0.0,0.12,0,0,3
+P0447,C,Intermitente,0.0,0.12,1,1,3
+P0405,C,Intermitente,0.0,0.11,0,0,3
+P0436,C,Intermitente,0.0,0.11,0,0,3

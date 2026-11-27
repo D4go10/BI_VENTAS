@@ -1,0 +1,72 @@
+{
+ "periodo": "2002-04 a 2002-06",
+ "nivel_servicio": 0.95,
+ "metodo": "LightGBM",
+ "factor_estacional": 1.0,
+ "p_estacionalidad": 0.05524866931582601,
+ "productos": 2509,
+ "productos_a_comprar": 2343,
+ "unidades_a_comprar": 10025,
+ "unidades_pronosticadas": 2649.77,
+ "backtest": [
+  {
+   "periodo": "2001-04 a 2001-06",
+   "productos": 2509,
+   "cobertura_%": 95.61578318055001,
+   "tasa_llenado_%": 90.63392347230155,
+   "unidades_recomendadas": 11730,
+   "unidades_reales": 3502,
+   "sobrante_medio_unid": 3.410123555201275
+  },
+  {
+   "periodo": "2001-07 a 2001-09",
+   "productos": 2509,
+   "cobertura_%": 95.93463531287365,
+   "tasa_llenado_%": 90.72069285493349,
+   "unidades_recomendadas": 11775,
+   "unidades_reales": 3233,
+   "sobrante_medio_unid": 3.524113192506975
+  },
+  {
+   "periodo": "2001-10 a 2001-12",
+   "productos": 2509,
+   "cobertura_%": 96.13391789557593,
+   "tasa_llenado_%": 89.68792401628222,
+   "unidades_recomendadas": 11225,
+   "unidades_reales": 2948,
+   "sobrante_medio_unid": 3.420087684336389
+  },
+  {
+   "periodo": "2002-01 a 2002-03",
+   "productos": 2509,
+   "cobertura_%": 96.37305699481865,
+   "tasa_llenado_%": 91.01983988861816,
+   "unidades_recomendadas": 10578,
+   "unidades_reales": 2873,
+   "sobrante_medio_unid": 3.173774412116381
+  }
+ ],
+ "sensibilidad": [
+  {
+   "nivel": 0.8,
+   "cobertura_%": 83.98764447987244,
+   "tasa_llenado_%": 67.25302020252258,
+   "unidades_recomendadas_prom": 4718.25,
+   "unidades_reales_prom": 3139.0
+  },
+  {
+   "nivel": 0.9,
+   "cobertura_%": 91.98884017536867,
+   "tasa_llenado_%": 82.58630593034502,
+   "unidades_recomendadas_prom": 7747.0,
+   "unidades_reales_prom": 3139.0
+  },
+  {
+   "nivel": 0.95,
+   "cobertura_%": 96.01434834595455,
+   "tasa_llenado_%": 90.51559505803385,
+   "unidades_recomendadas_prom": 11327.0,
+   "unidades_reales_prom": 3139.0
+  }
+ ]
+}

@@ -1,0 +1,19 @@
+sbc,modelo,RMSE
+Intermitente,Ingenuo,1.5770017284802986
+Intermitente,Media histórica,1.5399913627624335
+Intermitente,Media móvil (4 trim.),1.3099034666673446
+Intermitente,SES,1.3301668361004761
+Intermitente,Croston,1.8251656277825248
+Intermitente,SBA,1.7783358354838381
+Intermitente,TSB,1.5648882976691623
+Intermitente,Random Forest ajustado,1.2973882730190793
+Intermitente,LightGBM ajustado,1.2826199228366162
+Irregular (lumpy),Ingenuo,2.740506503853758
+Irregular (lumpy),Media histórica,2.917057110204156
+Irregular (lumpy),Media móvil (4 trim.),2.443361591472284
+Irregular (lumpy),SES,2.424448615281934
+Irregular (lumpy),Croston,3.473973409279545
+Irregular (lumpy),SBA,3.3683857384136537
+Irregular (lumpy),TSB,3.1864448181227023
+Irregular (lumpy),Random Forest ajustado,2.2006608174450877
+Irregular (lumpy),LightGBM ajustado,2.188901744053509

@@ -1,0 +1,29 @@
+{
+ "interfaz": {
+  "sin_excepciones": true,
+  "carga_s": 0.84
+ },
+ "motor": {
+  "carparts": {
+   "productos": 2509,
+   "ganador": "SES",
+   "cobertura": 96.01434834595455
+  },
+  "olist": {
+   "productos": 1865,
+   "ganador": "LightGBM",
+   "cobertura": 77.7479892761394
+  },
+  "northwind": {
+   "productos": 77,
+   "ganador": "TSB",
+   "cobertura": 82.46753246753246
+  },
+  "adventureworks": {
+   "productos": 266,
+   "ganador": "LightGBM",
+   "cobertura": 91.82330827067669
+  }
+ },
+ "reproducible": true
+}

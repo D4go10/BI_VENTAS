@@ -1,0 +1,15 @@
+{
+ "meses": 51,
+ "series": 2674,
+ "celdas": 136374,
+ "nulos": 6122,
+ "series_con_nulos": 165,
+ "negativos": 0,
+ "no_enteros": 0,
+ "series_completas": 2509,
+ "porcentaje_ceros_completas": 74.90758758664884,
+ "maximo_mensual": 52.0,
+ "columnas_duplicadas": 15,
+ "series_analizadas": 2509,
+ "filas_fact": 127959
+}

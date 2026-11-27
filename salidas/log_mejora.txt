@@ -1,0 +1,160 @@
+tuning trimestral 110 s (np.float64(1.5866306974683004), {'min_samples_leaf': 20, 'max_features': 0.6, 'max_depth': None}) (np.float64(1.5707668195791593), {'num_leaves': 15, 'learning_rate': 0.03, 'n_estimators': 400, 'min_child_samples': 20, 'objective': 'tweedie', 'subsample': 0.8, 'subsample_freq': 1, 'colsample_bytree': 0.8})
+                   modelo   RMSE    MAE   MASE   WAPE_%  RMSE_rel_ingenuo  error_total_%
+8       LightGBM ajustado  1.404  1.193  1.156   95.340             0.810         -1.510
+7  Random Forest ajustado  1.419  1.214  1.178   97.041             0.819          4.128
+2   Media móvil (4 trim.)  1.462  1.232  1.144   98.509             0.844          9.730
+3                     SES  1.477  1.252  1.173  100.069             0.852         10.517
+1         Media histórica  1.725  1.507  1.297  120.448             0.995         26.117
+0                 Ingenuo  1.733  1.379  1.287  110.194             1.000          5.033
+6                     TSB  1.783  1.566  1.316  125.205             1.029         33.954
+5                     SBA  1.992  1.763  1.522  140.918             1.149         31.534
+4                 Croston  2.047  1.820  1.555  145.456             1.181         38.457
+tuning mensual 332 s
+                     modelo   RMSE    MAE   MASE   WAPE_%  RMSE_rel_ingenuo  error_total_%
+5         LightGBM ajustado  0.746  0.549  1.158  131.664             0.762         -9.480
+4    Random Forest ajustado  0.758  0.592  1.275  142.070             0.774          8.314
+1                       SES  0.760  0.574  1.151  137.723             0.777          8.358
+3  Random Forest (original)  0.769  0.594  1.271  142.381             0.785         11.705
+2                       TSB  0.773  0.603  1.164  144.519             0.790         18.883
+0                   Ingenuo  0.979  0.611  1.245  146.520             1.000          2.780
+{
+ "regla": "hiperpar\u00e1metros elegidos solo con validaci\u00f3n interna previa al periodo de prueba",
+ "trimestral_mejor_rf": {
+  "rmse_val": 1.5866306974683004,
+  "params": {
+   "min_samples_leaf": 20,
+   "max_features": 0.6,
+   "max_depth": null
+  }
+ },
+ "trimestral_mejor_lgb": {
+  "rmse_val": 1.5707668195791593,
+  "params": {
+   "num_leaves": 15,
+   "learning_rate": 0.03,
+   "n_estimators": 400,
+   "min_child_samples": 20,
+   "objective": "tweedie",
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.8
+  }
+ },
+ "friedman_trimestral": {
+  "chi2": 1754.093882410859,
+  "p": 0.0
+ },
+ "ceros_trimestral_pct": 51.88615103275268,
+ "adi_trimestral_mediana": 2.125,
+ "mensual_mejor_rf": {
+  "rmse_val": 0.7362796708567538,
+  "params": {
+   "min_samples_leaf": 5,
+   "max_features": 0.3,
+   "max_depth": 10
+  }
+ },
+ "mensual_mejor_lgb": {
+  "rmse_val": 0.7033754009127261,
+  "params": {
+   "num_leaves": 15,
+   "learning_rate": 0.1,
+   "n_estimators": 400,
+   "min_child_samples": 20,
+   "objective": "tweedie",
+   "subsample": 0.8,
+   "subsample_freq": 1,
+   "colsample_bytree": 0.8
+  }
+ },
+ "mensual_Random Forest ajustado_vs_SES_p": 0.025566516114150818,
+ "mensual_LightGBM ajustado_vs_SES_p": 7.7386512706730435e-16,
+ "segundos": 406
+}
+{
+ "trimestral_SES": [
+  88.98891755192226,
+  [
+   1.2008527387918426,
+   9.601015974058138,
+   17.360356414814152,
+   15.882104664646823
+  ]
+ ],
+ "trimestral_Random Forest ajustado": [
+  94.65127692000686,
+  [
+   2.0132461494669176,
+   7.891851864049537,
+   4.741121342212762,
+   6.748672964243337
+  ]
+ ],
+ "trimestral_LightGBM ajustado": [
+  95.32528351520858,
+  [
+   7.047480294960947,
+   6.3900937807289075,
+   5.163504644136008,
+   0.09778721933981466
+  ]
+ ],
+ "mensual_SES": [
+  87.20134032354292,
+  [
+   6.402708870655208,
+   11.443003322834866,
+   0.16694250758310525,
+   2.384486586705829,
+   0.32799584743524485,
+   36.281786725796124,
+   6.624031631056799,
+   23.73808604502779,
+   31.756767734912337,
+   4.703159817316155,
+   16.596285583198586,
+   13.158661444962913
+  ]
+ ],
+ "mensual_Random Forest ajustado": [
+  87.06538339936299,
+  [
+   4.934493140859158,
+   15.083272829066722,
+   1.952505410721821,
+   1.5215620850283218,
+   2.1020328550052056,
+   41.63759458884857,
+   10.969109411212516,
+   23.035455488394184,
+   24.688223077705963,
+   5.748392548856798,
+   15.236757076109706,
+   8.306000695835285
+  ]
+ ],
+ "mensual_LightGBM ajustado": [
+  86.86469521016086,
+  [
+   17.956956559185272,
+   2.433314974403985,
+   15.731429124625246,
+   7.900930254352836,
+   9.79096707040656,
+   21.89788667618498,
+   39.77666598886147,
+   5.05870502736327,
+   11.285841308202878,
+   19.49597262122783,
+   3.3319301310788862,
+   2.9630577421764603
+  ]
+ ],
+ "mensual_Random Forest ajustado_mediana_dif_vs_SES": -0.0018212736309034527,
+ "mensual_Random Forest ajustado_media_dif_vs_SES": -0.0026016564427085898,
+ "mensual_LightGBM ajustado_mediana_dif_vs_SES": -0.006651070763127806,
+ "mensual_LightGBM ajustado_media_dif_vs_SES": -0.014177559244251608,
+ "trimestral_LightGBM_WAPE_clase_A": 83.07650047748083,
+ "trimestral_LightGBM_WAPE_clase_B": 117.50495709414554,
+ "trimestral_LightGBM_WAPE_clase_C": 200.49034105936641
+}
